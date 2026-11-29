@@ -12,7 +12,7 @@ el destino de los hombres satisfechos:
 son un rebaño para el abismo,
 la muerte es su pastor,
 y bajan derechos a la tumba;
-se desvanece su figura
+se desvanece su figura,
 y el abismo es su casa.
 
 Pero a mí, Dios me salva,

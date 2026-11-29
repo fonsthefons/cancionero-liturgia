@@ -6,11 +6,11 @@ horas:
   - semana_ii/viernes/laudes/cantico
 ---
 
-¡Señor, he oído tu fama,
-me ha impresionado tu obra!
+Señor, he oído tu fama,
+me ha impresionado tu obra.
 En medio de los años, realízala;
 en medio de los años, manifiéstala;
-en el terremoto acuérdate de la misericordia.
+en el terremoto, acuérdate de la misericordia.
 
 El Señor viene de Temán;
 el Santo, del monte Farán:
@@ -27,8 +27,8 @@ revolviendo las aguas del océano.
 Lo escuché y temblaron mis entrañas,
 al oírlo se estremecieron mis labios;
 me entró un escalofrío por los huesos,
-vacilaban mis piernas al andar.
-Tranquilo espero el día de la angustia
+vacilaban mis piernas al andar;
+gimo ante el día de angustia
 que sobreviene al pueblo que nos oprime.
 
 Aunque la higuera no echa yemas
@@ -38,7 +38,7 @@ y los campos no dan cosechas,
 aunque se acaban las ovejas del redil
 y no quedan vacas en el establo,
 yo exultaré con el Señor,
-me gloriaré en Dios mi salvador.
+me gloriaré en Dios, mi salvador.
 
 El Señor soberano es mi fuerza,
 él me da piernas de gacela

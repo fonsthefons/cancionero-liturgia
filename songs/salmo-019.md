@@ -9,9 +9,9 @@ horas:
 Que te escuche el Señor el día del peligro,
 que te sostenga el nombre del Dios de Jacob;
 que te envíe auxilio desde el santuario,
-que te apoye desde el monte Sión;
+que te apoye desde el monte Sión.
 
-que se acuerde de todas tus ofrendas,
+Que se acuerde de todas tus ofrendas,
 que le agraden tus sacrificios;
 que cumpla el deseo de tu corazón,
 que dé éxito a todos tus planes.

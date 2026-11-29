@@ -7,7 +7,7 @@ horas:
 ---
 
 No a nosotros, Señor, no a nosotros,
-sino a tu nombre da la gloria;
+sino a tu nombre da la gloria,
 por tu bondad, por tu lealtad.
 ¿Por qué han de decir las naciones:
 «Dónde está su Dios»?
@@ -17,12 +17,12 @@ lo que quiere lo hace.
 Sus ídolos, en cambio, son plata y oro,
 hechura de manos humanas:
 
-tienen boca, y no hablan;
+Tienen boca, y no hablan;
 tienen ojos, y no ven;
 tienen orejas, y no oyen;
 tienen nariz, y no huelen;
 
-tienen manos, y no tocan;
+Tienen manos, y no tocan;
 tienen pies, y no andan;
 no tiene voz su garganta:
 que sean igual los que los hacen,
@@ -33,7 +33,7 @@ Israel confía en el Señor:
 La casa de Aarón confía en el Señor:
 él es su auxilio y su escudo.
 Los fieles del Señor confían en el Señor:
-él es su auxilio y su escudo.
+él su auxilio y su escudo.
 
 Que el Señor se acuerde de nosotros y nos bendiga,
 bendiga a la casa de Israel,

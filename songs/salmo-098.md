@@ -19,7 +19,7 @@ tú has establecido la rectitud;
 tú administras la justicia y el derecho,
 tú actúas en Jacob.
 
-Ensalzad al Señor, Dios nuestro;
+Ensalzad al Señor, Dios nuestro,
 postraos ante el estrado de sus pies:
 Él es santo.
 
@@ -30,7 +30,7 @@ Dios les hablaba desde la columna de nube;
 oyeron sus mandatos y la ley que les dio.
 
 Señor, Dios nuestro, tú les respondías,
-tú eras para ellos un Dios de perdón
+tú eras para ellos un Dios de perdón,
 y un Dios vengador de sus maldades.
 
 Ensalzad al Señor, Dios nuestro;

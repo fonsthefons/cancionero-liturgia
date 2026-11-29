@@ -9,19 +9,19 @@ horas:
   - semana_iv/viernes/laudes/salmo_1
 ---
 
-Misericordia, Dios mío, por tu bondad;
+Misericordia, Dios mío, por tu bondad,
 por tu inmensa compasión borra mi culpa;
 lava del todo mi delito,
 limpia mi pecado.
 
 Pues yo reconozco mi culpa,
 tengo siempre presente mi pecado:
-contra ti, contra ti solo pequé,
+contra ti, contra ti sólo pequé,
 cometí la maldad que aborreces.
 
 En la sentencia tendrás razón,
-en el juicio brillará tu rectitud.
-Mira, que en la culpa nací,
+en el juicio resultarás inocente.
+Mira, en la culpa nací,
 pecador me concibió mi madre.
 
 Te gusta un corazón sincero,
@@ -34,7 +34,7 @@ que se alegren los huesos quebrantados.
 Aparta de mi pecado tu vista,
 borra en mí toda culpa.
 
-¡Oh Dios!, crea en mí un corazón puro,
+Oh Dios, crea en mí un corazón puro,
 renuévame por dentro con espíritu firme;
 no me arrojes lejos de tu rostro,
 no me quites tu santo espíritu.
@@ -44,16 +44,16 @@ afiánzame con espíritu generoso:
 enseñaré a los malvados tus caminos,
 los pecadores volverán a ti.
 
-Líbrame de la sangre, ¡oh Dios,
+¡Líbrame de la sangre, oh Dios,
 Dios, Salvador mío!,
 y cantará mi lengua tu justicia.
 Señor, me abrirás los labios,
 y mi boca proclamará tu alabanza.
 
-Los sacrificios no te satisfacen;
+Los sacrificios no te satisfacen:
 si te ofreciera un holocausto, no lo querrías.
-Mi sacrificio es un espíritu quebrantado:
-un corazón quebrantado y humillado
+Mi sacrificio es un espíritu quebrantado;
+un corazón quebrantado y humillado,
 tú no lo desprecias.
 
 Señor, por tu bondad, favorece a Sión,

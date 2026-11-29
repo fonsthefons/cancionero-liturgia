@@ -8,7 +8,7 @@ horas:
 
 Mirad, el Señor Dios llega con poder,
 y su brazo manda.
-Mirad, viene con él su salario
+Mirad, viene con él su salario,
 y su recompensa lo precede.
 
 Como un pastor que apacienta el rebaño,
@@ -36,9 +36,9 @@ Mirad, las islas pesan lo que un grano,
 el Líbano no basta para leña,
 sus fieras no bastan para el holocausto.
 
-En su presencia, las naciones todas,
+En su presencia, las naciones todas
 como si no existieran,
-son ante él como nada y vacío.
+valen para él nada y vacío.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

@@ -6,7 +6,7 @@ horas:
   - semana_ii/martes/laudes/salmo_2
 ---
 
-¡Oh Dios!, tú mereces un himno en Sión,
+Oh Dios, tú mereces un himno en Sión,
 y a ti se te cumplen los votos,
 porque tú escuchas las súplicas.
 
@@ -33,7 +33,7 @@ y el tumulto de los pueblos.
 
 Los habitantes del extremo del orbe
 se sobrecogen ante tus signos,
-y a las puertas de la aurora y del ocaso
+y las puertas de la aurora y del ocaso
 las llenas de júbilo.
 
 Tú cuidas de la tierra, la riegas
@@ -41,11 +41,12 @@ y la enriqueces sin medida;
 la acequia de Dios va llena de agua,
 preparas los trigales;
 
-riegas los surcos, igualas los terrones,
+riegas los surcos,
+igualas los terrones,
 tu llovizna los deja mullidos,
 bendices sus brotes;
 coronas el año con tus bienes,
-las rodadas de tu carro rezuman abundancia;
+tus carriles rezuman abundancia;
 
 rezuman los pastos del páramo,
 y las colinas se orlan de alegría;

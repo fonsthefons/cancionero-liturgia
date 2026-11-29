@@ -7,7 +7,7 @@ horas:
 ---
 
 Dios mío, mi corazón está firme,
-para tí cantaré y tocaré, gloria mía.
+para ti cantaré y tocaré, gloria mía.
 Despertad, cítara y arpa,
 despertaré a la aurora.
 
@@ -22,7 +22,7 @@ para que se salven tus predilectos,
 que tu mano salvadora nos responda.
 
 Dios habló en su santuario:
-«Triunfante ocuparé Siquén,
+«Triunfante, ocuparé Siquén,
 parcelaré el valle de Sucot;
 
 mío es Galaad, mío Manasés,
@@ -33,15 +33,15 @@ Moab, una jofaina para lavarme,
 sobre Edom echo mi sandalia,
 sobre Filistea canto victoria.»
 
-Pero ¿quién me guiará a la plaza fuerte,
+Pero, ¿quién me guiará a la plaza fuerte,
 quién me conducirá a Edom,
-si tú, ¡oh Dios!, nos has rechazado
+si tú, oh Dios, nos has rechazado
 y no sales ya con nuestras tropas?
 
 Auxílianos contra el enemigo,
 que la ayuda del hombre es inútil;
 con Dios haremos proezas,
-El pisoteará a nuestros enemigos.
+él pisoteará a nuestros enemigos.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

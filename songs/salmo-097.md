@@ -21,9 +21,9 @@ la victoria de nuestro Dios.
 Aclama al Señor, tierra entera;
 gritad, vitoread, tocad:
 
-tocad la cítara para el Señor,
+tañed la cítara para el Señor,
 suenen los instrumentos:
-con clarines y al son de trompetas
+con clarines y al son de trompetas,
 aclamad al Rey y Señor.
 
 Retumbe el mar y cuanto contiene,

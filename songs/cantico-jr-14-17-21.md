@@ -8,7 +8,7 @@ horas:
 
 Mis ojos se deshacen en lágrimas,
 día y noche no cesan:
-por la terrible desgracia de la doncella de mi pueblo,
+por la terrible desgracia de la Doncella de mi pueblo,
 una herida de fuertes dolores.
 
 Salgo al campo: muertos a espada;
@@ -17,8 +17,8 @@ tanto el profeta como el sacerdote
 vagan sin sentido por el país.
 
 ¿Por qué has rechazado del todo a Judá?
-¿tiene asco tu garganta de Sión?
-¿Por que nos has herido sin remedio?
+¿Tiene asco tu garganta de Sión?
+¿Por qué nos has herido sin remedio?
 Se espera la paz, y no hay bienestar,
 al tiempo de la cura sucede la turbación.
 

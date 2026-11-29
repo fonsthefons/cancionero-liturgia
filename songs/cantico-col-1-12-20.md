@@ -19,21 +19,22 @@ por cuya sangre hemos recibido la redención,
 el perdón de los pecados.
 
 Él es imagen de Dios invisible,
-primogénito de toda creatura;
-pues por medio de él fueron creadas todas las cosas:
+primogénito de toda criatura;
+porque por medio de Él
+fueron creadas todas las cosas:
 celestes y terrestres, visibles e invisibles,
 Tronos, Dominaciones, Principados, Potestades;
-todo fue creado por él y para él.
+todo fue creado por Él y para Él.
 
-Él es anterior a todo, y todo se mantiene en él.
-Él es también la cabeza del cuerpo de la Iglesia.
+Él es anterior a todo, y todo se mantiene en Él.
+Él es también la cabeza del cuerpo: de la Iglesia.
 Él es el principio, el primogénito de entre los muertos,
 y así es el primero en todo.
 
-Porque en él quiso Dios que residiera toda plenitud.
-Y por él quiso reconciliar consigo todas las cosas:
-haciendo la paz por la sangre de su cruz
-con todos los seres, así del cielo como de la tierra.
+Porque en Él quiso Dios que residiera toda la plenitud.
+Y por Él quiso reconciliar consigo todos los seres:
+los del cielo y los de la tierra,
+haciendo la paz por la sangre de su cruz.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

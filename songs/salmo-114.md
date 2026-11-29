@@ -20,11 +20,11 @@ Invoqué el nombre del Señor:
 El Señor es benigno y justo,
 nuestro Dios es compasivo;
 el Señor guarda a los sencillos:
-estando yo sin fuerzas me salvó.
+estando yo sin fuerzas, me salvó.
 
 Alma mía, recobra tu calma,
 que el Señor fue bueno contigo:
-arrancó mi vida de la muerte,
+arrancó mi alma de la muerte,
 mis ojos de las lágrimas,
 mis pies de la caída.
 

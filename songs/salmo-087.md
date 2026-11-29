@@ -38,12 +38,12 @@ tendiendo las manos hacia ti.
 
 ¿Se anuncia en el sepulcro tu misericordia,
 o tu fidelidad en el reino de la muerte?
-¿Se conocen tus maravillas en la tiniebla
+¿Se conocen tus maravillas en la tiniebla,
 o tu justicia en el país del olvido?
 
 Pero yo te pido auxilio,
 por la mañana irá a tu encuentro mi súplica.
-¿Por qué, Señor, me rechazas
+¿Por qué, Señor, me rechazas,
 y me escondes tu rostro?
 
 Desde niño fui desgraciado y enfermo,

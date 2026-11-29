@@ -24,17 +24,17 @@ en los mares y en los océanos.
 
 Hace subir las nubes desde el horizonte,
 con los relámpagos desata la lluvia,
-suelta a los vientos de sus silos.
+suelta los vientos de sus silos.
 
 Él hirió a los primogénitos de Egipto,
 desde los hombres hasta los animales.
 Envió signos y prodigios
-—en medio de ti, Egipto—
+-en medio de ti, Egipto-
 contra el Faraón y sus ministros.
 
 Hirió de muerte a pueblos numerosos,
 mató a reyes poderosos:
-a Sijón, rey de los amorreos;
+a Sijón, rey de los amorreos,
 a Hog, rey de Basán,
 y a todos los reyes de Canaán.
 Y dio su tierra en heredad,

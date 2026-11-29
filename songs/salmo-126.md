@@ -13,17 +13,17 @@ en vano vigilan los centinelas.
 
 Es inútil que madruguéis,
 que veléis hasta muy tarde,
-los que coméis el pan de vuestros sudores:
+que comáis el pan de vuestros sudores:
 ¡Dios lo da a sus amigos mientras duermen!
 
 La herencia que da el Señor son los hijos;
-una recompensa es el fruto de las entrañas:
-son saetas en mano de un guerrero
+su salario, el fruto del vientre:
+son saetas en manos de un guerrero
 los hijos de la juventud.
 
 Dichoso el hombre que llena
 con ellas su aljaba:
-no quedará derrotado cuando litigue
+No quedará derrotado cuando litigue
 con su adversario en la plaza.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

@@ -12,18 +12,18 @@ la boca se nos llenaba de risas,
 la lengua de cantares.
 
 Hasta los gentiles decían:
-«El Señor ha estado grande con ellos.»
+«El Señor ha estado grande con ellos».
 El Señor ha estado grande con nosotros,
 y estamos alegres.
 
-Que el Señor cambie nuestra suerte
+Que el Señor cambie nuestra suerte,
 como los torrentes del Negueb.
 Los que sembraban con lágrimas
 cosechan entre cantares.
 
-Al ir, iban llorando,
+Al ir, iba llorando,
 llevando la semilla;
-al volver, vuelven cantando,
+al volver, vuelve cantando,
 trayendo sus gavillas.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

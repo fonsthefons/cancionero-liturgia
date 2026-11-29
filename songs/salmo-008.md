@@ -8,7 +8,7 @@ horas:
 ---
 
 Señor, dueño nuestro,
-¡que admirable es tu nombre
+¡qué admirable es tu nombre
 en toda la tierra!
 
 Ensalzaste tu majestad sobre los cielos.
@@ -16,9 +16,9 @@ De la boca de los niños de pecho
 has sacado una alabanza contra tus enemigos,
 para reprimir al adversario y al rebelde.
 
-Cuando contemplo el cielo, obra de tus manos;
+Cuando contemplo el cielo, obra de tus dedos,
 la luna y las estrellas que has creado,
-¿qué es el hombre, para que te acuerdes de él;
+¿qué es el hombre, para que te acuerdes de él,
 el ser humano, para darle poder?
 
 Lo hiciste poco inferior a los ángeles,
@@ -29,10 +29,10 @@ todo lo sometiste bajo sus pies:
 rebaños de ovejas y toros,
 y hasta las bestias del campo,
 las aves del cielo, los peces del mar,
-que trazan sendas por las aguas.
+que trazan sendas por el mar.
 
 Señor, dueño nuestro,
-¡que admirable es tu nombre
+¡qué admirable es tu nombre,
 en toda la tierra!
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

@@ -18,16 +18,16 @@ las tribus del Señor,
 
 según la costumbre de Israel,
 a celebrar el nombre del Señor;
-en ella están los tribunales de justicia
+en ella están los tribunales de justicia,
 en el palacio de David.
 
 Desead la paz a Jerusalén:
 «Vivan seguros los que te aman,
 haya paz dentro de tus muros,
-seguridad en tus palacios.»
+seguridad en tus palacios».
 
 Por mis hermanos y compañeros,
-voy a decir: «La paz contigo.»
+voy a decir: «La paz contigo».
 Por la casa del Señor, nuestro Dios,
 te deseo todo bien.
 

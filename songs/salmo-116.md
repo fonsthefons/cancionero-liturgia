@@ -8,7 +8,7 @@ horas:
 ---
 
 Alabad al Señor, todas las naciones,
-aclamadlo, todos los pueblos:
+aclamadlo, todos los pueblos.
 
 Firme es su misericordia con nosotros,
 su fidelidad dura por siempre.

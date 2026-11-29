@@ -9,40 +9,40 @@ horas:
 Alabad al Señor en el cielo,
 alabad al Señor en lo alto.
 
-Alabadlo todos sus ángeles,
-alabadlo todos sus ejércitos.
+Alabadlo, todos sus ángeles;
+alabadlo, todos sus ejércitos.
 
 Alabadlo, sol y luna;
 alabadlo, estrellas lucientes.
 
-Alabadlo, espacios celestes,
+Alabadlo, espacios celestes
 y aguas que cuelgan en el cielo.
 
 Alaben el nombre del Señor,
 porque él lo mandó, y existieron.
 
-Les dio consistencia perpetua
+Les dió consistencia perpetua
 y una ley que no pasará.
 
 Alabad al Señor en la tierra,
-cetáceos y abismos del mar.
+cetáceos y abismos del mar,
 
-Rayos, granizo, nieve y bruma,
-viento huracanado que cumple sus órdenes.
+rayos, granizo, nieve y bruma,
+viento huracanado que cumple sus órdenes,
 
-Montes y todas las sierras,
-árboles frutales y cedros.
+montes y todas las sierras,
+árboles frutales y cedros,
 
-Fieras y animales domésticos,
+fieras y animales domésticos,
 reptiles y pájaros que vuelan.
 
 Reyes y pueblos del orbe,
-príncipes y jefes del mundo.
+príncipes y jefes del mundo,
 
-Los jóvenes y también las doncellas,
-los viejos junto con los niños.
+los jóvenes y también las doncellas,
+los viejos junto con los niños,
 
-Alaben el nombre del Señor,
+alaben el nombre del Señor,
 el único nombre sublime.
 
 Su majestad sobre el cielo y la tierra;

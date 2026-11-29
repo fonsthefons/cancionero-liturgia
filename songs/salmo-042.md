@@ -6,13 +6,13 @@ horas:
   - semana_ii/martes/laudes/salmo_1
 ---
 
-Hazme justicia, ¡oh Dios!, defiende mi causa
+Hazme justicia, oh Dios, defiende mi causa
 contra gente sin piedad,
 sálvame del hombre traidor y malvado.
 
 Tú eres mi Dios y protector,
-¿por qué me rechazas?
-¿Por qué voy andando sombrío,
+¿por qué me rechazas?,
+¿por qué voy andando sombrío,
 hostigado por mi enemigo?
 
 Envía tu luz y tu verdad:
@@ -23,7 +23,7 @@ hasta tu morada.
 Que yo me acerque al altar de Dios,
 al Dios de mi alegría;
 que te dé gracias al son de la cítara,
-Señor, Dios mío.
+Dios, Dios mío.
 
 ¿Por qué te acongojas, alma mía,
 por qué te me turbas?

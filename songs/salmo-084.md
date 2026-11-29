@@ -13,14 +13,14 @@ has sepultado todos sus pecados,
 has reprimido tu cólera,
 has frenado el incendio de tu ira.
 
-Restáuranos, Dios salvador nuestro;
+Restáuranos, Dios Salvador nuestro;
 cesa en tu rencor contra nosotros.
 ¿Vas a estar siempre enojado,
 o a prolongar tu ira de edad en edad?
 
 ¿No vas a devolvernos la vida,
 para que tu pueblo se alegre contigo?
-Muéstranos, Señor, tu misericordia
+Muéstranos, Señor, tu misericordia,
 y danos tu salvación.
 
 Voy a escuchar lo que dice el Señor:
@@ -33,9 +33,9 @@ y la gloria habitará en nuestra tierra;
 la misericordia y la fidelidad se encuentran,
 la justicia y la paz se besan;
 
-la fidelidad brota de la tierra,
+La fidelidad brota de la tierra,
 y la justicia mira desde el cielo;
-el Señor dará la lluvia,
+el Señor nos dará la lluvia,
 y nuestra tierra dará su fruto.
 
 La justicia marchará ante él,

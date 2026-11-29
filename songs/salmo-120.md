@@ -22,7 +22,7 @@ de día el sol no te hará daño,
 ni la luna de noche.
 
 El Señor te guarda de todo mal,
-él guarda tu alma;
+Él guarda tu alma;
 el Señor guarda tus entradas y salidas,
 ahora y por siempre.
 

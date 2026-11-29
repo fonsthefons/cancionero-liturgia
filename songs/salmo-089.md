@@ -17,7 +17,7 @@ Tú reduces el hombre a polvo,
 diciendo: «Retornad, hijos de Adán.»
 Mil años en tu presencia
 son un ayer, que pasó;
-una vigilia nocturna.
+una vela nocturna.
 
 Los siembras año por año,
 como hierba que se renueva:
@@ -48,7 +48,7 @@ y toda nuestra vida será alegría y júbilo.
 
 Danos alegría, por los días en que nos afligiste,
 por los años en que sufrimos desdichas.
-Que tus siervos vean tu acción,
+Que tus siervos vean tu acción
 y sus hijos tu gloria.
 
 Baje a nosotros la bondad del Señor

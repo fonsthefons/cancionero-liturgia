@@ -6,7 +6,7 @@ horas:
   - semana_iii/domingo/laudes/salmo_1
 ---
 
-El Señor reina vestido de majestad,
+El Señor reina, vestido de majestad,
 el Señor, vestido y ceñido de poder:
 así está firme el orbe y no vacila.
 

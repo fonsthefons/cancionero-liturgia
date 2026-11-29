@@ -28,11 +28,11 @@ preparando la lluvia para la tierra;
 
 que hace brotar hierba en los montes,
 para los que sirven al hombre;
-que da su alimento al ganado,
+que da su alimento al ganado
 y a las crías de cuervo que graznan.
 
 No aprecia el vigor de los caballos,
-no estima los músculos del hombre:
+no estima los jarretes del hombre:
 el Señor aprecia a sus fieles,
 que confían en su misericordia.
 

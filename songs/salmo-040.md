@@ -19,12 +19,12 @@ calmará los dolores de su enfermedad.
 Yo dije: «Señor, ten misericordia,
 sáname, porque he pecado contra ti.»
 
-Mis enemigos me desean lo peor;
-«A ver si se muere y se acaba su apellido.»
+Mis enemigos me desean lo peor:
+«A ver si se muere, y se acaba su apellido.»
 
 El que viene a verme habla con fingimiento,
 disimula su mala intención,
-y cuando sale afuera, la dice.
+y, cuando sale afuera, la dice.
 
 Mis adversarios se reúnen a murmurar contra mí,
 hacen cálculos siniestros:

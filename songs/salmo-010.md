@@ -7,7 +7,7 @@ horas:
 ---
 
 Al Señor me acojo, ¿por qué me decís:
-«escapa como un pájaro al monte,
+«Escapa como un pájaro al monte,
 porque los malvados tensan el arco,
 ajustan las saetas a la cuerda,
 para disparar en la sombra contra los buenos?
@@ -20,7 +20,7 @@ sus ojos están observando,
 sus pupilas examinan a los hombres.
 
 El Señor examina a inocentes y culpables,
-y al que ama la violencia él lo detesta.
+y al que ama la violencia él lo odia.
 Hará llover sobre los malvados ascuas y azufre,
 les tocará en suerte un viento huracanado.
 

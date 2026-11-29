@@ -12,11 +12,11 @@ que merece la alabanza de los buenos.
 Dad gracias al Señor con la cítara,
 tocad en su honor el arpa de diez cuerdas;
 cantadle un cántico nuevo,
-acompañando vuestra música con aclamaciones:
+acompañando los vítores con bordones:
 
 que la palabra del Señor es sincera,
-y todas sus acciones son leales,
-él ama la justicia y el derecho,
+y todas sus acciones son leales;
+Él ama la justicia y el derecho,
 y su misericordia llena la tierra.
 
 La palabra del Señor hizo el cielo;
@@ -26,8 +26,8 @@ mete en un depósito el océano.
 
 Tema al Señor la tierra entera,
 tiemblen ante él los habitantes del orbe:
-porque él lo dijo, y existió;
-él lo mandó, y surgió.
+porque él lo dijo, y existió,
+Él lo mandó y surgió.
 
 El Señor deshace los planes de las naciones,
 frustra los proyectos de los pueblos;
@@ -39,9 +39,9 @@ el pueblo que él se escogió como heredad.
 
 El Señor mira desde el cielo,
 se fija en todos los hombres;
-desde su morada observa
+Desde su morada observa
 a todos los habitantes de la tierra:
-él modeló cada corazón,
+Él modeló cada corazón,
 y comprende todas sus acciones.
 
 No vence el rey por su gran ejército,
@@ -50,12 +50,12 @@ nada valen sus caballos para la victoria,
 ni por su gran ejército se salva.
 
 Los ojos del Señor están puestos en sus fieles,
-en los que esperan en su misericordia,
+en los que esperan su misericordia,
 para librar sus vidas de la muerte
 y reanimarlos en tiempo de hambre.
 
-Nosotros esperamos en el Señor:
-él es nuestro auxilio y escudo,
+Nosotros aguardamos al Señor:
+él es nuestro auxilio y escudo;
 con él se alegra nuestro corazón,
 en su santo nombre confiamos.
 

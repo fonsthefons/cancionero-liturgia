@@ -10,7 +10,7 @@ horas:
 Bendito eres, Señor, Dios de nuestros padres:
 a ti gloria y alabanza por los siglos.
 
-Bendito tu nombre, Santo y glorioso:
+Bendito tu nombre, santo y glorioso:
 a él gloria y alabanza por los siglos.
 
 Bendito eres en el templo de tu santa gloria:
@@ -25,7 +25,7 @@ a ti gloria y alabanza por los siglos.
 Bendito eres en la bóveda del cielo:
 a ti honor y alabanza por los siglos.
 
-Creaturas todas del Señor, bendecid al Señor,
+Criaturas todas del Señor, bendecid al Señor,
 ensalzadlo con himnos por los siglos.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

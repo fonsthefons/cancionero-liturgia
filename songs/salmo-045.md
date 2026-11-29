@@ -9,7 +9,7 @@ horas:
 Dios es nuestro refugio y nuestra fuerza,
 poderoso defensor en el peligro.
 
-Por eso no tememos aunque tiemble la tierra
+Por eso no tememos aunque tiemble la tierra,
 y los montes se desplomen en el mar.
 
 Que hiervan y bramen sus olas,
@@ -25,7 +25,7 @@ Teniendo a Dios en medio, no vacila;
 Dios la socorre al despuntar la aurora.
 
 Los pueblos se amotinan, los reyes se rebelan;
-pero él lanza su trueno y se tambalea la tierra.
+pero él lanza su trueno, y se tambalea la tierra.
 
 El Señor de los ejércitos está con nosotros,
 nuestro alcázar es el Dios de Jacob.

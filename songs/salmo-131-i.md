@@ -16,7 +16,7 @@ no subiré al lecho de mi descanso,
 no daré sueño a mis ojos,
 ni reposo a mis párpados,
 hasta que encuentre un lugar para el Señor,
-una morada para el Fuerte de Jacob.»
+una morada para el Fuerte de Jacob».
 
 Oímos que estaba en Efrata,
 la encontramos en el Soto de Jaar:
@@ -26,7 +26,7 @@ postrémonos ante el estrado de sus pies.
 Levántate, Señor, ven a tu mansión,
 ven con el arca de tu poder:
 que tus sacerdotes se vistan de gala,
-que tus fieles te aclamen.
+que tus fieles vitoreen.
 Por amor a tu siervo David,
 no niegues audiencia a tu Ungido.
 

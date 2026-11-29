@@ -9,7 +9,7 @@ horas:
 
 Glorifica al Señor, Jerusalén;
 alaba a tu Dios, Sión:
-que ha reforzado los cerrojos de tus puertas
+que ha reforzado los cerrojos de tus puertas,
 y ha bendecido a tus hijos dentro de ti;
 ha puesto paz en tus fronteras,
 te sacia con flor de harina.

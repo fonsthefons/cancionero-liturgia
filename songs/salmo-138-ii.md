@@ -9,7 +9,7 @@ horas:
 Tú has creado mis entrañas,
 me has tejido en el seno materno.
 Te doy gracias,
-porque me has formado portentosamente,
+porque me has escogido portentosamente,
 porque son admirables tus obras;
 conocías hasta el fondo de mi alma,
 no desconocías mis huesos.
@@ -17,7 +17,7 @@ no desconocías mis huesos.
 Cuando, en lo oculto, me iba formando,
 y entretejiendo en lo profundo de la tierra,
 tus ojos veían mis acciones,
-se escribían todas en tu libro,
+se escribían todas en tu libro;
 calculados estaban mis días
 antes que llegase el primero.
 

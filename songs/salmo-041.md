@@ -17,12 +17,12 @@ del Dios vivo:
 el rostro de Dios?
 
 Las lágrimas son mi pan
-noche y día,
+noche y día.
 mientras todo el día me repiten:
 «¿Dónde está tu Dios?»
 
 Recuerdo otros tiempos,
-y mi alma desfallece de tristeza:
+y desahogo mi alma conmigo:
 cómo marchaba a la cabeza del grupo,
 hacia la casa de Dios,
 entre cantos de júbilo y alabanza,
@@ -30,11 +30,11 @@ en el bullicio de la fiesta.
 
 ¿Por qué te acongojas, alma mía,
 por qué te me turbas?
-Espera en Dios, que volverás a alabarlo:
+Espera en Dios que volverás a alabarlo:
 «Salud de mi rostro, Dios mío.»
 
 Cuando mi alma se acongoja,
-te recuerdo,
+te recuerdo
 desde el Jordán y el Hermón
 y el Monte Menor.
 
@@ -48,10 +48,10 @@ me hará misericordia,
 de noche cantaré la alabanza
 del Dios de mi vida.
 
-Diré a Dios: Roca mía,
+Diré a Dios: «Roca mía,
 ¿por qué me olvidas?
-¿Por qué voy andando sombrío,
-hostigado por mi enemigo?
+¿Por qué voy andando, sombrío,
+hostigado por mi enemigo?»
 
 Se me rompen los huesos
 por las burlas del adversario;
@@ -60,7 +60,7 @@ todo el día me preguntan:
 
 ¿Por qué te acongojas, alma mía,
 por qué te me turbas?
-Espera en Dios, que volverás a alabarlo:
+Espera en Dios que volverás a alabarlo:
 «Salud de mi rostro, Dios mío.»
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

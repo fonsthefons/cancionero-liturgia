@@ -6,7 +6,7 @@ horas:
   - semana_ii/martes/visperas/salmo_1
 ---
 
-Oíd esto, todas las naciones,
+Oíd esto, todas las naciones;
 escuchadlo, habitantes del orbe:
 plebeyos y nobles, ricos y pobres;
 
@@ -16,7 +16,7 @@ prestaré oído al proverbio
 y propondré mi problema al son de la cítara.
 
 ¿Por qué habré de temer los días aciagos,
-cuando me cerquen y me acechen los malvados,
+cuando me cerquen y acechen los malvados,
 que confían en su opulencia
 y se jactan de sus inmensas riquezas,
 si nadie puede salvarse

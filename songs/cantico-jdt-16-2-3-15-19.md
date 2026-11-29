@@ -10,7 +10,7 @@ horas:
 elevad cantos al Señor con cítaras,
 ofrecedle los acordes de un salmo de alabanza,
 ensalzad e invocad su nombre!
-porque el Señor es un Dios quebrantador de guerras,
+Porque el Señor es un Dios quebrantador de guerras,
 su nombre es el Señor.
 
 Cantaré a mi Dios un cántico nuevo:
@@ -18,8 +18,8 @@ Señor, tú eres grande y glorioso,
 admirable en tu fuerza, invencible.
 
 Que te sirva toda la creación,
-porque tú lo mandaste y existió;
-enviaste tu aliento y la construiste,
+porque tú lo mandaste, y existió;
+enviaste tu aliento, y la construiste,
 nada puede resistir a tu voz.
 
 Sacudirán las olas los cimientos de los montes,

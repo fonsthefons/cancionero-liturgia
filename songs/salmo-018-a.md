@@ -9,7 +9,7 @@ horas:
 El cielo proclama la gloria de Dios,
 el firmamento pregona la obra de sus manos:
 el día al día le pasa el mensaje,
-la noche a la noche se lo murmura.
+la noche a la noche se lo susurra.
 
 Sin que hablen, sin que pronuncien,
 sin que resuene su voz,

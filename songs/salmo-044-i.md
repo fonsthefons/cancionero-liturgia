@@ -21,16 +21,17 @@ tu diestra te enseñe a realizar proezas.
 Tus flechas son agudas, los pueblos se te rinden,
 se acobardan los enemigos del rey.
 
-Tu trono, ¡oh Dios!, permanece para siempre;
+Tu trono, oh Dios, permanece para siempre,
 cetro de rectitud es tu cetro real;
 has amado la justicia y odiado la impiedad:
 por eso el Señor, tu Dios, te ha ungido
-con aceite de júbilo entre todos tus compañeros.
+con aceite de júbilo
+entre todos tus compañeros.
 
 A mirra, áloe y acacia huelen tus vestidos,
 desde los palacios de marfiles te deleitan las arpas.
 Hijas de reyes salen a tu encuentro,
-de pie a tu derecha está la reina
+de pie a tu derecha está la reina,
 enjoyada con oro de Ofir.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

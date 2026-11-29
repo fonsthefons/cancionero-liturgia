@@ -8,7 +8,7 @@ horas:
 
 Bendito sea Dios, que vive eternamente,
 y cuyo reino dura por los siglos:
-él azota y se compadece,
+Él azota y se compadece,
 hunde hasta el abismo y saca de él,
 y no hay quien escape de su mano.
 
@@ -17,11 +17,11 @@ porque él nos dispersó entre ellos.
 Proclamad allí su grandeza,
 ensalzadlo ante todos los vivientes:
 que él es nuestro Dios y Señor,
-nuestro Padre por todos los siglos.
+nuestro padre por todos los siglos.
 
 Él nos azota por nuestros delitos,
 pero se compadecerá de nuevo,
-y os congregará de entre todas las naciones
+y os congregará de entre las naciones
 por donde estáis dispersados.
 
 Si volvéis a él de todo corazón
@@ -46,8 +46,8 @@ y tendrá compasión.
 
 Ensalzaré a mi Dios, al rey del cielo,
 y me alegraré de su grandeza.
-Anuncien todos los pueblos sus maravillas
-y alábenle sus elegidos en Jerusalén.
+Que todos alaben al Señor,
+y le den gracias en Jerusalén.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

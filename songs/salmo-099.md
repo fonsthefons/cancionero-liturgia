@@ -9,10 +9,10 @@ horas:
 
 Aclama al Señor, tierra entera,
 servid al Señor con alegría,
-entrad en su presencia con aclamaciones.
+entrad en su presencia con vítores.
 
 Sabed que el Señor es Dios:
-que él nos hizo y somos suyos,
+que Él nos hizo y somos suyos,
 su pueblo y ovejas de su rebaño.
 
 Entrad por sus puertas con acción de gracias,
@@ -21,7 +21,7 @@ dándole gracias y bendiciendo su nombre:
 
 «El Señor es bueno,
 su misericordia es eterna,
-su fidelidad por todas las edades.»
+su fidelidad por todas las edades»
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

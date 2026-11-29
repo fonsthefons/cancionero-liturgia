@@ -6,7 +6,7 @@ horas:
   - semana_iv/lunes/visperas/salmo_2
 ---
 
-El hirió a Egipto en sus primogénitos:
+Él hirió a Egipto en sus primogénitos:
 porque es eterna su misericordia.
 
 Y sacó a Israel de aquel país:
@@ -21,7 +21,7 @@ porque es eterna su misericordia.
 Y condujo por en medio a Israel:
 porque es eterna su misericordia.
 
-Arrojó en el mar Rojo al Faraón:
+Arrojó en el mar Rojo al faraón:
 porque es eterna su misericordia.
 
 Guió por el desierto a su pueblo:
@@ -39,13 +39,13 @@ porque es eterna su misericordia.
 Y a Hog, rey de Basán:
 porque es eterna su misericordia.
 
-Les dio su tierra en heredad:
+Les dió su tierra en heredad:
 porque es eterna su misericordia.
 
-En heredad a Israel, su siervo:
+En heredad a Israel su siervo:
 porque es eterna su misericordia.
 
-En nuestra humillación se acordó de nosotros:
+En nuestra humillación, se acordó de nosotros:
 porque es eterna su misericordia.
 
 Y nos libró de nuestros opresores:

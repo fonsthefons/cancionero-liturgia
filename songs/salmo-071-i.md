@@ -23,9 +23,9 @@ que baje como lluvia sobre el césped,
 como llovizna que empapa la tierra.
 
 Que en sus días florezca la justicia
-y la paz hasta que falte la luna.
+y la paz hasta que falte la luna;
 
-Que domine de mar a mar,
+que domine de mar a mar,
 del Gran Río al confín de la tierra.
 
 Que en su presencia se inclinen sus rivales;

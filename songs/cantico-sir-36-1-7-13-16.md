@@ -23,12 +23,12 @@ Reúne a todas las tribus de Jacob
 y dales su heredad como antiguamente.
 
 Ten compasión del pueblo que lleva tu nombre,
-de Israel, a quien nombraste tu primogénito.
-Ten compasión de tu ciudad santa,
+de Israel, a quien nombraste tu primogénito;
+ten compasión de tu ciudad santa,
 de Jerusalén, lugar de tu reposo.
 
-Llena a Sión de tu majestad
-y al templo de tu gloria.
+Llena a Sión de tu majestad,
+y al templo, de tu gloria.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

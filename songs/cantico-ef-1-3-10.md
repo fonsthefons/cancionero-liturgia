@@ -17,7 +17,7 @@ con toda clase de bienes espirituales y celestiales.
 Él nos eligió en la persona de Cristo,
 antes de crear el mundo,
 para que fuésemos santos
-e irreprochables ante él por el amor.
+e irreprochables ante Él por el amor.
 
 Él nos ha destinado en la persona de Cristo,
 por pura iniciativa suya,

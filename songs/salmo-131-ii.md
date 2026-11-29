@@ -14,7 +14,7 @@ pondré sobre tu trono.
 Si tus hijos guardan mi alianza
 y los mandatos que les enseño,
 también sus hijos, por siempre,
-se sentarán sobre tu trono.»
+se sentarán sobre tu trono».
 
 Porque el Señor ha elegido a Sión,
 ha deseado vivir en ella:
@@ -22,14 +22,14 @@ ha deseado vivir en ella:
 aquí viviré, porque la deseo.
 
 Bendeciré sus provisiones,
-a sus pobres los saciaré de pan;
+a sus pobres los saciaré de pan,
 vestiré a sus sacerdotes de gala,
 y sus fieles aclamarán con vítores.
 
 Haré germinar el vigor de David,
 enciendo una lámpara para mi Ungido.
 A sus enemigos los vestiré de ignominia,
-sobre él brillará mi diadema.»
+sobre él brillará mi diadema».
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

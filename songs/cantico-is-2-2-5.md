@@ -13,13 +13,13 @@ encumbrado sobre las montañas.
 
 Hacia él confluirán los gentiles,
 caminarán pueblos numerosos.
-Dirán : «Venid, subamos al monte del Señor,
+Dirán: «Venid, subamos al monte del Señor,
 a la casa del Dios de Jacob:
 
-Él nos instruirá en sus caminos,
+Él nos instruirá en sus caminos
 y marcharemos por sus sendas;
-porque de Sión saldrá la Ley,
-de Jerusalén la palabra del Señor.»
+porque de Sión saldrá la ley,
+de Jerusalén, la palabra del Señor».
 
 Será el árbitro de las naciones,
 el juez de pueblos numerosos.
@@ -29,7 +29,7 @@ de las lanzas, podaderas.
 No alzará la espada pueblo contra pueblo,
 no se adiestrarán para la guerra.
 
-Casa de Jacob, ven;
+Casa de Jacob, ven,
 caminemos a la luz del Señor.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

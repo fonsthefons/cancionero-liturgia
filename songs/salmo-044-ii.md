@@ -7,8 +7,8 @@ horas:
 ---
 
 Escucha, hija, mira: inclina el oído,
-olvida tu pueblo y la casa paterna:
-prendado está el rey de tu belleza,
+olvida tu pueblo y la casa paterna;
+prendado está el rey de tu belleza:
 póstrate ante él, que él es tu señor.
 La ciudad de Tiro viene con regalos,
 los pueblos más ricos buscan tu favor.

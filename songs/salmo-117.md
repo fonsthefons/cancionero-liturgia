@@ -30,7 +30,7 @@ veré la derrota de mis adversarios.
 Mejor es refugiarse en el Señor
 que fiarse de los hombres,
 mejor es refugiarse en el Señor
-que confiar en los magnates.
+que fiarse de los jefes.
 
 Todos los pueblos me rodeaban,
 en el nombre del Señor los rechacé;
@@ -47,7 +47,7 @@ el Señor es mi fuerza y mi energía,
 
 Escuchad: hay cantos de victoria
 en las tiendas de los justos:
-«La diestra del Señor es poderosa,
+«la diestra del Señor es poderosa,
 la diestra del Señor es excelsa,
 la diestra del Señor es poderosa.»
 
@@ -59,10 +59,10 @@ pero no me entregó a la muerte.
 Abridme las puertas del triunfo,
 y entraré para dar gracias al Señor.
 
-Esta es la puerta del Señor:
+-Ésta es la puerta del Señor:
 los vencedores entrarán por ella.
 
-Te doy gracias porque me escuchaste
+-Te doy gracias porque me escuchaste
 y fuiste mi salvación.
 
 La piedra que desecharon los arquitectos
@@ -75,11 +75,11 @@ sea nuestra alegría y nuestro gozo.
 Señor, danos la salvación;
 Señor, danos prosperidad.
 
-Bendito el que viene en nombre del Señor,
+-Bendito el que viene en nombre del Señor,
 os bendecimos desde la casa del Señor;
-el Señor es Dios: él nos ilumina.
+el Señor es Dios, él nos ilumina.
 
-Ordenad una procesión con ramos
+-Ordenad una procesión con ramos
 hasta los ángulos del altar.
 
 Tú eres mi Dios, te doy gracias;

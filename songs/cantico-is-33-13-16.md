@@ -10,12 +10,12 @@ Los lejanos, escuchad lo que he hecho;
 los cercanos, reconoced mi fuerza.
 
 Temen en Sión los pecadores,
-y un temblor se apodera de los perversos:
+y un temblor agarra a los perversos:
 «¿Quién de nosotros habitará un fuego devorador,
-quién de nosotros habitará una hoguera perpetua?».
+quién de nosotros habitará una hoguera perpetua?»
 
 El que procede con justicia y habla con rectitud
-y rehúsa el lucro de la opresión;
+y rehúsa el lucro de la opresión,
 el que sacude la mano rechazando el soborno
 y tapa su oído a propuestas sanguinarias,
 el que cierra los ojos para no ver la maldad:

@@ -12,7 +12,7 @@ ilumine su rostro sobre nosotros;
 conozca la tierra tus caminos,
 todos los pueblos tu salvación.
 
-¡Oh Dios!, que te alaben los pueblos,
+Oh Dios, que te alaben los pueblos,
 que todos los pueblos te alaben.
 
 Que canten de alegría las naciones,
@@ -20,7 +20,7 @@ porque riges el mundo con justicia,
 riges los pueblos con rectitud
 y gobiernas las naciones de la tierra.
 
-¡Oh Dios!, que te alaben los pueblos,
+Oh Dios, que te alaben los pueblos,
 que todos los pueblos te alaben.
 
 La tierra ha dado su fruto,

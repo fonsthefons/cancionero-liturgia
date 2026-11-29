@@ -18,7 +18,7 @@ el Señor es piadoso y clemente.
 
 Él da alimento a sus fieles,
 recordando siempre su alianza;
-mostró a su pueblo la fuerza de su poder,
+mostró a su pueblo la fuerza de su obrar,
 dándoles la heredad de los gentiles.
 
 Justicia y verdad son las obras de sus manos,

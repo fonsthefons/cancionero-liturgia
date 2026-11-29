@@ -11,7 +11,7 @@ Es bueno dar gracias al Señor
 y tocar para tu nombre, oh Altísimo,
 proclamar por la mañana tu misericordia
 y de noche tu fidelidad,
-con arpas de diez cuerdas y laúdes
+con arpas de diez cuerdas y laúdes,
 sobre arpegios de cítaras.
 
 Tus acciones, Señor, son mi alegría,
@@ -31,11 +31,11 @@ Porque tus enemigos, Señor, perecerán,
 los malhechores serán dispersados;
 pero a mí me das la fuerza de un búfalo
 y me unges con aceite nuevo.
-Mis ojos no temerán a mis enemigos,
+Mis ojos despreciarán a mis enemigos,
 mis oídos escucharán su derrota.
 
-El justo crecerá como una palmera
-y se alzará como un cedro del Líbano:
+El justo crecerá como una palmera,
+se alzará como un cedro del Líbano:
 plantado en la casa del Señor,
 crecerá en los atrios de nuestro Dios;
 

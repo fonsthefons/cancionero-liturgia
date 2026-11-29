@@ -6,9 +6,9 @@ horas:
   - completas/domingo_segundas_completas/salmo
 ---
 
-Tú que habitas al amparo del Altísimo,
+Tú que habitas al Amparo del Altísimo,
 que vives a la sombra del Omnipotente,
-di al Señor: «Refugio mío, alcázar mío.
+di al Señor: «Refugio mío, alcázar mío,
 Dios mío, confío en ti.»
 
 Él te librará de la red del cazador,
@@ -26,8 +26,8 @@ Caerán a tu izquierda mil,
 diez mil a tu derecha;
 a ti no te alcanzará.
 
-Tan sólo abre tus ojos
-y verás la paga de los malvados,
+Nada más mirar con tus ojos,
+verás la paga de los malvados,
 porque hiciste del Señor tu refugio,
 tomaste al Altísimo por defensa.
 
@@ -46,8 +46,8 @@ lo protegeré porque conoce mi nombre,
 me invocará y lo escucharé.
 
 Con él estaré en la tribulación,
-lo defenderé, lo glorificaré;
-lo saciaré de largos días,
+lo defenderé, lo glorificaré,
+lo saciaré de largos días
 y le haré ver mi salvación.»
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

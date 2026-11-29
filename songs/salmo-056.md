@@ -11,7 +11,7 @@ que mi alma se refugia en ti;
 me refugio a la sombra de tus alas
 mientras pasa la calamidad.
 
-Invoco al Dios Altísimo,
+Invoco al Dios altísimo,
 al Dios que hace tanto por mí:
 desde el cielo me enviará la salvación,
 confundirá a los que ansían matarme,
@@ -25,7 +25,7 @@ su lengua es una espada afilada.
 Elévate sobre el cielo, Dios mío,
 y llene la tierra tu gloria.
 
-Han tendido una red a mis pasos
+Han tendido una red a mis pasos,
 para que sucumbiera;
 me han cavado delante una fosa,
 pero han caído en ella.

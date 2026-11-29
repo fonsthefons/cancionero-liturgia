@@ -7,7 +7,7 @@ horas:
   - semana_iii/domingo/laudes/cantico
 ---
 
-Creaturas todas del Señor, bendecid al Señor,
+Criaturas todas del Señor, bendecid al Señor,
 ensalzadlo con himnos por los siglos.
 
 Ángeles del Señor, bendecid al Señor;
@@ -49,7 +49,7 @@ aves del cielo, bendecid al Señor.
 Fieras y ganados, bendecid al Señor,
 ensalzadlo con himnos por los siglos.
 
-Hijos de los hombres, bendecid al Señor;
+Hijos de los hombres, bendecid al Señor
 bendiga Israel al Señor.
 
 Sacerdotes del Señor, bendecid al Señor;
@@ -61,7 +61,7 @@ santos y humildes de corazón, bendecid al Señor.
 Ananías, Azarías y Misael, bendecid al Señor,
 ensalzadlo con himnos por los siglos.
 
-Bendigamos al Padre, al Hijo y al Espíritu Santo,
+Bendigamos al Padre y al Hijo con el Espíritu Santo,
 ensalcémoslo con himnos por los siglos.
 
 Bendito el Señor en la bóveda del cielo,

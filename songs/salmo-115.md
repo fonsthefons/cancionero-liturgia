@@ -18,8 +18,8 @@ invocando su nombre.
 Cumpliré al Señor mis votos
 en presencia de todo el pueblo.
 
-Vale mucho a los ojos del Señor
-la vida de sus fieles.
+Mucho le cuesta al Señor
+la muerte de sus fieles.
 Señor, yo soy tu siervo,
 siervo tuyo, hijo de tu esclava:
 rompiste mis cadenas.

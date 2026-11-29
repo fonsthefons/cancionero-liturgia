@@ -18,11 +18,11 @@ Tañed para el Señor, fieles suyos,
 dad gracias a su nombre santo;
 su cólera dura un instante;
 su bondad, de por vida;
-al atardecer nos visita el llanto,
+al atardecer nos visita el llanto;
 por la mañana, el júbilo.
 
 Yo pensaba muy seguro:
-«No vacilaré jamás.»
+«No vacilaré jamás»
 Tu bondad, Señor, me aseguraba
 el honor y la fuerza;
 pero escondiste tu rostro,

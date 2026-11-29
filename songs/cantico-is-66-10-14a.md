@@ -10,24 +10,24 @@ Festejad a Jerusalén, gozad con ella,
 todos los que la amáis,
 alegraos de su alegría,
 los que por ella llevasteis luto;
-a su pecho seréis alimentados
-y os saciaréis de sus consuelos
+mamaréis a sus pechos
+y os saciaréis de sus consuelos,
 y apuraréis las delicias
-de sus pechos abundantes.
+de sus ubres abundantes.
 
 Porque así dice el Señor:
-«Yo haré derivar hacia ella
-como un río la paz,
+«Yo haré derivar hacia ella,
+como un río, la paz,
 como un torrente en crecida,
 las riquezas de las naciones.
 
 Llevarán en brazos a sus criaturas
 y sobre las rodillas las acariciarán;
 como a un niño a quien su madre consuela,
-así os consolaré yo
+así os consolaré yo,
 y en Jerusalén seréis consolados.
 
-Al verlo se alegrará vuestro corazón
+Al verlo, se alegrará vuestro corazón,
 y vuestros huesos florecerán como un prado.»
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

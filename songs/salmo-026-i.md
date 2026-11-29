@@ -25,7 +25,7 @@ Una cosa pido al Señor,
 eso buscaré:
 habitar en la casa del Señor
 por los días de mi vida;
-gozar de la dulzura del Señor
+gozar de la dulzura del Señor,
 contemplando su templo.
 
 Él me protegerá en su tienda

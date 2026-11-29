@@ -21,9 +21,9 @@ porque el Señor es un Dios que sabe;
 Se rompen los arcos de los valientes,
 mientras los cobardes se ciñen de valor;
 los hartos se contratan por el pan,
-mientras los hambrientos no tienen ya que trabajar;
+mientras los hambrientos engordan;
 la mujer estéril da a luz siete hijos,
-mientras la madre de muchos se marchita.
+mientras la madre de muchos queda baldía.
 
 El Señor da la muerte y la vida,
 hunde en el abismo y levanta;
@@ -44,7 +44,7 @@ porque el hombre no triunfa por su fuerza.
 El Señor desbarata a sus contrarios,
 el Altísimo truena desde el cielo,
 el Señor juzga hasta el confín de la tierra.
-él da fuerza a su Rey,
+Él da fuerza a su Rey,
 exalta el poder de su Ungido.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

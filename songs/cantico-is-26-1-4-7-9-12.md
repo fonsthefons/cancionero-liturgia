@@ -15,7 +15,7 @@ su ánimo está firme y mantiene la paz,
 porque confía en ti.
 
 Confiad siempre en el Señor,
-porque el Señor es la Roca perpetua:
+porque el Señor es la Roca perpetua.
 
 La senda del justo es recta.
 Tú allanas el sendero del justo;

@@ -31,9 +31,9 @@ en la ciudad del Señor de los ejércitos,
 en la ciudad de nuestro Dios:
 que Dios la ha fundado para siempre.
 
-¡Oh Dios!, meditamos tu misericordia
+Oh Dios, meditamos tu misericordia
 en medio de tu templo:
-como tu renombre, ¡oh Dios!, tu alabanza
+como tu renombre, oh Dios, tu alabanza
 llega al confín de la tierra;
 
 tu diestra está llena de justicia:
@@ -47,7 +47,7 @@ fijaos en sus baluartes,
 observad sus palacios,
 
 para poder decirle a la próxima generación:
-«Este es el Señor, nuestro Dios.»
+«Éste es el Señor, nuestro Dios.»
 Él nos guiará por siempre jamás.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

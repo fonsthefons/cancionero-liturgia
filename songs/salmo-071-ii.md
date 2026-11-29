@@ -14,13 +14,13 @@ y salvará la vida de los pobres;
 él rescatará sus vidas de la violencia,
 su sangre será preciosa a sus ojos.
 
-Que viva y que le traigan el oro de Saba;
-él intercederá por el pobre
-y lo bendecirá.
+Que viva y que le traigan el oro de Saba,
+que recen por él continuamente
+y lo bendigan todo el día.
 
 Que haya trigo abundante en los campos,
-y ondee en lo alto de los montes,
-den fruto como el Líbano,
+y susurre en lo alto de los montes;
+que den fruto como el Líbano,
 y broten las espigas como hierba del campo.
 
 Que su nombre sea eterno,
@@ -30,7 +30,7 @@ y lo proclamen dichoso todas las razas de la tierra.
 
 Bendito sea el Señor, Dios de Israel,
 el único que hace maravillas;
-bendito por siempre su nombre glorioso,
+bendito por siempre su nombre glorioso;
 que su gloria llene la tierra.
 ¡Amén, amén!
 

@@ -7,7 +7,7 @@ horas:
 ---
 
 Si el Señor no hubiera estado de nuestra parte
-—que lo diga Israel—,
+-que lo diga Israel-,
 si el Señor no hubiera estado de nuestra parte,
 cuando nos asaltaban los hombres,
 nos habrían tragado vivos:
@@ -19,10 +19,10 @@ nos habrían llegado hasta el cuello
 las aguas espumantes.
 
 Bendito el Señor, que no nos entregó
-como presa a sus dientes;
-hemos salvado la vida como un pájaro
+en presa a sus dientes;
+hemos salvado la vida, como un pájaro
 de la trampa del cazador:
-la trampa se rompió y escapamos.
+la trampa se rompió, y escapamos.
 
 Nuestro auxilio es el nombre del Señor,
 que hizo el cielo y la tierra.

@@ -20,7 +20,7 @@ el que considera despreciable al impío
 y honra a los que temen al Señor,
 
 el que no retracta lo que juró
-aún en daño propio,
+aun en daño propio,
 el que no presta dinero a usura
 ni acepta soborno contra el inocente.
 

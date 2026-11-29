@@ -31,7 +31,7 @@ no lo alcanzará.
 Tú eres mi refugio, me libras del peligro,
 me rodeas de cantos de liberación.
 
-Te instruiré y te enseñaré el camino que has de seguir,
+- Te instruiré y te enseñaré el camino que has de seguir,
 fijaré en ti mis ojos.
 
 No seáis irracionales como caballos y mulos,
@@ -42,7 +42,7 @@ Los malvados sufren muchas penas;
 al que confía en el Señor,
 la misericordia lo rodea.
 
-Alegraos, justos, y gozad con el Señor,
+Alegraos, justos, y gozad con el Señor;
 aclamadlo, los de corazón sincero.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

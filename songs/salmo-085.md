@@ -7,7 +7,7 @@ horas:
   - semana_iii/miercoles/laudes/salmo_1
 ---
 
-Inclina tu oído, Señor; escúchame,
+Inclina tu oído, Señor, escúchame,
 que soy un pobre desamparado;
 protege mi vida, que soy un fiel tuyo;
 salva a tu siervo, que confía en ti.
@@ -40,7 +40,7 @@ en el temor de tu nombre.
 
 Te alabaré de todo corazón, Dios mío;
 daré gloria a tu nombre por siempre,
-por tu grande piedad para conmigo,
+por tu gran piedad para conmigo,
 porque me salvaste del abismo profundo.
 
 Dios mío, unos soberbios se levantan contra mí,

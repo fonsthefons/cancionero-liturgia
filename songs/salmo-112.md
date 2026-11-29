@@ -15,7 +15,7 @@ alabado sea el nombre del Señor.
 
 El Señor se eleva sobre todos los pueblos,
 su gloria sobre los cielos.
-¿Quién como el Señor Dios nuestro,
+¿Quién como el Señor, Dios nuestro,
 que se eleva en su trono
 y se abaja para mirar
 al cielo y a la tierra?

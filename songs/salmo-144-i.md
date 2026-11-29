@@ -9,7 +9,7 @@ horas:
 Te ensalzaré, Dios mío, mi rey;
 bendeciré tu nombre por siempre jamás.
 
-Día tras día te bendeciré
+Día tras día, te bendeciré
 y alabaré tu nombre por siempre jamás.
 
 Grande es el Señor, merece toda alabanza,
@@ -27,14 +27,14 @@ y aclaman tus victorias.
 El Señor es clemente y misericordioso,
 lento a la cólera y rico en piedad;
 el Señor es bueno con todos,
-es cariñoso con todas sus creaturas.
+es cariñoso con todas sus criaturas.
 
-Que todas tus creaturas te den gracias, Señor,
+Que todas tus criaturas te den gracias, Señor,
 que te bendigan tus fieles;
 que proclamen la gloria de tu reinado,
 que hablen de tus hazañas;
 
-explicando tus proezas a los hombres,
+explicando tus hazañas a los hombres,
 la gloria y majestad de tu reinado.
 Tu reinado es un reinado perpetuo,
 tu gobierno va de edad en edad.

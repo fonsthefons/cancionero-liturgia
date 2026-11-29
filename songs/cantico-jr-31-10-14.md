@@ -8,7 +8,7 @@ horas:
 
 Escuchad, pueblos, la palabra del Señor,
 anunciadla en las islas remotas:
-«El que dispersó a Israel lo reunirá,
+«Él que dispersó a Israel lo reunirá,
 lo guardará como un pastor a su rebaño;
 porque el Señor redimió a Jacob,
 lo rescató de una mano más fuerte.»
@@ -24,7 +24,7 @@ Entonces se alegrará la doncella en la danza,
 gozarán los jóvenes y los viejos;
 convertiré su tristeza en gozo,
 los alegraré y aliviaré sus penas;
-alimentaré a los sacerdotes con manjares sustanciosos,
+alimentaré a los sacerdotes con enjundia,
 y mi pueblo se saciará de mis bienes.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

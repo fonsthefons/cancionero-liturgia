@@ -29,7 +29,7 @@ el Señor abre los ojos al ciego,
 el Señor endereza a los que ya se doblan,
 el Señor ama a los justos.
 
-El Señor guarda a los peregrinos;
+El Señor guarda a los peregrinos,
 sustenta al huérfano y a la viuda
 y trastorna el camino de los malvados.
 

@@ -9,7 +9,7 @@ horas:
 Voy a cantar la bondad y la justicia,
 para ti es mi música, Señor;
 voy a explicar el camino perfecto:
-¿Cuándo vendrás a mí?
+¿cuándo vendrás a mí?
 
 Andaré con rectitud de corazón
 dentro de mi casa;
@@ -29,7 +29,7 @@ no los soportaré.
 Pongo mis ojos en los que son leales,
 ellos vivirán conmigo;
 el que sigue un camino perfecto,
-ése me servirá.
+ese me servirá.
 
 No habitará en mi casa
 quien comete fraudes;

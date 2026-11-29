@@ -20,17 +20,17 @@ se obstina en el mal camino,
 no rechaza la maldad.
 
 Señor, tu misericordia llega al cielo,
-tu fidelidad hasta las nubes,
-tu justicia hasta las altas cordilleras;
+tu fidelidad hasta las nubes;
+tu justicia hasta las altas cordilleras,
 tus sentencias son como el océano inmenso.
 
 Tú socorres a hombres y animales;
-¡qué inapreciable es tu misericordia, oh Dios!;
+¡qué inapreciable es tu misericordia, oh Dios!,
 los humanos se acogen a la sombra de tus alas;
 
 se nutren de lo sabroso de tu casa,
 les das a beber del torrente de tus delicias,
-porque en ti está la fuente viva
+porque en ti está la fuente viva,
 y tu luz nos hace ver la luz.
 
 Prolonga tu misericordia con los que te reconocen,

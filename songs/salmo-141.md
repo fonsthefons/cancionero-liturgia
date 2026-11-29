@@ -16,14 +16,14 @@ Pero tú conoces mis senderos,
 y que en el camino por donde avanzo
 me han escondido una trampa.
 
-Me vuelvo a la derecha y miro:
+Mira a la derecha, fíjate:
 nadie me hace caso;
 no tengo adónde huir,
 nadie mira por mi vida.
 
 A ti grito, Señor;
 te digo: «Tú eres mi refugio
-y mi heredad en el país de la vida.»
+y mi lote en el país de la vida».
 
 Atiende a mis clamores,
 que estoy agotado;

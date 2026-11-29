@@ -30,7 +30,7 @@ Postraos ante el Señor en el atrio sagrado,
 tiemble en su presencia la tierra toda;
 decid a los pueblos: «El Señor es rey,
 él afianzó el orbe, y no se moverá;
-él gobierna a los pueblos rectamente.»
+él gobierna a los pueblos rectamente».
 
 Alégrese el cielo, goce la tierra,
 retumbe el mar y cuanto lo llena;

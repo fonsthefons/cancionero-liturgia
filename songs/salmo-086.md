@@ -22,7 +22,7 @@ todos han nacido en ella;
 el Altísimo en persona la ha fundado.»
 
 El Señor escribirá en el registro de los pueblos:
-«Éste ha nacido allí.»
+«Este ha nacido allí.»
 Y cantarán mientras danzan:
 «Todas mis fuentes están en ti.»
 

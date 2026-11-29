@@ -11,9 +11,9 @@ aclamad a Dios con gritos de júbilo;
 porque el Señor es sublime y terrible,
 emperador de toda la tierra.
 
-El nos somete los pueblos
+Él nos somete los pueblos
 y nos sojuzga las naciones;
-El nos escogió por heredad suya:
+Él nos escogió por heredad suya:
 gloria de Jacob, su amado.
 
 Dios asciende entre aclamaciones;
@@ -27,9 +27,9 @@ Dios reina sobre las naciones,
 Dios se sienta en su trono sagrado.
 
 Los príncipes de los gentiles se reúnen
-con el pueblo del Dios de Abraham;
+con el pueblo del Dios de Abrahán;
 porque de Dios son los grandes de la tierra,
-y él es excelso.
+y Él es excelso.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,

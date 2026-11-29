@@ -24,7 +24,7 @@ y haré que caminéis según mis preceptos,
 y que guardéis y cumpláis mis mandatos.
 
 Y habitaréis en la tierra que di a vuestros padres.
-Vosotros seréis mi pueblo
+Vosotros seréis mi pueblo,
 y yo seré vuestro Dios.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.

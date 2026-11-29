@@ -8,7 +8,7 @@ horas:
 ---
 
 Protégeme, Dios mío, que me refugio en ti;
-yo digo al Señor: «Tú eres mi bien.»
+yo digo al Señor: «Tú eres mi bien».
 Los dioses y señores de la tierra
 no me satisfacen.
 
@@ -17,7 +17,7 @@ de dioses extraños;
 no derramaré sus libaciones con mis manos,
 ni tomaré sus nombres en mis labios.
 
-El Señor es mi heredad y mi copa;
+El Señor es el lote de mi heredad y mi copa;
 mi suerte está en tu mano:
 me ha tocado un lote hermoso,
 me encanta mi heredad.

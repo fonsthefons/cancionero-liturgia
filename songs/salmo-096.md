@@ -11,7 +11,7 @@ se alegran las islas innumerables.
 Tiniebla y nube lo rodean,
 justicia y derecho sostienen su trono.
 
-Delante de él avanza fuego
+Delante de él avanza fuego,
 abrasando en torno a los enemigos;
 sus relámpagos deslumbran el orbe,
 y, viéndolos, la tierra se estremece.

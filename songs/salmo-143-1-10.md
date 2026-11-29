@@ -15,14 +15,14 @@ baluarte donde me pongo a salvo,
 mi escudo y mi refugio,
 que me somete los pueblos.
 
-Señor, ¿qué es el hombre para que te fijes en él?
-¿Qué los hijos de Adán para que pienses en ellos?
+Señor, ¿qué es el hombre para que te fijes en él?;
+¿qué los hijos de Adán para que pienses en ellos?
 El hombre es igual que un soplo;
 sus días, una sombra que pasa.
 
-Señor, inclina tu cielo y desciende,
-toca los montes, y echarán humo,
-fulmina el rayo y dispérsalos,
+Señor, inclina tu cielo y desciende;
+toca los montes, y echarán humo;
+fulmina el rayo y dispérsalos;
 dispara tus saetas y desbarátalos.
 
 Extiende la mano desde arriba:

@@ -12,9 +12,9 @@ dad vítores al Dios de Jacob:
 acompañad, tocad los panderos,
 las cítaras templadas y las arpas;
 tocad la trompeta por la luna nueva,
-por la luna llena, que es nuestra fiesta;
+por la luna llena, que es nuestra fiesta.
 
-porque es una ley de Israel,
+Porque es una ley de Israel,
 un precepto del Dios de Jacob,
 una norma establecida para José
 al salir de Egipto.
@@ -28,13 +28,13 @@ te respondí oculto entre los truenos,
 te puse a prueba junto a la fuente de Meribá.
 
 Escucha, pueblo mío, doy testimonio contra ti;
-¡ojalá me escuchases, Israel!
+¡ojalá me escuchases Israel!
 
 No tendrás un dios extraño,
 no adorarás un dios extranjero;
-yo soy el Señor Dios tuyo,
+yo soy el Señor, Dios tuyo,
 que te saqué del país de Egipto;
-abre tu boca y yo la saciaré.
+abre la boca que te la llene.»
 
 Pero mi pueblo no escuchó mi voz,
 Israel no quiso obedecer:
@@ -49,7 +49,7 @@ y volvería mi mano contra sus adversarios;
 los que aborrecen al Señor te adularían,
 y su suerte quedaría fijada;
 te alimentaría con flor de harina,
-te saciaría con miel silvestre.»
+te saciaría con miel silvestre.
 
 Gloria al Padre, y al Hijo, y al Espíritu Santo.
 Como era en el principio, ahora y siempre,
