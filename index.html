@@ -612,6 +612,22 @@ body.drawer-open {
     font-size: 1rem;
 }
 
+.horas-session {
+    margin-left: 8px;
+    padding: 2px 8px;
+    min-height: 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+
+@media (pointer: coarse) {
+    .horas-session {
+        min-height: 36px;
+        padding: 6px 10px;
+    }
+}
+
 .subtag-index {
     padding-left: 1em;
 }
@@ -1243,6 +1259,7 @@ body.tour-on .drawer .nav {
     .controls,
     .formula-pick,
     .syllables-toggle,
+    .horas-session,
     .print-dialog {
         display: none !important;
     }
@@ -1437,7 +1454,7 @@ body.tour-on .drawer .nav {
   <details class="tag-index" id="horas"><summary><h2>Liturgia de las Horas</h2></summary>
 <details class="subtag-index" id="horas-semana_i"><summary><h3>Semana I</h3></summary>
 <details class="subtag-index" id="horas-semana_i-domingo"><summary><h4>Domingo</h4></summary>
-<details class="subtag-index" id="horas-semana_i-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-como_una_ofrenda_de_la_tarde,song-salmo-140-1-9,song-salmo-141,song-cantico-flp-2-6-11,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-como_una_ofrenda_de_la_tarde">Himno: 56. Como una ofrenda de la tarde</a></li>
@@ -1452,7 +1469,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-domingo-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-domingo-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-es_domingo_una_luz_nueva,song-salmo-062-2-9,song-cantico-dn-3-57-88-56,song-salmo-149,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-es_domingo_una_luz_nueva">Himno: 70. Es domingo; una luz nueva</a></li>
@@ -1466,7 +1483,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-quedate_con_nosotros,song-salmo-109-1-5-7,song-salmo-113-a,song-cantico-aleluya_la_salvacion_y_la_gloria,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-quedate_con_nosotros">Himno: 107. Quédate con nosotros</a></li>
@@ -1484,7 +1501,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_i-lunes"><summary><h4>Lunes</h4></summary>
-<details class="subtag-index" id="horas-semana_i-lunes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-lunes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-mis_ojos_mis_pobres_ojos,song-salmo-005-2-10-12-13,song-cantico-1cro-29-10-13,song-salmo-028,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-mis_ojos_mis_pobres_ojos">Himno: 90. Mis ojos, mis pobres ojos</a></li>
@@ -1498,7 +1515,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-lunes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-lunes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-hora_de_la_tarde_fin_de_las_labores,song-salmo-010,song-salmo-014,song-cantico-ef-1-3-10,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-hora_de_la_tarde_fin_de_las_labores">Himno: 77. Hora de la tarde, fin de las labores</a></li>
@@ -1515,7 +1532,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_i-martes"><summary><h4>Martes</h4></summary>
-<details class="subtag-index" id="horas-semana_i-martes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-martes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-en_esta_luz_del_nuevo_dia,song-salmo-023,song-cantico-tb-13-1-10,song-salmo-032,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-en_esta_luz_del_nuevo_dia">Himno: 66. En esta luz del nuevo día</a></li>
@@ -1529,7 +1546,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-martes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-martes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-libra_mis_ojos_de_la_muerte,song-salmo-019,song-salmo-020-2-8-14,song-cantico-ap-4-11-5-9-10-12,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-libra_mis_ojos_de_la_muerte">Himno: 83. Libra mis ojos de la muerte</a></li>
@@ -1546,7 +1563,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_i-miercoles"><summary><h4>Miércoles</h4></summary>
-<details class="subtag-index" id="horas-semana_i-miercoles-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-miercoles-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-buenos_dias_senor,song-salmo-035,song-cantico-jdt-16-2-3-15-19,song-salmo-046,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-buenos_dias_senor">Himno: 19. Buenos días Señor</a></li>
@@ -1560,7 +1577,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-miercoles-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-miercoles-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-amo_senor_tus_sendas_y_me_es_suave_la_carga,song-salmo-026-i,song-salmo-026-ii,song-cantico-col-1-12-20,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-amo_senor_tus_sendas_y_me_es_suave_la_carga">Himno: 8. Amo, Señor, tus sendas, y me es suave la carga</a></li>
@@ -1577,7 +1594,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_i-jueves"><summary><h4>Jueves</h4></summary>
-<details class="subtag-index" id="horas-semana_i-jueves-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-jueves-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-comienzan_los_relojes,song-salmo-056,song-cantico-jr-31-10-14,song-salmo-047,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-comienzan_los_relojes">Himno: 54. Comienzan los relojes</a></li>
@@ -1591,7 +1608,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-jueves-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-jueves-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-este_es_el_tiempo_en_que_llegas,song-salmo-029,song-salmo-031,song-cantico-ap-11-17-18-12-10b-12a,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-este_es_el_tiempo_en_que_llegas">Himno: 73. Este es el tiempo en que llegas</a></li>
@@ -1608,7 +1625,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_i-viernes"><summary><h4>Viernes</h4></summary>
-<details class="subtag-index" id="horas-semana_i-viernes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-viernes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-asi_te_necesito,song-salmo-050,song-cantico-is-45-15-25,song-salmo-099,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-asi_te_necesito">Himno: 10. Así te necesito</a></li>
@@ -1622,7 +1639,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_i-viernes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_i-viernes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-en_esta_tarde_cristo_del_calvario,song-salmo-040,song-salmo-045,song-cantico-ap-15-3-4,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-en_esta_tarde_cristo_del_calvario">Himno: 67. En esta tarde, Cristo del Calvario</a></li>
@@ -1639,7 +1656,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_i-sabado"><summary><h4>Sábado</h4></summary>
-<details class="subtag-index" id="horas-semana_i-sabado-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_i-sabado-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-gracias_senor_por_la_aurora,song-salmo-118-145-152,song-cantico-ex-15-1-4-8-13-17-18,song-salmo-116,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-gracias_senor_por_la_aurora">Himno: 76. Gracias, Señor, por la aurora</a></li>
@@ -1657,7 +1674,7 @@ body.tour-on .drawer .nav {
 </details>
 <details class="subtag-index" id="horas-semana_ii"><summary><h3>Semana II</h3></summary>
 <details class="subtag-index" id="horas-semana_ii-domingo"><summary><h4>Domingo</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-luz_que_te_entregas,song-salmo-118-105-112,song-salmo-015,song-cantico-flp-2-6-11,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-luz_que_te_entregas">Himno: 86. Luz que te entregas</a></li>
@@ -1672,7 +1689,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-domingo-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-domingo-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-somos_el_pueblo_de_la_pascua,song-salmo-117,song-cantico-bendito_eres_senor_dios_de_nuestros_padres,song-salmo-150,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-somos_el_pueblo_de_la_pascua">Himno: 275. Somos el pueblo de la Pascua</a></li>
@@ -1687,7 +1704,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-nos_dijeron_de_noche,song-salmo-109-1-5-7,song-salmo-113-b,song-cantico-aleluya_la_salvacion_y_la_gloria,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-nos_dijeron_de_noche">Himno: 94. Nos dijeron de noche</a></li>
@@ -1705,7 +1722,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_ii-lunes"><summary><h4>Lunes</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-lunes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-lunes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-hoy_que_se_que_mi_vida_es_un_desierto,song-salmo-041,song-cantico-sir-36-1-7-13-16,song-salmo-018-a,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-hoy_que_se_que_mi_vida_es_un_desierto">Himno: 78. Hoy que sé que mi vida es un desierto</a></li>
@@ -1719,7 +1736,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-lunes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-lunes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-ahora_que_la_noche_es_tan_pura,song-salmo-044-i,song-salmo-044-ii,song-cantico-ef-1-3-10,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-ahora_que_la_noche_es_tan_pura">Himno: 2. Ahora que la noche es tan pura</a></li>
@@ -1736,7 +1753,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_ii-martes"><summary><h4>Martes</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-martes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-martes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-porque_senor_yo_te_he_visto,song-salmo-042,song-cantico-is-38-10-14-17-20,song-salmo-064,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-porque_senor_yo_te_he_visto">Himno: 104. Porque, Señor, yo te he visto</a></li>
@@ -1750,7 +1767,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-martes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-martes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-la_noche_no_interrumpe_tu_historia,song-salmo-048-i,song-salmo-048-ii,song-cantico-ap-4-11-5-9-10-12,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-la_noche_no_interrumpe_tu_historia">Himno: 82. La noche no interrumpe tu historia</a></li>
@@ -1767,7 +1784,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_ii-miercoles"><summary><h4>Miércoles</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-miercoles-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-miercoles-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-estate_senor_conmigo,song-salmo-076,song-cantico-1s-2-1-10,song-salmo-096,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-estate_senor_conmigo">Himno: 71. Estate, Señor, conmigo</a></li>
@@ -1781,7 +1798,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-miercoles-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-miercoles-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-padre_has_de_oir,song-salmo-061,song-salmo-066,song-cantico-col-1-12-20,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-padre_has_de_oir">Himno: 97. Padre: has de oír</a></li>
@@ -1798,7 +1815,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_ii-jueves"><summary><h4>Jueves</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-jueves-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-jueves-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-alfarero_del_hombre,song-salmo-079,song-cantico-is-12-1-6,song-salmo-080,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-alfarero_del_hombre">Himno: 6. Alfarero del hombre</a></li>
@@ -1812,7 +1829,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-jueves-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-jueves-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-tras_el_temblor_opaco_de_las_lagrimas,song-salmo-071-i,song-salmo-071-ii,song-cantico-ap-11-17-18-12-10b-12a,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-tras_el_temblor_opaco_de_las_lagrimas">Himno: 292. Tras el temblor opaco de las lágrimas</a></li>
@@ -1829,7 +1846,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_ii-viernes"><summary><h4>Viernes</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-viernes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-viernes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-por_el_dolor_creyente_que_brota_del_pecado,song-salmo-050,song-cantico-ha-3-2-4-13a-15-19,song-salmo-147,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-por_el_dolor_creyente_que_brota_del_pecado">Himno: 102. Por el dolor creyente que brota del pecado</a></li>
@@ -1843,7 +1860,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_ii-viernes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-viernes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-el_dolor_extendido_por_tu_cuerpo,song-salmo-114,song-salmo-120,song-cantico-ap-15-3-4,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-el_dolor_extendido_por_tu_cuerpo">Himno: 63. El dolor extendido por tu cuerpo</a></li>
@@ -1860,7 +1877,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_ii-sabado"><summary><h4>Sábado</h4></summary>
-<details class="subtag-index" id="horas-semana_ii-sabado-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_ii-sabado-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-padre_nuestro,song-salmo-091,song-cantico-dt-32-1-12,song-salmo-008,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-padre_nuestro">Himno: 98. Padre nuestro</a></li>
@@ -1878,7 +1895,7 @@ body.tour-on .drawer .nav {
 </details>
 <details class="subtag-index" id="horas-semana_iii"><summary><h3>Semana III</h3></summary>
 <details class="subtag-index" id="horas-semana_iii-domingo"><summary><h4>Domingo</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-acuerdate_de_jesucristo,song-salmo-112,song-salmo-115,song-cantico-flp-2-6-11,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-acuerdate_de_jesucristo">Himno: 1. Acuérdate de Jesucristo</a></li>
@@ -1893,7 +1910,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-domingo-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-domingo-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-cristo_alegria_del_mundo,song-salmo-092,song-cantico-dn-3-57-88-56,song-salmo-148,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-cristo_alegria_del_mundo">Himno: 58. Cristo, alegría del mundo</a></li>
@@ -1907,7 +1924,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-que_ves_en_la_noche,song-salmo-109-1-5-7,song-salmo-110,song-cantico-aleluya_la_salvacion_y_la_gloria,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-que_ves_en_la_noche">Himno: 106. ¿Qué ves en la noche?</a></li>
@@ -1925,7 +1942,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iii-lunes"><summary><h4>Lunes</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-lunes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-lunes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-llenando_el_mundo_el_sol_abre,song-salmo-083,song-cantico-is-2-2-5,song-salmo-095,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-llenando_el_mundo_el_sol_abre">Himno: 84. Llenando el mundo, el sol abre</a></li>
@@ -1939,7 +1956,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-lunes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-lunes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-muchas_veces_senor_a_la_hora_decima,song-salmo-122,song-salmo-123,song-cantico-ef-1-3-10,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-muchas_veces_senor_a_la_hora_decima">Himno: 91. Muchas veces, Señor, a la hora décima</a></li>
@@ -1956,7 +1973,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iii-martes"><summary><h4>Martes</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-martes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-martes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-senor_el_dia_empieza,song-salmo-084,song-cantico-is-26-1-4-7-9-12,song-salmo-066,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-senor_el_dia_empieza">Himno: 273. Señor, el día empieza</a></li>
@@ -1970,7 +1987,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-martes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-martes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-estoy_senor_en_la_ribera_sola,song-salmo-124,song-salmo-130,song-cantico-ap-4-11-5-9-10-12,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-estoy_senor_en_la_ribera_sola">Himno: 74. Estoy, Señor, en la ribera sola</a></li>
@@ -1987,7 +2004,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iii-miercoles"><summary><h4>Miércoles</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-miercoles-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-miercoles-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-siempre_es_hora_de_la_gracia,song-salmo-085,song-cantico-is-33-13-16,song-salmo-097,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-siempre_es_hora_de_la_gracia">Himno: 274. Siempre es hora de la gracia</a></li>
@@ -2001,7 +2018,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-miercoles-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-miercoles-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-ignorando_mi_vida,song-salmo-125,song-salmo-126,song-cantico-col-1-12-20,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-ignorando_mi_vida">Himno: 79. Ignorando mi vida</a></li>
@@ -2018,7 +2035,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iii-jueves"><summary><h4>Jueves</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-jueves-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-jueves-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-autor_del_cielo_y_el_suelo,song-salmo-086,song-cantico-is-40-10-17,song-salmo-098,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-autor_del_cielo_y_el_suelo">Himno: 12. Autor del cielo y el suelo</a></li>
@@ -2032,7 +2049,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-jueves-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-jueves-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-este_es_el_dia_del_senor,song-salmo-131-i,song-salmo-131-ii,song-cantico-ap-11-17-18-12-10b-12a,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-este_es_el_dia_del_senor">Himno: 72. Éste es el día del Señor</a></li>
@@ -2049,7 +2066,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iii-viernes"><summary><h4>Viernes</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-viernes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-viernes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-la_noche_el_caos_el_terror,song-salmo-050,song-cantico-jr-14-17-21,song-salmo-099,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-la_noche_el_caos_el_terror">Himno: 81. La noche, el caos, el terror</a></li>
@@ -2063,7 +2080,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iii-viernes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-viernes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-quien_es_este_que_viene,song-salmo-134-i,song-salmo-134-ii,song-cantico-ap-15-3-4,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-quien_es_este_que_viene">Himno: 108. ¿Quién es éste que viene?</a></li>
@@ -2080,7 +2097,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iii-sabado"><summary><h4>Sábado</h4></summary>
-<details class="subtag-index" id="horas-semana_iii-sabado-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iii-sabado-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-al_filo_de_los_gallos,song-salmo-118-145-152,song-cantico-sb-9-1-6-9-11,song-salmo-116,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-al_filo_de_los_gallos">Himno: 3. Al filo de los gallos</a></li>
@@ -2098,7 +2115,7 @@ body.tour-on .drawer .nav {
 </details>
 <details class="subtag-index" id="horas-semana_iv"><summary><h3>Semana IV</h3></summary>
 <details class="subtag-index" id="horas-semana_iv-domingo"><summary><h4>Domingo</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-domingo-primeras_visperas"><summary><h5>Primeras Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-no_se_de_donde_brota_la_tristeza_que_tengo,song-salmo-121,song-salmo-129,song-cantico-flp-2-6-11,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-no_se_de_donde_brota_la_tristeza_que_tengo">Himno: 93. No sé de dónde brota la tristeza que tengo</a></li>
@@ -2113,7 +2130,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-domingo-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-domingo-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-en_el_nombre_del_padre_del_hijo_y_del_espiritu,song-salmo-117,song-cantico-bendito_eres_senor_dios_de_nuestros_padres,song-salmo-150,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-en_el_nombre_del_padre_del_hijo_y_del_espiritu">Himno: 65. En el nombre del Padre, del Hijo y del Espíritu</a></li>
@@ -2128,7 +2145,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-domingo-segundas_visperas"><summary><h5>Segundas Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-cuando_la_muerte_sea_vencida,song-salmo-109-1-5-7,song-salmo-111,song-cantico-aleluya_la_salvacion_y_la_gloria,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-cuando_la_muerte_sea_vencida">Himno: 60. Cuando la muerte sea vencida</a></li>
@@ -2146,7 +2163,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iv-lunes"><summary><h4>Lunes</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-lunes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-lunes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-crece_la_luz_bajo_tu_hermosa_mano,song-salmo-089,song-cantico-is-42-10-16,song-salmo-134-1-12,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-crece_la_luz_bajo_tu_hermosa_mano">Himno: 57. Crece la luz bajo tu hermosa mano</a></li>
@@ -2160,7 +2177,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-lunes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-lunes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-y_dijo_el_senor_dios_en_el_principio,song-salmo-135-i,song-salmo-135-ii,song-cantico-ef-1-3-10,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-y_dijo_el_senor_dios_en_el_principio">Himno: 295. Y dijo el Señor Dios en el principio</a></li>
@@ -2177,7 +2194,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iv-martes"><summary><h4>Martes</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-martes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-martes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-senor_de_nuestras_horas,song-salmo-100,song-cantico-dn-3-26-27-29-34-41,song-salmo-143-1-10,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-senor_de_nuestras_horas">Himno: 272. Señor de nuestras horas</a></li>
@@ -2191,7 +2208,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-martes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-martes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-atardece_anochece_el_alma_cesa,song-salmo-136-1-6,song-salmo-137,song-cantico-ap-4-11-5-9-10-12,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-atardece_anochece_el_alma_cesa">Himno: 11. Atardece, anochece, el alma cesa</a></li>
@@ -2208,7 +2225,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iv-miercoles"><summary><h4>Miércoles</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-miercoles-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-miercoles-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-omnipotente_altisimo_bondadoso_senor,song-salmo-107,song-cantico-is-61-10-62-5,song-salmo-145,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-omnipotente_altisimo_bondadoso_senor">Himno: 96. Omnipotente, altísimo, bondadoso Señor</a></li>
@@ -2222,7 +2239,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-miercoles-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-miercoles-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-todo_en_estado_de_oracion_parece,song-salmo-138-1-18-23-24,song-salmo-138-ii,song-cantico-col-1-12-20,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-todo_en_estado_de_oracion_parece">Himno: 279. Todo en estado de oración parece</a></li>
@@ -2239,7 +2256,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iv-jueves"><summary><h4>Jueves</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-jueves-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-jueves-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-nacidos_de_la_luz_hijos_del_dia,song-salmo-142-1-11,song-cantico-is-66-10-14a,song-salmo-146,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-nacidos_de_la_luz_hijos_del_dia">Himno: 92. ¡Nacidos de la luz!, ¡hijos del día!</a></li>
@@ -2253,7 +2270,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-jueves-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-jueves-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-porque_anochece_ya,song-salmo-143-i,song-salmo-143-ii,song-cantico-ap-11-17-18-12-10b-12a,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-porque_anochece_ya">Himno: 103. Porque anochece ya</a></li>
@@ -2270,7 +2287,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iv-viernes"><summary><h4>Viernes</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-viernes-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-viernes-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-eres_la_luz_y_siembras_claridades,song-salmo-050,song-cantico-tb-13-10-15-17-19,song-salmo-147,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-eres_la_luz_y_siembras_claridades">Himno: 69. Eres la luz y siembras claridades</a></li>
@@ -2284,7 +2301,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-padrenuestro-paternoster">Padre Nuestro: 101. Paternoster</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-semana_iv-viernes-visperas"><summary><h5>Vísperas</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-viernes-visperas"><summary><h5>Vísperas</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_visperas-te_damos_gracias_senor,song-salmo-144-i,song-salmo-144-ii,song-cantico-ap-15-3-4,song-magnificat-magnificat">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_visperas-te_damos_gracias_senor">Himno: 276. Te damos gracias, Señor</a></li>
@@ -2301,7 +2318,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-semana_iv-sabado"><summary><h4>Sábado</h4></summary>
-<details class="subtag-index" id="horas-semana_iv-sabado-laudes"><summary><h5>Laudes</h5></summary>
+<details class="subtag-index" id="horas-semana_iv-sabado-laudes"><summary><h5>Laudes</h5><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_laudes-bello_es_el_rostro_de_la_luz_abierto,song-salmo-091,song-cantico-ez-36-24-28,song-salmo-008,song-benedictus-benedictus">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_laudes-bello_es_el_rostro_de_la_luz_abierto">Himno: 15. Bello es el rostro de la luz, abierto</a></li>
@@ -2318,7 +2335,7 @@ body.tour-on .drawer .nav {
 </details>
 </details>
 <details class="subtag-index" id="horas-completas"><summary><h3>Completas</h3></summary>
-<details class="subtag-index" id="horas-completas-domingo_primeras_completas"><summary><h4>Domingo (primeras Completas)</h4></summary>
+<details class="subtag-index" id="horas-completas-domingo_primeras_completas"><summary><h4>Domingo (primeras Completas)</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-el_sueno_hermano_de_la_muerte,song-salmo-004,song-salmo-133,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-el_sueno_hermano_de_la_muerte">Himno: 64. El sueño, hermano de la muerte</a></li>
@@ -2336,7 +2353,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-antifona_mariana-salve_reina_de_los_cielos">Antífona Mariana: 221. Salve, Reina de los cielos</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-completas-domingo_segundas_completas"><summary><h4>Domingo (segundas Completas)</h4></summary>
+<details class="subtag-index" id="horas-completas-domingo_segundas_completas"><summary><h4>Domingo (segundas Completas)</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-gracias_porque_al_fin_del_dia,song-salmo-090,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-gracias_porque_al_fin_del_dia">Himno: 75. Gracias, porque al fin del día</a></li>
@@ -2353,7 +2370,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-antifona_mariana-salve_reina_de_los_cielos">Antífona Mariana: 221. Salve, Reina de los cielos</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-completas-lunes"><summary><h4>Lunes</h4></summary>
+<details class="subtag-index" id="horas-completas-lunes"><summary><h4>Lunes</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-de_la_vida_en_la_arena,song-salmo-085,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-de_la_vida_en_la_arena">Himno: 61. De la vida en la arena</a></li>
@@ -2370,7 +2387,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-antifona_mariana-salve_reina_de_los_cielos">Antífona Mariana: 221. Salve, Reina de los cielos</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-completas-martes"><summary><h4>Martes</h4></summary>
+<details class="subtag-index" id="horas-completas-martes"><summary><h4>Martes</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-tiembla_el_frio_de_los_astros,song-salmo-142-1-11,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-tiembla_el_frio_de_los_astros">Himno: 278. Tiembla el frío de los astros</a></li>
@@ -2387,7 +2404,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-antifona_mariana-salve_reina_de_los_cielos">Antífona Mariana: 221. Salve, Reina de los cielos</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-completas-miercoles"><summary><h4>Miércoles</h4></summary>
+<details class="subtag-index" id="horas-completas-miercoles"><summary><h4>Miércoles</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-tras_las_cimas_mas_altas,song-salmo-030-2-6,song-salmo-129,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-tras_las_cimas_mas_altas">Himno: 293. Tras las cimas más altas</a></li>
@@ -2405,7 +2422,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-antifona_mariana-salve_reina_de_los_cielos">Antífona Mariana: 221. Salve, Reina de los cielos</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-completas-jueves"><summary><h4>Jueves</h4></summary>
+<details class="subtag-index" id="horas-completas-jueves"><summary><h4>Jueves</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-como_el_nino_que_no_sabe_dormirse,song-salmo-015,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-como_el_nino_que_no_sabe_dormirse">Himno: 55. Como el niño que no sabe dormirse</a></li>
@@ -2422,7 +2439,7 @@ body.tour-on .drawer .nav {
 <li><a href="#song-antifona_mariana-salve_reina_de_los_cielos">Antífona Mariana: 221. Salve, Reina de los cielos</a></li>
 </ul>
 </details>
-<details class="subtag-index" id="horas-completas-viernes"><summary><h4>Viernes</h4></summary>
+<details class="subtag-index" id="horas-completas-viernes"><summary><h4>Viernes</h4><button type="button" class="horas-session" data-action="session-load" data-songs="song-saludo_inicial-dios_mio_ven_en_mi_auxilio,song-himno_completas-antes_de_cerrar_los_ojos,song-salmo-087,song-nunc_dimittis-nunc_dimittis,song-antifona_mariana-alma_redemptoris_mater">+ default session</button></summary>
 <ul class="song-list">
 <li><a href="#song-saludo_inicial-dios_mio_ven_en_mi_auxilio">Apertura: 218. Saludo inicial (Dios mío, ven en mi auxilio)</a></li>
 <li><a href="#song-himno_completas-antes_de_cerrar_los_ojos">Himno: 9. Antes de cerrar los ojos</a></li>
@@ -12278,7 +12295,7 @@ const BOOK = {"storagePrefix": "cancionero-liturgia.", "notationSetting": true, 
 
 const actionHandlers = {};
 
-// handler(button, song) — `song` is the enclosing .song element, or null.
+// handler(button, song, event) — `song` is the enclosing .song element, or null.
 function onAction(name, handler) {
     actionHandlers[name] = handler;
 }
@@ -12287,7 +12304,7 @@ document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-action]");
     if (!button) return;
     const handler = actionHandlers[button.dataset.action];
-    if (handler) handler(button, button.closest(".song"));
+    if (handler) handler(button, button.closest(".song"), event);
 });
 
 // Set the text of every button with this data-action (e.g. global toggles).
@@ -13866,6 +13883,14 @@ onAction("session-toggle", (button, song) => {
 });
 onAction("session-clear", () => {
     if (confirm("Clear the whole session?")) setSession([]);
+});
+onAction("session-load", (button, _song, event) => {
+    event.preventDefault();
+    const ids = [...new Set((button.dataset.songs || "").split(","))]
+        .filter((id) => document.getElementById(id)?.classList.contains("song"));
+    setSession(ids);
+    document.getElementById("session").open = true;
+    setDrawerOpen(true);
 });
 
 // Share: a link with ?session=id1,id2 that replaces the opener's session
