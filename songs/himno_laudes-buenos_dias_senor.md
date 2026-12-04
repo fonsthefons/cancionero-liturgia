@@ -7,6 +7,15 @@ melody: |
   K:D
   "Bm"B,/ B,/ F/ F/ E/ F
 tab: 0/2 0/2 2/1 2/1 0/1 2/1
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - i
+  dia:
+    - miercoles
+  hora:
+    - laudes
 ---
 
        Bm             A         Bm

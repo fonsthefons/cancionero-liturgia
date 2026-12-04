@@ -4,8 +4,16 @@ key: Bm
 horas:
   - semana_i/martes/visperas/himno
 song_tags:
+  himnos:
+    - visperas
   tiempos:
     - cuaresma
+  semana:
+    - i
+  dia:
+    - martes
+  hora:
+    - visperas
 melody: |
   K:D
   "Bm"D D/ E/ F F "A"E G "D"F F

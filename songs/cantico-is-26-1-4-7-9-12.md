@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 26, 1-4. 7-9. 12
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iii
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_iii/martes/laudes/cantico
 ---

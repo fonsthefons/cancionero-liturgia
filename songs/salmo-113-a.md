@@ -2,6 +2,12 @@
 title: Salmo 113 A
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 horas:
   - semana_i/domingo/segundas_visperas/salmo_2
 ---

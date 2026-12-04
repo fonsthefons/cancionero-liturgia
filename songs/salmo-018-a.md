@@ -2,6 +2,12 @@
 title: Salmo 18 A
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_ii/lunes/laudes/salmo_2
 ---

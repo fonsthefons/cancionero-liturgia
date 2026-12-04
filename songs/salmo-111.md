@@ -2,6 +2,12 @@
 title: Salmo 111
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 horas:
   - semana_iv/domingo/segundas_visperas/salmo_2
 ---

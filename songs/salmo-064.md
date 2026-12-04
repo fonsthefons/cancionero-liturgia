@@ -2,6 +2,12 @@
 title: Salmo 64
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_ii/martes/laudes/salmo_2
 ---

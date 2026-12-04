@@ -2,6 +2,12 @@
 title: Salmo 143 II
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - jueves
+  hora:
+    - visperas
 horas:
   - semana_iv/jueves/visperas/salmo_2
 ---

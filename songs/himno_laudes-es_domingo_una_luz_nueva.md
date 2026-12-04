@@ -2,6 +2,15 @@
 title: "Es domingo; una luz nueva"
 horas:
   - semana_i/domingo/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - i
+  dia:
+    - domingo
+  hora:
+    - laudes
 ---
 
 Es domingo; una luz nueva

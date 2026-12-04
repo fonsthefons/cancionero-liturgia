@@ -2,6 +2,12 @@
 title: Salmo 48 I
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - martes
+  hora:
+    - visperas
 horas:
   - semana_ii/martes/visperas/salmo_1
 ---

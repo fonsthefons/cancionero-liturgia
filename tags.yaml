@@ -11,18 +11,20 @@ misa:
     cordero: Cordero
     comunion: Comunión
     salida: Salida
-salmos:
-  label: Salmos
-formulas:
-  label: Fórmulas Salmódicas
+saludo_inicial:
+  label: Saludo Inicial
+responsorios:
+  label: Responsorios
+canticos_evangelicos:
+  label: Cánticos evangélicos
   subtags:
-    semitonos_2: Semitonos de 2
-    semitonos_3: Semitonos de 3
-    semitonos_4: Semitonos de 4
-    tonos_rectos: Tonos Rectos
-    responsorios_breves: Responsorios breves
-    semitonos_benedictus: Semitonos para Benedictus
-    semitonos_magnificat: Semitonos para Magnificat
+    benedictus: Benedictus
+    magnificat: Magnificat
+    nunc_dimittis: Nunc dimittis
+padrenuestro:
+  label: Padrenuestro
+antifonas_marianas:
+  label: Antífonas marianas
 tiempos:
   label: Tiempos litúrgicos
   subtags:
@@ -33,7 +35,60 @@ tiempos:
     pascua: Pascua
     pentecostes: Pentecostés
     tiempo_ordinario: Tiempo Ordinario
-saludo_inicial:
-  label: Saludo Inicial
+# Not in the menu (menu: false): songs keep these tags; the Liturgia de las Horas tree shows them.
+himnos:
+  label: Himnos
+  menu: false
+  subtags:
+    laudes: Laudes
+    visperas: Vísperas
+    completas: Completas
+salmos:
+  label: Salmos
+  menu: false
+canticos:
+  label: Cánticos
+  menu: false
+semana:
+  label: Semana
+  menu: false
+  subtags:
+    i: {label: Semana I, pill: I}
+    ii: {label: Semana II, pill: II}
+    iii: {label: Semana III, pill: III}
+    iv: {label: Semana IV, pill: IV}
+dia:
+  label: Día
+  menu: false
+  subtags:
+    lunes: Lunes
+    martes: Martes
+    miercoles: Miércoles
+    jueves: Jueves
+    viernes: Viernes
+    sabado: Sábado
+    domingo: Domingo
+hora:
+  label: Hora
+  menu: false
+  subtags:
+    oficio_de_lectura: Oficio de lectura
+    laudes: Laudes
+    visperas: Vísperas
+    primeras_visperas: Primeras Vísperas
+    segundas_visperas: Segundas Vísperas
+    completas: Completas
 oficio_de_lectura:
   label: Oficio de lectura
+  menu: false
+formulas:
+  label: Fórmulas Salmódicas
+  menu: false
+  subtags:
+    semitonos_2: Semitonos de 2
+    semitonos_3: Semitonos de 3
+    semitonos_4: Semitonos de 4
+    tonos_rectos: Tonos Rectos
+    responsorios_breves: Responsorios breves
+    semitonos_benedictus: Semitonos para Benedictus
+    semitonos_magnificat: Semitonos para Magnificat

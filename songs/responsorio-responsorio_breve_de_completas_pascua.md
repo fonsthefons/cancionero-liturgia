@@ -4,6 +4,7 @@ key: D
 horas:
   - completas/*/responsorio
 song_tags:
+  responsorios: []
   tiempos:
     - pascua
 melody: |

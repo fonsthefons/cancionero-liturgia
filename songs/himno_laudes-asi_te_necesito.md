@@ -2,6 +2,15 @@
 title: "Así te necesito"
 horas:
   - semana_i/viernes/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - i
+  dia:
+    - viernes
+  hora:
+    - laudes
 ---
 
 Así te necesito

@@ -2,6 +2,12 @@
 title: Salmo 107
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_iv/miercoles/laudes/salmo_1
 ---

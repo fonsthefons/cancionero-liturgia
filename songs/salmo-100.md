@@ -2,6 +2,12 @@
 title: Salmo 100
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_iv/martes/laudes/salmo_1
 ---

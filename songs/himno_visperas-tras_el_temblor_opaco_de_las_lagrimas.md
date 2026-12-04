@@ -2,6 +2,15 @@
 title: "Tras el temblor opaco de las lágrimas"
 horas:
   - semana_ii/jueves/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - jueves
+  hora:
+    - visperas
 ---
 
 Tras el temblor opaco de las lágrimas,

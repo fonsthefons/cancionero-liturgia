@@ -2,6 +2,12 @@
 title: Salmo 41
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_ii/lunes/laudes/salmo_1
 ---

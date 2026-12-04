@@ -2,6 +2,12 @@
 title: Salmo 120
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - viernes
+  hora:
+    - visperas
 horas:
   - semana_ii/viernes/visperas/salmo_2
 ---

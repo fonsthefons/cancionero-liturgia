@@ -2,6 +2,12 @@
 title: Salmo 137
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - martes
+  hora:
+    - visperas
 horas:
   - semana_iv/martes/visperas/salmo_2
 ---

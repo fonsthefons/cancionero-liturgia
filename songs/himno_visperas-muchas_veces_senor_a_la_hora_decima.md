@@ -2,6 +2,15 @@
 title: "Muchas veces, Señor, a la hora décima"
 horas:
   - semana_iii/lunes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iii
+  dia:
+    - lunes
+  hora:
+    - visperas
 ---
 
 Muchas veces, Señor, a la hora décima

@@ -2,6 +2,12 @@
 title: Salmo 83
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_iii/lunes/laudes/salmo_1
 ---

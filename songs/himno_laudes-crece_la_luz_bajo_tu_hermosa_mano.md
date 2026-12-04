@@ -7,6 +7,15 @@ melody: |
   K:F
   "Dm"F F F F E D E "F"F F
 tab: 1/1 1/1 1/1 1/1 0/1 3/2 0/1 1/1 1/1
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iv
+  dia:
+    - lunes
+  hora:
+    - laudes
 ---
 
 Dm                           F

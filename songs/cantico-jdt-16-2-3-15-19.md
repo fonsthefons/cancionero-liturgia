@@ -1,7 +1,13 @@
 ---
 title: Cántico Jdt 16, 2-3. 15-19
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_i/miercoles/laudes/cantico
 ---

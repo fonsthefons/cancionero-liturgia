@@ -5,6 +5,9 @@ melody: |
   K:F
   "F"C/ A3/4A/4 A3/4G/4 F3/4"Dm"F/4
 tab: 1/2 5/1 5/1 5/1 3/1 1/1 1/1
+song_tags:
+  himnos:
+    - laudes
 ---
 
 F           Dm           Bb       F

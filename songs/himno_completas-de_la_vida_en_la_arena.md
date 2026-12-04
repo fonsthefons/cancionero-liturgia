@@ -2,6 +2,13 @@
 title: "De la vida en la arena"
 horas:
   - completas/lunes/himno
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - lunes
+  hora:
+    - completas
 ---
 
 De la vida en la arena

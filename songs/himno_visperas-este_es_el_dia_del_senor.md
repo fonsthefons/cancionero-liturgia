@@ -4,8 +4,16 @@ key: D
 horas:
   - semana_iii/jueves/visperas/himno
 song_tags:
+  himnos:
+    - visperas
   tiempos:
     - cuaresma
+  semana:
+    - iii
+  dia:
+    - jueves
+  hora:
+    - visperas
 melody: |
   K:D
   "D"F/ F/ F/ F/ D2 E F "G"G2

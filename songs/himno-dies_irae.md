@@ -2,9 +2,14 @@
 title: Dies Irae
 key: Dm
 song_tags:
+  himnos: []
   tiempos:
     - tiempo_ordinario
   oficio_de_lectura: []
+  hora:
+    - oficio_de_lectura
+horas:
+  - oficio_de_lectura/himno
 melody: |
   K:F
   "Dm"F4 "C"E2 "F"F2 | "Gm"G4 "Bb"F2 "A"E2 | "F"A4 "C"G2 E C "Dm"D || "F"F4 "A"E2 "Dm"D2 | "Dm"F4 "C"G2 "F"A2 | "Gm"B4 "Dm"F2 "A"E2 ||

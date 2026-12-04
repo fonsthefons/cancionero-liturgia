@@ -2,6 +2,15 @@
 title: "Llenando el mundo, el sol abre"
 horas:
   - semana_iii/lunes/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iii
+  dia:
+    - lunes
+  hora:
+    - laudes
 ---
 
 Llenando el mundo, el sol abre

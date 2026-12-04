@@ -7,6 +7,15 @@ melody: |
   K:A
   "A"C C/C/ D C "E"E2
 tab: 2/2 2/2 2/2 3/2 2/2 0/1
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iv
+  dia:
+    - miercoles
+  hora:
+    - laudes
 ---
 
 A              E            D       A

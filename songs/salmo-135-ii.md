@@ -2,6 +2,12 @@
 title: Salmo 135 II
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - lunes
+  hora:
+    - visperas
 horas:
   - semana_iv/lunes/visperas/salmo_2
 ---

@@ -2,6 +2,8 @@
 title: En tierra extraña peregrinos
 key: Dm
 song_tags:
+  himnos:
+    - laudes
   tiempos:
     - cuaresma
 melody: |

@@ -2,6 +2,13 @@
 title: Salmo 116
 song_tags:
   salmos: []
+  semana:
+    - i
+    - iii
+  dia:
+    - sabado
+  hora:
+    - laudes
 horas:
   - semana_i/sabado/laudes/salmo_2
   - semana_iii/sabado/laudes/salmo_2

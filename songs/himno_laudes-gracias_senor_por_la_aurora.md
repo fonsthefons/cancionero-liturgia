@@ -2,6 +2,15 @@
 title: "Gracias, Señor, por la aurora"
 horas:
   - semana_i/sabado/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - i
+  dia:
+    - sabado
+  hora:
+    - laudes
 ---
 
 Gracias, Señor, por la aurora;

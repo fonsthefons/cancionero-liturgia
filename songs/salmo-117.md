@@ -2,6 +2,13 @@
 title: Salmo 117
 song_tags:
   salmos: []
+  semana:
+    - ii
+    - iv
+  dia:
+    - domingo
+  hora:
+    - laudes
 horas:
   - semana_ii/domingo/laudes/salmo_1
   - semana_iv/domingo/laudes/salmo_1

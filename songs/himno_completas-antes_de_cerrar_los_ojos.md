@@ -2,6 +2,13 @@
 title: "Antes de cerrar los ojos"
 horas:
   - completas/viernes/himno
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - viernes
+  hora:
+    - completas
 ---
 
 Antes de cerrar los ojos,

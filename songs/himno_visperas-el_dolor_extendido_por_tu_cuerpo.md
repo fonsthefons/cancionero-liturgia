@@ -2,6 +2,15 @@
 title: "El dolor extendido por tu cuerpo"
 horas:
   - semana_ii/viernes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - viernes
+  hora:
+    - visperas
 ---
 
 El dolor extendido por tu cuerpo,

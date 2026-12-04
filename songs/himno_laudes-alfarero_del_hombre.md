@@ -7,6 +7,15 @@ melody: |
   K:D
   "F#m"C/C/ F/E/ D/ "E"E C/
 tab: 2/2 2/2 2/1 0/1 3/2 0/1 2/2
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - ii
+  dia:
+    - jueves
+  hora:
+    - laudes
 ---
 
     F#m      E            F#m     E

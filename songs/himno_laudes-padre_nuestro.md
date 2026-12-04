@@ -2,6 +2,15 @@
 title: "Padre nuestro"
 horas:
   - semana_ii/sabado/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - ii
+  dia:
+    - sabado
+  hora:
+    - laudes
 ---
 
 Padre nuestro,

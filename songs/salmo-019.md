@@ -2,6 +2,12 @@
 title: Salmo 19
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - martes
+  hora:
+    - visperas
 horas:
   - semana_i/martes/visperas/salmo_1
 ---

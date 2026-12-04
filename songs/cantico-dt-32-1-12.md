@@ -1,7 +1,13 @@
 ---
 title: Cántico Dt 32, 1-12
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - ii
+  dia:
+    - sabado
+  hora:
+    - laudes
 horas:
   - semana_ii/sabado/laudes/cantico
 ---

@@ -1,7 +1,13 @@
 ---
 title: Cántico 1S 2, 1-10
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - ii
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_ii/miercoles/laudes/cantico
 ---

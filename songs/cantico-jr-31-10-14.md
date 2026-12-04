@@ -1,7 +1,13 @@
 ---
 title: Cántico Jr 31, 10-14
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_i/jueves/laudes/cantico
 ---

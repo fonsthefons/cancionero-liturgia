@@ -1,7 +1,13 @@
 ---
 title: Cántico Sb 9, 1-6. 9-11
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iii
+  dia:
+    - sabado
+  hora:
+    - laudes
 horas:
   - semana_iii/sabado/laudes/cantico
 ---

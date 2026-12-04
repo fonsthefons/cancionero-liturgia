@@ -7,6 +7,8 @@ melody: |
   K:C
   "C"C D E E D "F"F E D "C"C
 tab: 1/2 3/2 0/1 0/1 3/2 1/1 0/1 3/2 1/2
+song_tags:
+  padrenuestro: []
 ---
 
 C                F        C

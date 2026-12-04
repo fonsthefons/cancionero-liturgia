@@ -1,7 +1,16 @@
 ---
 title: Cántico Col 1, 12-20
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - miercoles
+  hora:
+    - visperas
 horas:
   - semana_i/miercoles/visperas/cantico
   - semana_ii/miercoles/visperas/cantico

@@ -2,6 +2,12 @@
 title: Salmo 45
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - viernes
+  hora:
+    - visperas
 horas:
   - semana_i/viernes/visperas/salmo_2
 ---

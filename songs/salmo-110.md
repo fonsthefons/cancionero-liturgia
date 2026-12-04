@@ -2,6 +2,12 @@
 title: Salmo 110
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 horas:
   - semana_iii/domingo/segundas_visperas/salmo_2
 ---

@@ -7,6 +7,15 @@ melody: |
   K:C
   E/ "Em"G/E/ D/ "C"E G/ "Am"A "Em"E
 tab: 0/1 3/1 0/1 3/2 0/1 3/1 5/1 0/1
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - i
+  dia:
+    - lunes
+  hora:
+    - laudes
 ---
 
 Em            C      Am   Em

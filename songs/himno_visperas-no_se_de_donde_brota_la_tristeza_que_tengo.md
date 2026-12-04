@@ -2,6 +2,15 @@
 title: "No sé de dónde brota la tristeza que tengo"
 horas:
   - semana_iv/domingo/primeras_visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iv
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 ---
 
 No sé de dónde brota la tristeza que tengo.

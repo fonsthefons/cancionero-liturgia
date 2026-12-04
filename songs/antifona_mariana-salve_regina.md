@@ -7,6 +7,8 @@ melody: |
   K:C
   "C"C/ E/ G/ A/ G | "F"A/ c/ B/ A/ G/ A/ "G"G/ G ||
 tab: 1/2 0/1 3/1 5/1 3/1 | 5/1 8/1 7/1 5/1 3/1 5/1 3/1 3/1 ||
+song_tags:
+  antifonas_marianas: []
 ---
 
 C              F                G

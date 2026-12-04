@@ -2,6 +2,15 @@
 title: "Ignorando mi vida"
 horas:
   - semana_iii/miercoles/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iii
+  dia:
+    - miercoles
+  hora:
+    - visperas
 ---
 
 Ignorando mi vida,

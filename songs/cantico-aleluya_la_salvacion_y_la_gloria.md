@@ -3,6 +3,17 @@ title: Aleluya. La salvación y la gloria
 key: D
 horas:
   - "*/domingo/segundas_visperas/cantico"
+song_tags:
+  canticos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 ---
 
 D                                                          A

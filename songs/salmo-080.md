@@ -2,6 +2,12 @@
 title: Salmo 80
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_ii/jueves/laudes/salmo_2
 ---

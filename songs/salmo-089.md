@@ -2,6 +2,12 @@
 title: Salmo 89
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_iv/lunes/laudes/salmo_1
 ---

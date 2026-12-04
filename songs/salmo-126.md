@@ -2,6 +2,12 @@
 title: Salmo 126
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - miercoles
+  hora:
+    - visperas
 horas:
   - semana_iii/miercoles/visperas/salmo_2
 ---

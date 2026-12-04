@@ -2,9 +2,15 @@
 title: Llorando los pecados
 key: F
 song_tags:
+  himnos:
+    - laudes
   tiempos:
     - cuaresma
   oficio_de_lectura: []
+  hora:
+    - oficio_de_lectura
+horas:
+  - oficio_de_lectura/himno
 melody: |
   K:F
   C/ | "F"F/ F/ E/ "Dm"F/ | "Bb"D "F"C/ C/ | "Bb"F/ F/ E/ F/ | "C"G

@@ -2,6 +2,12 @@
 title: Salmo 86
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_iii/jueves/laudes/salmo_1
 ---

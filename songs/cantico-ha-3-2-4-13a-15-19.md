@@ -1,7 +1,13 @@
 ---
 title: Cántico Ha 3, 2-4. 13a. 15-19
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - ii
+  dia:
+    - viernes
+  hora:
+    - laudes
 horas:
   - semana_ii/viernes/laudes/cantico
 ---

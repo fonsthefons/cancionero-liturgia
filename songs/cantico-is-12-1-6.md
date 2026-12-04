@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 12, 1-6
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - ii
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_ii/jueves/laudes/cantico
 ---

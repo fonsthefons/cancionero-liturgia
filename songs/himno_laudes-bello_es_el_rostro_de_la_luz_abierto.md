@@ -2,6 +2,15 @@
 title: "Bello es el rostro de la luz, abierto"
 horas:
   - semana_iv/sabado/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iv
+  dia:
+    - sabado
+  hora:
+    - laudes
 ---
 
 Bello es el rostro de la luz, abierto

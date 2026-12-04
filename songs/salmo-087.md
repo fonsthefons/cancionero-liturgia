@@ -2,6 +2,10 @@
 title: Salmo 87
 song_tags:
   salmos: []
+  dia:
+    - viernes
+  hora:
+    - completas
 horas:
   - completas/viernes/salmo
 ---

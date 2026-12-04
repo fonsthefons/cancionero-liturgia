@@ -4,6 +4,7 @@ key: C
 horas:
   - completas/*/antifona_mariana
 song_tags:
+  antifonas_marianas: []
   tiempos:
     - adviento
     - navidad

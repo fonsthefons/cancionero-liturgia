@@ -2,6 +2,12 @@
 title: Salmo 121
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 horas:
   - semana_iv/domingo/primeras_visperas/salmo_1
 ---

@@ -2,6 +2,12 @@
 title: Salmo 28
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_i/lunes/laudes/salmo_2
 ---

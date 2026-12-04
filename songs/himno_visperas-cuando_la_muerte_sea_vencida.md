@@ -2,6 +2,15 @@
 title: "Cuando la muerte sea vencida"
 horas:
   - semana_iv/domingo/segundas_visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iv
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 ---
 
 Cuando la muerte sea vencida

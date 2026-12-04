@@ -1,7 +1,16 @@
 ---
 title: Cántico Ap 19, 1-2, 5-7
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 horas:
   - semana_i/domingo/segundas_visperas/cantico
   - semana_ii/domingo/segundas_visperas/cantico

@@ -2,6 +2,15 @@
 title: En el nombre del Padre, del Hijo y del Espíritu
 horas:
   - semana_iv/domingo/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iv
+  dia:
+    - domingo
+  hora:
+    - laudes
 ---
 
 En el nombre del Padre, del Hijo y del Espíritu,

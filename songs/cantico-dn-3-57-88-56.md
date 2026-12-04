@@ -1,7 +1,14 @@
 ---
 title: Cántico Dn 3, 57-88. 56
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+    - iii
+  dia:
+    - domingo
+  hora:
+    - laudes
 horas:
   - semana_i/domingo/laudes/cantico
   - semana_iii/domingo/laudes/cantico

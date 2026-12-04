@@ -2,6 +2,12 @@
 title: Salmo 29
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - jueves
+  hora:
+    - visperas
 horas:
   - semana_i/jueves/visperas/salmo_1
 ---

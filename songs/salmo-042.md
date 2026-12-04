@@ -2,6 +2,12 @@
 title: Salmo 42
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_ii/martes/laudes/salmo_1
 ---

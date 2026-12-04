@@ -2,6 +2,13 @@
 title: Salmo 91
 song_tags:
   salmos: []
+  semana:
+    - ii
+    - iv
+  dia:
+    - sabado
+  hora:
+    - laudes
 horas:
   - semana_ii/sabado/laudes/salmo_1
   - semana_iv/sabado/laudes/salmo_1

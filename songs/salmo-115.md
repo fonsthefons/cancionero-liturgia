@@ -2,6 +2,12 @@
 title: Salmo 115
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 horas:
   - semana_iii/domingo/primeras_visperas/salmo_2
 ---

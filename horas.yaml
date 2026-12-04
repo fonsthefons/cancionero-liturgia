@@ -2,8 +2,6 @@
 # is placed there with `horas:` in its file, e.g.
 #   horas: [semana_i/domingo/laudes/himno, "*visperas/magnificat"]
 label: Liturgia de las Horas
-lists:   # extra sections: one part of every hour, e.g. Himnos > Laudes > "Lunes I: 5. Alfarero…"
-  Himnos: {part: Himno, groups: [Laudes, Vísperas, Completas]}
 default_session:   # "+ default session" button on each hour: parts to load, and pinned songs
   defaults:
     Benedictus: benedictus-benedictus
@@ -32,6 +30,7 @@ tree:
   Semana II: *semana
   Semana III: *semana
   Semana IV: *semana
+  Oficio de lectura: [Himno, Te Deum]
   Completas:
     Domingo (primeras Completas): *completas_2
     Domingo (segundas Completas): *completas

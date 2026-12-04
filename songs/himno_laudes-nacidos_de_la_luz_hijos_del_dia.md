@@ -7,6 +7,15 @@ melody: |
   K:G
   "Em"B/ B/A/ G/F/ "Am"E2 "D"F F/G/ F "Em"G
 tab: 7/1 7/1 5/1 3/1 2/1 0/1 2/1 2/1 3/1 2/1 3/1
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iv
+  dia:
+    - jueves
+  hora:
+    - laudes
 ---
 
    Em          Am     D         Em

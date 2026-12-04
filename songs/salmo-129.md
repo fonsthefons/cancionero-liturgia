@@ -2,6 +2,14 @@
 title: Salmo 129
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - miercoles
+    - domingo
+  hora:
+    - primeras_visperas
+    - completas
 horas:
   - completas/miercoles/salmo_2
   - semana_iv/domingo/primeras_visperas/salmo_2

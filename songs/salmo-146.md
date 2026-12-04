@@ -2,6 +2,12 @@
 title: Salmo 146
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_iv/jueves/laudes/salmo_2
 ---

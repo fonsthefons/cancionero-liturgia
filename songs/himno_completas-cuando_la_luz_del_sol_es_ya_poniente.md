@@ -5,6 +5,9 @@ melody: |
   K:D
   z/ "Bm"F/ F/ B,/ D/ F/ | "Em"E/ F/ G/ B/ | "F#"^A/c/ F
 tab: 2/1 2/1 0/2 3/2 2/1 | 0/1 2/1 3/1 7/1 | 6/1 9/1 2/1
+song_tags:
+  himnos:
+    - completas
 ---
 
 Bm                    Em          F#

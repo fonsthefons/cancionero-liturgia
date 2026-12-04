@@ -2,6 +2,14 @@
 title: Salmo 85
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - lunes
+    - miercoles
+  hora:
+    - laudes
+    - completas
 horas:
   - completas/lunes/salmo
   - semana_iii/miercoles/laudes/salmo_1

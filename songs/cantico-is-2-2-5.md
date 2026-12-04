@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 2, 2-5
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iii
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_iii/lunes/laudes/cantico
 ---

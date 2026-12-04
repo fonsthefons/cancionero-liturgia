@@ -2,6 +2,12 @@
 title: Salmo 23
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_i/martes/laudes/salmo_1
 ---

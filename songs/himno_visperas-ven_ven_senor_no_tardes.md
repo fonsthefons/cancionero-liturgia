@@ -2,6 +2,8 @@
 title: Ven, ven, Señor, no tardes
 key: F
 song_tags:
+  himnos:
+    - visperas
   tiempos:
     - adviento
 melody: |

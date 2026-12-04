@@ -2,6 +2,12 @@
 title: Salmo 131 I
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - jueves
+  hora:
+    - visperas
 horas:
   - semana_iii/jueves/visperas/salmo_1
 ---

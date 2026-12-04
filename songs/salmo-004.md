@@ -2,6 +2,10 @@
 title: Salmo 4
 song_tags:
   salmos: []
+  dia:
+    - domingo
+  hora:
+    - completas
 horas:
   - completas/domingo_primeras_completas/salmo_1
 ---

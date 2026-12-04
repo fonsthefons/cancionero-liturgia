@@ -7,6 +7,9 @@ melody: |
   K:A
   "F#m"F2 E F4 "E"A G F E "D"F2 | G F "A"E4 D C "E"E2 | B, C "D"D4 | "Bm"D4 C B, A, B, "C#7"C2
 tab: 2/1 0/1 2/1 5/1 4/1 2/1 0/1 2/1 | 4/1 2/1 0/1 3/2 2/2 0/1 | 0/2 2/2 3/2 | 3/2 2/2 0/2 2/3 0/2 2/2
+song_tags:
+  canticos_evangelicos:
+    - benedictus
 ---
 
     F#m

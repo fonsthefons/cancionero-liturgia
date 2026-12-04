@@ -2,6 +2,12 @@
 title: Salmo 26 II
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - miercoles
+  hora:
+    - visperas
 horas:
   - semana_i/miercoles/visperas/salmo_2
 ---

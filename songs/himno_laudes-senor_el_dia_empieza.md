@@ -2,6 +2,15 @@
 title: "Señor, el día empieza"
 horas:
   - semana_iii/martes/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iii
+  dia:
+    - martes
+  hora:
+    - laudes
 ---
 
 Señor, el día empieza. Como siempre,

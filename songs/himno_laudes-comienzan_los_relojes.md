@@ -2,6 +2,15 @@
 title: "Comienzan los relojes"
 horas:
   - semana_i/jueves/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - i
+  dia:
+    - jueves
+  hora:
+    - laudes
 ---
 
 Comienzan los relojes

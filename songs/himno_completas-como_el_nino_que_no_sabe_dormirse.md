@@ -3,6 +3,13 @@ title: Como el niño que no sabe dormirse
 key: G
 horas:
   - completas/jueves/himno
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - jueves
+  hora:
+    - completas
 ---
 
 G                   D

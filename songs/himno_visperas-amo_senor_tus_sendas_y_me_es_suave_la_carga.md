@@ -2,6 +2,15 @@
 title: "Amo, Señor, tus sendas, y me es suave la carga"
 horas:
   - semana_i/miercoles/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - i
+  dia:
+    - miercoles
+  hora:
+    - visperas
 ---
 
 Amo, Señor, tus sendas, y me es suave la carga

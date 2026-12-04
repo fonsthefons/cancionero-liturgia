@@ -4,8 +4,16 @@ key: D
 horas:
   - semana_iv/viernes/visperas/himno
 song_tags:
+  himnos:
+    - visperas
   tiempos:
     - cuaresma
+  semana:
+    - iv
+  dia:
+    - viernes
+  hora:
+    - visperas
 melody: |
   K:D
   A,/ "D"F F "G"G/ F G/ "A"E

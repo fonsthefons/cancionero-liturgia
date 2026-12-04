@@ -2,6 +2,13 @@
 title: Salmo 99
 song_tags:
   salmos: []
+  semana:
+    - i
+    - iii
+  dia:
+    - viernes
+  hora:
+    - laudes
 horas:
   - semana_i/viernes/laudes/salmo_2
   - semana_iii/viernes/laudes/salmo_2

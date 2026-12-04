@@ -1,7 +1,16 @@
 ---
 title: Cántico Ap 15, 3-4
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - viernes
+  hora:
+    - visperas
 horas:
   - semana_i/viernes/visperas/cantico
   - semana_ii/viernes/visperas/cantico

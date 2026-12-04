@@ -2,6 +2,12 @@
 title: Salmo 61
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - miercoles
+  hora:
+    - visperas
 horas:
   - semana_ii/miercoles/visperas/salmo_1
 ---

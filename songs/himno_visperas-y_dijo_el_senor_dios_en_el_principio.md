@@ -2,6 +2,15 @@
 title: "Y dijo el Señor Dios en el principio"
 horas:
   - semana_iv/lunes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iv
+  dia:
+    - lunes
+  hora:
+    - visperas
 ---
 
 Y dijo el Señor Dios en el principio:

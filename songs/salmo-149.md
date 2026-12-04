@@ -2,6 +2,12 @@
 title: Salmo 149
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - domingo
+  hora:
+    - laudes
 horas:
   - semana_i/domingo/laudes/salmo_2
 ---

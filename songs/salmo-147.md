@@ -2,6 +2,13 @@
 title: Salmo 147
 song_tags:
   salmos: []
+  semana:
+    - ii
+    - iv
+  dia:
+    - viernes
+  hora:
+    - laudes
 horas:
   - semana_ii/viernes/laudes/salmo_2
   - semana_iv/viernes/laudes/salmo_2

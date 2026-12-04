@@ -2,6 +2,15 @@
 title: "Por el dolor creyente que brota del pecado"
 horas:
   - semana_ii/viernes/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - ii
+  dia:
+    - viernes
+  hora:
+    - laudes
 ---
 
 Por el dolor creyente que brota del pecado;

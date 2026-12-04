@@ -7,6 +7,8 @@ melody: |
   K:E
   "E"E4 "B7"F/ E/ D/ "E"E
 tab: 0/1 2/1 0/1 4/2 0/1
+song_tags:
+  padrenuestro: []
 ---
 
 E                         B7     E

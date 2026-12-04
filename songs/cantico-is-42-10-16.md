@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 42, 10-16
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iv
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_iv/lunes/laudes/cantico
 ---

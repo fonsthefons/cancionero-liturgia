@@ -2,6 +2,14 @@
 title: Salmo 15
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - jueves
+    - domingo
+  hora:
+    - primeras_visperas
+    - completas
 horas:
   - completas/jueves/salmo
   - semana_ii/domingo/primeras_visperas/salmo_2

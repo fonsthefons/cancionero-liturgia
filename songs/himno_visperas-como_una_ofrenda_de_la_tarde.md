@@ -7,6 +7,15 @@ melody: |
   K:F
   "Dm"D F A "Gm"G G F E "Dm"D D
 tab: 3/2 1/1 5/1 3/1 3/1 1/1 0/1 3/2 3/2
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - i
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 ---
 
 Dm        Gm           Dm

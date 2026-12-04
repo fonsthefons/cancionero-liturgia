@@ -2,6 +2,13 @@
 title: Salmo 150
 song_tags:
   salmos: []
+  semana:
+    - ii
+    - iv
+  dia:
+    - domingo
+  hora:
+    - laudes
 horas:
   - semana_ii/domingo/laudes/salmo_2
   - semana_iv/domingo/laudes/salmo_2

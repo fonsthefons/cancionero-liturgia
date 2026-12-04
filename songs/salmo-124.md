@@ -2,6 +2,12 @@
 title: Salmo 124
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - martes
+  hora:
+    - visperas
 horas:
   - semana_iii/martes/visperas/salmo_1
 ---

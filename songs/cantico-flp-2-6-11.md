@@ -1,7 +1,16 @@
 ---
 title: Cántico Flp 2, 6-11
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 horas:
   - semana_i/domingo/primeras_visperas/cantico
   - semana_ii/domingo/primeras_visperas/cantico

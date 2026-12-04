@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 61, 10-62, 5
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iv
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_iv/miercoles/laudes/cantico
 ---

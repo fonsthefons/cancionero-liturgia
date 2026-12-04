@@ -2,6 +2,7 @@
 title: Responsorio breve de Adviento
 key: D
 song_tags:
+  responsorios: []
   tiempos:
     - adviento
 melody: |

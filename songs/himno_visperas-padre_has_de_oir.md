@@ -2,6 +2,15 @@
 title: "Padre: has de oír"
 horas:
   - semana_ii/miercoles/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - miercoles
+  hora:
+    - visperas
 ---
 
 Padre: has de oír

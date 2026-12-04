@@ -2,6 +2,15 @@
 title: "Atardece, anochece, el alma cesa"
 horas:
   - semana_iv/martes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iv
+  dia:
+    - martes
+  hora:
+    - visperas
 ---
 
 Atardece, anochece, el alma cesa

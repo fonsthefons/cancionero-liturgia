@@ -2,6 +2,15 @@
 title: "Ahora que la noche es tan pura"
 horas:
   - semana_ii/lunes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - lunes
+  hora:
+    - visperas
 ---
 
 Ahora que la noche es tan pura,

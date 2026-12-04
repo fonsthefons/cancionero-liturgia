@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 33, 13-16
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iii
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_iii/miercoles/laudes/cantico
 ---

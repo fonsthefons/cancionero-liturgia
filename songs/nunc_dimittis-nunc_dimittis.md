@@ -7,6 +7,9 @@ melody: |
   K:D
   "D"D D D B, "A"A, | B, "D"D D E F E D ||
 tab: 3/2 3/2 3/2 0/2 2/3 | 0/2 3/2 3/2 0/1 2/1 0/1 3/2 ||
+song_tags:
+  canticos_evangelicos:
+    - nunc_dimittis
 ---
 
 D           A       D

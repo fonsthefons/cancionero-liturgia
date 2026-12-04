@@ -2,6 +2,12 @@
 title: Salmo 56
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_i/jueves/laudes/salmo_1
 ---

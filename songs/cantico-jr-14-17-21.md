@@ -1,7 +1,13 @@
 ---
 title: Cántico Jr 14, 17-21
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iii
+  dia:
+    - viernes
+  hora:
+    - laudes
 horas:
   - semana_iii/viernes/laudes/cantico
 ---

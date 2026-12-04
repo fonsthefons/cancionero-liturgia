@@ -7,6 +7,15 @@ melody: |
   K:D
   "Bm"B, B,/ D D/ F/ F
 tab: 0/2 0/2 3/2 3/2 2/1 2/1
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - i
+  dia:
+    - lunes
+  hora:
+    - visperas
 ---
 
 Bm                F#          Bm

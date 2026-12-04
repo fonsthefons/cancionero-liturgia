@@ -2,6 +2,12 @@
 title: Salmo 84
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_iii/martes/laudes/salmo_1
 ---

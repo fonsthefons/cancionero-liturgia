@@ -2,6 +2,8 @@
 title: Preparemos los caminos
 key: F
 song_tags:
+  himnos:
+    - laudes
   tiempos:
     - adviento
 melody: |

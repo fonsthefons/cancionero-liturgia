@@ -2,6 +2,15 @@
 title: "Nos dijeron de noche"
 horas:
   - semana_ii/domingo/segundas_visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - domingo
+  hora:
+    - segundas_visperas
 ---
 
 Nos dijeron de noche

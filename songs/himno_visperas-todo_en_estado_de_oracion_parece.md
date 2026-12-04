@@ -2,6 +2,15 @@
 title: "Todo en estado de oración parece"
 horas:
   - semana_iv/miercoles/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iv
+  dia:
+    - miercoles
+  hora:
+    - visperas
 ---
 
 Todo en estado de oración parece,

@@ -2,6 +2,12 @@
 title: Salmo 122
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - lunes
+  hora:
+    - visperas
 horas:
   - semana_iii/lunes/visperas/salmo_1
 ---

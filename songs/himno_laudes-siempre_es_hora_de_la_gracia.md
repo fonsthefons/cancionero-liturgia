@@ -2,6 +2,15 @@
 title: "Siempre es hora de la gracia"
 horas:
   - semana_iii/miercoles/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iii
+  dia:
+    - miercoles
+  hora:
+    - laudes
 ---
 
 Siempre es hora de la gracia,

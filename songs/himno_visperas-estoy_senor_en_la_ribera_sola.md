@@ -2,6 +2,15 @@
 title: "Estoy, Señor, en la ribera sola"
 horas:
   - semana_iii/martes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - iii
+  dia:
+    - martes
+  hora:
+    - visperas
 ---
 
 Estoy, Señor, en la ribera sola

@@ -2,6 +2,13 @@
 title: "Tiembla el frío de los astros"
 horas:
   - completas/martes/himno
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - martes
+  hora:
+    - completas
 ---
 
 Tiembla el frío de los astros,

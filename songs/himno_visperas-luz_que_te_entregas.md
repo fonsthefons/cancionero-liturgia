@@ -7,6 +7,15 @@ melody: |
   K:G
   "Em"E/ E/E/ "D"D D/ "Em"E/ E/E/ "B7"B, B,
 tab: 0/1 0/1 0/1 3/2 3/2 0/1 0/1 0/1 0/2 0/2
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 ---
 
 Em            D        Em          B7

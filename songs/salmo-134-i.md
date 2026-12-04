@@ -2,6 +2,12 @@
 title: Salmo 134 I
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - viernes
+  hora:
+    - visperas
 horas:
   - semana_iii/viernes/visperas/salmo_1
 ---

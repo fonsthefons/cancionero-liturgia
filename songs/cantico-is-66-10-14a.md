@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 66, 10-14a
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iv
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_iv/jueves/laudes/cantico
 ---

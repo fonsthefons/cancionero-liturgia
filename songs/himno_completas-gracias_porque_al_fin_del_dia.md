@@ -7,6 +7,13 @@ melody: |
   K:D
   "D"F4 E D "Em"E E
 tab: 2/1 0/1 3/2 0/1 0/1
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - domingo
+  hora:
+    - completas
 ---
 
 D                              Em

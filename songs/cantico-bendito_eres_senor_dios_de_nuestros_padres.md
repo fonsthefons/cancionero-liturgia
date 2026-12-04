@@ -8,6 +8,15 @@ melody: |
   K:G
   "Em"B/ | B/ B/ B/ c/ "C"c2 | "G"B/ B/ A/ G/ "D"A A
 tab: 7/1 | 7/1 7/1 7/1 8/1 8/1 | 7/1 7/1 5/1 3/1 5/1 5/1
+song_tags:
+  canticos: []
+  semana:
+    - ii
+    - iv
+  dia:
+    - domingo
+  hora:
+    - laudes
 ---
 
 Em              C    G                D

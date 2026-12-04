@@ -2,6 +2,15 @@
 title: "Hoy que sé que mi vida es un desierto"
 horas:
   - semana_ii/lunes/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - ii
+  dia:
+    - lunes
+  hora:
+    - laudes
 ---
 
 Hoy que sé que mi vida es un desierto,

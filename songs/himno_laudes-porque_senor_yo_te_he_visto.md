@@ -2,6 +2,15 @@
 title: "Porque, Señor, yo te he visto"
 horas:
   - semana_ii/martes/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - ii
+  dia:
+    - martes
+  hora:
+    - laudes
 ---
 
 Porque, Señor, yo te he visto

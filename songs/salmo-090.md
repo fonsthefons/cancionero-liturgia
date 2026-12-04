@@ -2,6 +2,10 @@
 title: Salmo 90
 song_tags:
   salmos: []
+  dia:
+    - domingo
+  hora:
+    - completas
 horas:
   - completas/domingo_segundas_completas/salmo
 ---

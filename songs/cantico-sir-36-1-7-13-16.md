@@ -1,7 +1,13 @@
 ---
 title: Cántico Sir 36, 1-7. 13-16
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - ii
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_ii/lunes/laudes/cantico
 ---

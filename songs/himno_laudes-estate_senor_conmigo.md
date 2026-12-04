@@ -2,6 +2,15 @@
 title: "Estate, Señor, conmigo"
 horas:
   - semana_ii/miercoles/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - ii
+  dia:
+    - miercoles
+  hora:
+    - laudes
 ---
 
 Estate, Señor, conmigo

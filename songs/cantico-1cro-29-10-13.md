@@ -1,7 +1,13 @@
 ---
 title: Cántico 1Cro 29, 10-13
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+  dia:
+    - lunes
+  hora:
+    - laudes
 horas:
   - semana_i/lunes/laudes/cantico
 ---

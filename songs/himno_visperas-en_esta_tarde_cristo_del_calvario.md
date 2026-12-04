@@ -2,6 +2,15 @@
 title: "En esta tarde, Cristo del Calvario"
 horas:
   - semana_i/viernes/visperas/himno
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - i
+  dia:
+    - viernes
+  hora:
+    - visperas
 ---
 
 En esta tarde, Cristo del Calvario,

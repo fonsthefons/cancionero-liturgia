@@ -2,6 +2,13 @@
 title: "El sueño, hermano de la muerte"
 horas:
   - completas/domingo_primeras_completas/himno
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - domingo
+  hora:
+    - completas
 ---
 
 El sueño, hermano de la muerte,

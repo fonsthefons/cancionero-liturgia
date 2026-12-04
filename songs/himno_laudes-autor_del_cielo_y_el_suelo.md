@@ -2,6 +2,15 @@
 title: "Autor del cielo y el suelo"
 horas:
   - semana_iii/jueves/laudes/himno
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iii
+  dia:
+    - jueves
+  hora:
+    - laudes
 ---
 
 Autor del cielo y el suelo,

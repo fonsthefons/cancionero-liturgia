@@ -7,6 +7,15 @@ melody: |
   K:F
   C/ | "F"A/ A/ A/ G/ | F F/ E/ | "Dm"D3/8 F/4 E/ D/ | "C"C C/
 tab: 1/2 | 5/1 5/1 5/1 3/1 | 1/1 1/1 0/1 | 3/2 1/1 0/1 3/2 | 1/2 1/2
+song_tags:
+  himnos:
+    - visperas
+  semana:
+    - ii
+  dia:
+    - martes
+  hora:
+    - visperas
 ---
 
 F                            Dm           C

@@ -2,6 +2,12 @@
 title: Salmo 76
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_ii/miercoles/laudes/salmo_1
 ---

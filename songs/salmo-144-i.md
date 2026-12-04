@@ -2,6 +2,12 @@
 title: Salmo 144 I
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - viernes
+  hora:
+    - visperas
 horas:
   - semana_iv/viernes/visperas/salmo_1
 ---

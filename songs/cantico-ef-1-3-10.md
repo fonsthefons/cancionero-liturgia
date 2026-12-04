@@ -1,7 +1,16 @@
 ---
 title: Cántico Ef 1, 3-10
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - lunes
+  hora:
+    - visperas
 horas:
   - semana_i/lunes/visperas/cantico
   - semana_ii/lunes/visperas/cantico

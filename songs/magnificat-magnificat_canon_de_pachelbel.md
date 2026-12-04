@@ -7,6 +7,9 @@ melody: |
   K:C
   E/ "C"G4 "G"A/ G/ F/ "Am"E/ E/ E/ D/ "Em"E ||
 tab: 0/1 3/1 5/1 3/1 1/1 0/1 0/1 0/1 3/2 0/1 ||
+song_tags:
+  canticos_evangelicos:
+    - magnificat
 ---
 
    C        G         Am       Em

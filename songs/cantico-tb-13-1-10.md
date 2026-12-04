@@ -1,7 +1,13 @@
 ---
 title: Cántico Tb 13, 1-10
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+  dia:
+    - martes
+  hora:
+    - laudes
 horas:
   - semana_i/martes/laudes/cantico
 ---

@@ -2,6 +2,8 @@
 title: Cielos, lloved vuestra justicia
 key: Gm
 song_tags:
+  himnos:
+    - laudes
   tiempos:
     - adviento
 melody: |

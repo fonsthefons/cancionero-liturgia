@@ -2,6 +2,12 @@
 title: Salmo 141
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - domingo
+  hora:
+    - primeras_visperas
 horas:
   - semana_i/domingo/primeras_visperas/salmo_2
 ---

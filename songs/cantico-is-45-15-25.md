@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 45, 15-25
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - i
+  dia:
+    - viernes
+  hora:
+    - laudes
 horas:
   - semana_i/viernes/laudes/cantico
 ---

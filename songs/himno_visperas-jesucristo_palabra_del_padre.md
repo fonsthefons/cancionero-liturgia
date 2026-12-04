@@ -2,6 +2,8 @@
 title: Jesucristo, Palabra del Padre
 key: D
 song_tags:
+  himnos:
+    - visperas
   tiempos:
     - adviento
 melody: |

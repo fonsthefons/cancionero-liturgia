@@ -2,6 +2,12 @@
 title: Salmo 97
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_iii/miercoles/laudes/salmo_2
 ---

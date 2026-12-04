@@ -2,7 +2,12 @@
 title: Te Deum
 key: Dm
 song_tags:
+  himnos: []
   oficio_de_lectura: []
+  hora:
+    - oficio_de_lectura
+horas:
+  - oficio_de_lectura/te_deum
 melody: |
   K:F
   "Dm"D C F D | "F"A/F/ "C"G/B/ "F"F2 | "Bb"F D "G"G F | "A7"E2 "Dm"D3 ||

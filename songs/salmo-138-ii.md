@@ -2,6 +2,12 @@
 title: Salmo 138 II
 song_tags:
   salmos: []
+  semana:
+    - iv
+  dia:
+    - miercoles
+  hora:
+    - visperas
 horas:
   - semana_iv/miercoles/visperas/salmo_2
 ---

@@ -7,6 +7,15 @@ melody: |
   K:C
   "Am"A/A/ A/A/ B/A/ B/A/ "Em"E E3/2
 tab: 5/1 5/1 5/1 5/1 7/1 5/1 7/1 5/1 0/1 0/1
+song_tags:
+  himnos:
+    - laudes
+  semana:
+    - iv
+  dia:
+    - viernes
+  hora:
+    - laudes
 ---
 
 Am                          Em

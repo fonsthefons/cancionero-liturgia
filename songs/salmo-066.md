@@ -2,6 +2,15 @@
 title: Salmo 66
 song_tags:
   salmos: []
+  semana:
+    - ii
+    - iii
+  dia:
+    - martes
+    - miercoles
+  hora:
+    - laudes
+    - visperas
 horas:
   - semana_ii/miercoles/visperas/salmo_2
   - semana_iii/martes/laudes/salmo_2

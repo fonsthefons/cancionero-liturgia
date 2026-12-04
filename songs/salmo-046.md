@@ -2,6 +2,12 @@
 title: Salmo 46
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - miercoles
+  hora:
+    - laudes
 horas:
   - semana_i/miercoles/laudes/salmo_2
 ---

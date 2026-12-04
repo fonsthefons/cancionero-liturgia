@@ -2,6 +2,15 @@
 title: Salmo 50
 song_tags:
   salmos: []
+  semana:
+    - i
+    - ii
+    - iii
+    - iv
+  dia:
+    - viernes
+  hora:
+    - laudes
 horas:
   - semana_i/viernes/laudes/salmo_1
   - semana_ii/viernes/laudes/salmo_1

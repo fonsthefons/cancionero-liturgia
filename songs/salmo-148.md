@@ -2,6 +2,12 @@
 title: Salmo 148
 song_tags:
   salmos: []
+  semana:
+    - iii
+  dia:
+    - domingo
+  hora:
+    - laudes
 horas:
   - semana_iii/domingo/laudes/salmo_2
 ---

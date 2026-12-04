@@ -2,6 +2,12 @@
 title: Salmo 71 I
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - jueves
+  hora:
+    - visperas
 horas:
   - semana_ii/jueves/visperas/salmo_1
 ---

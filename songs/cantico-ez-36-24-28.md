@@ -1,7 +1,13 @@
 ---
 title: Cántico Ez 36, 24-28
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iv
+  dia:
+    - sabado
+  hora:
+    - laudes
 horas:
   - semana_iv/sabado/laudes/cantico
 ---

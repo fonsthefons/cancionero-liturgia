@@ -1,7 +1,13 @@
 ---
 title: Cántico Is 40, 10-17
 song_tags:
-  salmos: []
+  canticos: []
+  semana:
+    - iii
+  dia:
+    - jueves
+  hora:
+    - laudes
 horas:
   - semana_iii/jueves/laudes/cantico
 ---

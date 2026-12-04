@@ -2,6 +2,12 @@
 title: Salmo 10
 song_tags:
   salmos: []
+  semana:
+    - i
+  dia:
+    - lunes
+  hora:
+    - visperas
 horas:
   - semana_i/lunes/visperas/salmo_1
 ---

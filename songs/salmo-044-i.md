@@ -2,6 +2,12 @@
 title: Salmo 44 I
 song_tags:
   salmos: []
+  semana:
+    - ii
+  dia:
+    - lunes
+  hora:
+    - visperas
 horas:
   - semana_ii/lunes/visperas/salmo_1
 ---

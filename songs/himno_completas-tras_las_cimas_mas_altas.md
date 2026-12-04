@@ -2,6 +2,13 @@
 title: "Tras las cimas más altas"
 horas:
   - completas/miercoles/himno
+song_tags:
+  himnos:
+    - completas
+  dia:
+    - miercoles
+  hora:
+    - completas
 ---
 
 Tras las cimas más altas,
