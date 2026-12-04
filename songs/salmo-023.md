@@ -25,16 +25,16 @@ le hará justicia el Dios de salvación.
 que viene a tu presencia, Dios de Jacob.
 
 ¡Portones!, alzad los dinteles,
-que se alcen las antiguas
-compuertas: va a entrar el Rey de la gloria.
+que se alcen las antiguas compuertas:
+va a entrar el Rey de la gloria.
 
 - ¿Quién es ese Rey de la gloria?
 - El Señor, héroe valeroso;
 el Señor, héroe de la guerra.
 
 ¡Portones!, alzad los dinteles,
-que se alcen las antiguas
-compuertas: va a entrar el Rey de la gloria.
+que se alcen las antiguas compuertas:
+va a entrar el Rey de la gloria.
 
 - ¿Quién es ese Rey de la gloria?
 - El Señor, Dios de los ejércitos.

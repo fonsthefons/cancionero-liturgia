@@ -15,8 +15,7 @@ Mientras callé se consumían mis huesos,
 rugiendo todo el día,
 porque día y noche tu mano
 pesaba sobre mí;
-mi savia se me había vuelto
-un fruto seco.
+mi savia se me había vuelto un fruto seco.
 
 Había pecado, lo reconocí,
 no te encubrí mi delito;

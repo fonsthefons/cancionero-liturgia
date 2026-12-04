@@ -15,8 +15,8 @@ amaréis la falsedad y buscaréis el engaño?
 Sabedlo: el Señor hizo milagros en mi favor,
 y el Señor me escuchará cuando lo invoque.
 
-Temblad y no pequéis, reflexionad
-en el silencio de vuestro lecho;
+Temblad y no pequéis,
+reflexionad en el silencio de vuestro lecho;
 ofreced sacrificios legítimos
 y confiad en el Señor.
 

@@ -12,8 +12,7 @@ Se avergüenzan y se sonrojan todos por igual,
 se van avergonzados los fabricantes de ídolos;
 mientras el Señor salva a Israel
 con una salvación perpetua,
-para que no se avergüencen ni se sonrojen
-nunca jamás.
+para que no se avergüencen ni se sonrojen nunca jamás.
 
 Así dice el Señor, creador del cielo
 -Él es Dios-,
