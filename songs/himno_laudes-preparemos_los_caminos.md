@@ -21,8 +21,8 @@ y salgamos, peregrinos, al encuentro del Señor.
 
 F                  Dm
 Ven, Señor, a libertarnos,
-      F            Am
-ven tupueblo a redimir;
+        F            Am
+ven, tu pueblo a redimir;
                   Dm    Gm          G    C
 purifica nuestras vidas y no tardes en venir.
 
@@ -30,6 +30,11 @@ F               Dm              F            Am
 El rocío de los cielos sobre el mundo va a caer,
                      Dm    Gm         G C
 el Mesías prometido, hecho niño, va a nacer.
+
+F                Dm              F            Am
+De los montes la dulzura, de los ríos leche y miel,
+                 Dm        Gm        G    C
+de la noche será aurora la venida de Emmanuel.
 
 F                Dm         F            C
 Te esperamos anhelantes y sabemos que vendrás;
