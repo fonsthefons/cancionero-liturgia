@@ -1,6 +1,9 @@
 ---
 title: Salmo 114
 song_tags:
+  comunes:
+    - martires
+    - un_martir
   salmos: []
   semana:
     - ii
@@ -9,6 +12,8 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/martires/visperas/salmo_1
+  - comunes/un_martir/visperas/salmo_1
   - semana_ii/viernes/visperas/salmo_1
 ---
 

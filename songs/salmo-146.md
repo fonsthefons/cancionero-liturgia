@@ -1,6 +1,8 @@
 ---
 title: Salmo 146
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
   salmos: []
   semana:
     - iv
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/dedicacion_de_una_iglesia/primeras_visperas/salmo_1
   - semana_iv/jueves/laudes/salmo_2
 ---
 

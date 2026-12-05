@@ -1,6 +1,10 @@
 ---
 title: Salmo 14
 song_tags:
+  comunes:
+    - pastores
+    - doctores
+    - santos_varones
   salmos: []
   semana:
     - i
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/pastores/visperas/salmo_1
+  - comunes/doctores/visperas/salmo_1
+  - comunes/santos_varones/visperas/salmo_1
   - semana_i/lunes/visperas/salmo_2
 ---
 

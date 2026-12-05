@@ -35,6 +35,19 @@ tiempos:
     pascua: Pascua
     pentecostes: Pentecostés
     tiempo_ordinario: Tiempo Ordinario
+comunes:
+  label: Comunes
+  subtags:
+    dedicacion_de_una_iglesia: Dedicación de una iglesia
+    santa_maria_virgen: Santa María Virgen
+    apostoles: Apóstoles
+    martires: Mártires
+    un_martir: Un mártir
+    pastores: Pastores
+    doctores: Doctores
+    virgenes: Vírgenes
+    santos_varones: Santos varones
+    santas_mujeres: Santas mujeres
 # Not in the menu (menu: false): songs keep these tags; the Liturgia de las Horas tree shows them.
 himnos:
   label: Himnos

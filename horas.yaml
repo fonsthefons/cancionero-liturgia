@@ -39,3 +39,18 @@ tree:
     Miércoles: *completas_2
     Jueves: *completas
     Viernes: *completas
+  Comunes:
+    Dedicación de una iglesia: &comun
+      Primeras Vísperas: *visperas
+      Oficio de lectura: [Himno]
+      Laudes: *laudes
+      Vísperas: *visperas
+    Santa María Virgen: *comun
+    Apóstoles: *comun
+    Mártires: *comun
+    Un mártir: *comun
+    Pastores: *comun
+    Doctores: *comun
+    Vírgenes: *comun
+    Santos varones: *comun
+    Santas mujeres: *comun

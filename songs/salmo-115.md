@@ -1,6 +1,10 @@
 ---
 title: Salmo 115
 song_tags:
+  comunes:
+    - apostoles
+    - martires
+    - un_martir
   salmos: []
   semana:
     - iii
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - primeras_visperas
 horas:
+  - comunes/apostoles/visperas/salmo_1
+  - comunes/martires/visperas/salmo_2
+  - comunes/un_martir/visperas/salmo_2
   - semana_iii/domingo/primeras_visperas/salmo_2
 ---
 

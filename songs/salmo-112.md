@@ -1,6 +1,13 @@
 ---
 title: Salmo 112
 song_tags:
+  comunes:
+    - santa_maria_virgen
+    - pastores
+    - doctores
+    - virgenes
+    - santos_varones
+    - santas_mujeres
   salmos: []
   semana:
     - iii
@@ -9,6 +16,12 @@ song_tags:
   hora:
     - primeras_visperas
 horas:
+  - comunes/santa_maria_virgen/primeras_visperas/salmo_1
+  - comunes/pastores/primeras_visperas/salmo_1
+  - comunes/doctores/primeras_visperas/salmo_1
+  - comunes/virgenes/primeras_visperas/salmo_1
+  - comunes/santos_varones/primeras_visperas/salmo_1
+  - comunes/santas_mujeres/primeras_visperas/salmo_1
   - semana_iii/domingo/primeras_visperas/salmo_1
 ---
 

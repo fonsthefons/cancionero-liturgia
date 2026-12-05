@@ -1,6 +1,10 @@
 ---
 title: Salmo 111
 song_tags:
+  comunes:
+    - pastores
+    - doctores
+    - santos_varones
   salmos: []
   semana:
     - iv
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - segundas_visperas
 horas:
+  - comunes/pastores/visperas/salmo_2
+  - comunes/doctores/visperas/salmo_2
+  - comunes/santos_varones/visperas/salmo_2
   - semana_iv/domingo/segundas_visperas/salmo_2
 ---
 

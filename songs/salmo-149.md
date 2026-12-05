@@ -1,6 +1,17 @@
 ---
 title: Salmo 149
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
+    - santa_maria_virgen
+    - apostoles
+    - martires
+    - un_martir
+    - pastores
+    - doctores
+    - virgenes
+    - santos_varones
+    - santas_mujeres
   salmos: []
   semana:
     - i
@@ -9,6 +20,16 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/dedicacion_de_una_iglesia/laudes/salmo_2
+  - comunes/santa_maria_virgen/laudes/salmo_2
+  - comunes/apostoles/laudes/salmo_2
+  - comunes/martires/laudes/salmo_2
+  - comunes/un_martir/laudes/salmo_2
+  - comunes/pastores/laudes/salmo_2
+  - comunes/doctores/laudes/salmo_2
+  - comunes/virgenes/laudes/salmo_2
+  - comunes/santos_varones/laudes/salmo_2
+  - comunes/santas_mujeres/laudes/salmo_2
   - semana_i/domingo/laudes/salmo_2
 ---
 

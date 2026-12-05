@@ -1,6 +1,8 @@
 ---
 title: Salmo 45
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
   salmos: []
   semana:
     - i
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/dedicacion_de_una_iglesia/visperas/salmo_1
   - semana_i/viernes/visperas/salmo_2
 ---
 

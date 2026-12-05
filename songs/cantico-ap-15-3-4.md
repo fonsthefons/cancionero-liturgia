@@ -1,6 +1,11 @@
 ---
 title: Cántico Ap 15, 3-4
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
+    - pastores
+    - doctores
+    - santos_varones
   canticos: []
   semana:
     - i
@@ -12,6 +17,10 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/dedicacion_de_una_iglesia/visperas/cantico
+  - comunes/pastores/visperas/cantico
+  - comunes/doctores/visperas/cantico
+  - comunes/santos_varones/visperas/cantico
   - semana_i/viernes/visperas/cantico
   - semana_ii/viernes/visperas/cantico
   - semana_iii/viernes/visperas/cantico

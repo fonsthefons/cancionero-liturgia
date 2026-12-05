@@ -1,6 +1,12 @@
 ---
 title: Salmo 147
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
+    - santa_maria_virgen
+    - apostoles
+    - virgenes
+    - santas_mujeres
   salmos: []
   semana:
     - ii
@@ -10,6 +16,11 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/dedicacion_de_una_iglesia/primeras_visperas/salmo_2
+  - comunes/santa_maria_virgen/primeras_visperas/salmo_2
+  - comunes/apostoles/primeras_visperas/salmo_2
+  - comunes/virgenes/primeras_visperas/salmo_2
+  - comunes/santas_mujeres/primeras_visperas/salmo_2
   - semana_ii/viernes/laudes/salmo_2
   - semana_iv/viernes/laudes/salmo_2
 ---

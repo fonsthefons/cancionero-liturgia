@@ -1,6 +1,8 @@
 ---
 title: Salmo 125
 song_tags:
+  comunes:
+    - apostoles
   salmos: []
   semana:
     - iii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/apostoles/visperas/salmo_2
   - semana_iii/miercoles/visperas/salmo_1
 ---
 

@@ -1,6 +1,10 @@
 ---
 title: Salmo 126
 song_tags:
+  comunes:
+    - santa_maria_virgen
+    - virgenes
+    - santas_mujeres
   salmos: []
   semana:
     - iii
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/santa_maria_virgen/visperas/salmo_2
+  - comunes/virgenes/visperas/salmo_2
+  - comunes/santas_mujeres/visperas/salmo_2
   - semana_iii/miercoles/visperas/salmo_2
 ---
 

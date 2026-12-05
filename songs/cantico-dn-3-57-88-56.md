@@ -1,6 +1,17 @@
 ---
 title: Cántico Dn 3, 57-88. 56
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
+    - santa_maria_virgen
+    - apostoles
+    - martires
+    - un_martir
+    - pastores
+    - doctores
+    - virgenes
+    - santos_varones
+    - santas_mujeres
   canticos: []
   semana:
     - i
@@ -10,6 +21,16 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/dedicacion_de_una_iglesia/laudes/cantico
+  - comunes/santa_maria_virgen/laudes/cantico
+  - comunes/apostoles/laudes/cantico
+  - comunes/martires/laudes/cantico
+  - comunes/un_martir/laudes/cantico
+  - comunes/pastores/laudes/cantico
+  - comunes/doctores/laudes/cantico
+  - comunes/virgenes/laudes/cantico
+  - comunes/santos_varones/laudes/cantico
+  - comunes/santas_mujeres/laudes/cantico
   - semana_i/domingo/laudes/cantico
   - semana_iii/domingo/laudes/cantico
 ---

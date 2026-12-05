@@ -1,6 +1,10 @@
 ---
 title: Salmo 145
 song_tags:
+  comunes:
+    - pastores
+    - doctores
+    - santos_varones
   salmos: []
   semana:
     - iv
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/pastores/primeras_visperas/salmo_2
+  - comunes/doctores/primeras_visperas/salmo_2
+  - comunes/santos_varones/primeras_visperas/salmo_2
   - semana_iv/miercoles/laudes/salmo_2
 ---
 

@@ -1,6 +1,9 @@
 ---
 title: Salmo 117
 song_tags:
+  comunes:
+    - martires
+    - un_martir
   salmos: []
   semana:
     - ii
@@ -10,6 +13,8 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/martires/primeras_visperas/salmo_1
+  - comunes/un_martir/primeras_visperas/salmo_1
   - semana_ii/domingo/laudes/salmo_1
   - semana_iv/domingo/laudes/salmo_1
 ---

@@ -1,6 +1,8 @@
 ---
 title: Cántico Col 1, 12-20
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
   canticos: []
   semana:
     - i
@@ -12,6 +14,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - comunes/dedicacion_de_una_iglesia/primeras_visperas/cantico
   - semana_i/miercoles/visperas/cantico
   - semana_ii/miercoles/visperas/cantico
   - semana_iii/miercoles/visperas/cantico

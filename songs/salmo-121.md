@@ -1,6 +1,11 @@
 ---
 title: Salmo 121
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
+    - santa_maria_virgen
+    - virgenes
+    - santas_mujeres
   salmos: []
   semana:
     - iv
@@ -9,6 +14,10 @@ song_tags:
   hora:
     - primeras_visperas
 horas:
+  - comunes/dedicacion_de_una_iglesia/visperas/salmo_2
+  - comunes/santa_maria_virgen/visperas/salmo_1
+  - comunes/virgenes/visperas/salmo_1
+  - comunes/santas_mujeres/visperas/salmo_1
   - semana_iv/domingo/primeras_visperas/salmo_1
 ---
 

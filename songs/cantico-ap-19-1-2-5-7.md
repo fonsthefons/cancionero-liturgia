@@ -1,6 +1,8 @@
 ---
 title: Cántico Ap 19, 1-2, 5-7
 song_tags:
+  comunes:
+    - dedicacion_de_una_iglesia
   canticos: []
   semana:
     - i
@@ -12,6 +14,8 @@ song_tags:
   hora:
     - segundas_visperas
 horas:
+  - comunes/dedicacion_de_una_iglesia/primeras_visperas/cantico
+  - comunes/dedicacion_de_una_iglesia/visperas/cantico
   - semana_i/domingo/segundas_visperas/cantico
   - semana_ii/domingo/segundas_visperas/cantico
   - semana_iii/domingo/segundas_visperas/cantico

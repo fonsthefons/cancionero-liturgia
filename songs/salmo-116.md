@@ -1,6 +1,8 @@
 ---
 title: Salmo 116
 song_tags:
+  comunes:
+    - apostoles
   salmos: []
   semana:
     - i
@@ -10,6 +12,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - comunes/apostoles/primeras_visperas/salmo_1
   - semana_i/sabado/laudes/salmo_2
   - semana_iii/sabado/laudes/salmo_2
 ---
