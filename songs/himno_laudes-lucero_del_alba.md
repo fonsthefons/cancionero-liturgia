@@ -1,11 +1,14 @@
 ---
 title: Lucero del alba
 song_tags:
+  propio_de_los_santos:
+    - enero
   himnos:
     - laudes
   comunes:
     - santa_maria_virgen
 horas:
+  - propio_de_los_santos/enero/1_santa_maria_madre_de_dios/oficio_de_lectura/himno
   - comunes/santa_maria_virgen/laudes/himno
 ---
 

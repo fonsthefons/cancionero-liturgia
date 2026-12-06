@@ -1,11 +1,26 @@
 ---
 title: Vosotros que escuchasteis la llamada
 song_tags:
+  propio_de_los_santos:
+    - abril
+    - mayo
+    - julio
+    - agosto
+    - septiembre
+    - octubre
   himnos:
     - laudes
   comunes:
     - apostoles
 horas:
+  - propio_de_los_santos/abril/25_san_marcos_evangelista/laudes/himno
+  - propio_de_los_santos/mayo/3_santos_felipe_y_santiago_apostoles/laudes/himno
+  - propio_de_los_santos/mayo/14_san_matias_apostol/laudes/himno
+  - propio_de_los_santos/julio/3_santo_tomas_apostol/laudes/himno
+  - propio_de_los_santos/agosto/24_san_bartolome_apostol/laudes/himno
+  - propio_de_los_santos/septiembre/21_san_mateo_apostol_y_evangelista/laudes/himno
+  - propio_de_los_santos/octubre/18_san_lucas_evangelista/laudes/himno
+  - propio_de_los_santos/octubre/28_san_simon_y_san_judas_apostoles/laudes/himno
   - comunes/apostoles/laudes/himno
 ---
 

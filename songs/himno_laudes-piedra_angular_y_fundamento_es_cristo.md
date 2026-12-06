@@ -1,11 +1,14 @@
 ---
 title: Piedra angular y fundamento es Cristo
 song_tags:
+  propio_de_los_santos:
+    - noviembre
   himnos:
     - laudes
   comunes:
     - dedicacion_de_una_iglesia
 horas:
+  - propio_de_los_santos/noviembre/9_la_dedicacion_de_la_basilica_de_letran/laudes/himno
   - comunes/dedicacion_de_una_iglesia/laudes/himno
 ---
 

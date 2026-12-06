@@ -2,12 +2,16 @@
 title: Omnipotente, altísimo, bondadoso Señor
 key: A
 horas:
+  - propio_de_los_santos/octubre/4_san_francisco_de_asis/laudes/himno
+  - propio_de_los_santos/octubre/4_san_francisco_de_asis/visperas/himno
   - semana_iv/miercoles/laudes/himno
 melody: |
   K:A
   "A"C C/C/ D C "E"E2
 tab: 2/2 2/2 2/2 3/2 2/2 0/1
 song_tags:
+  propio_de_los_santos:
+    - octubre
   himnos:
     - laudes
   semana:

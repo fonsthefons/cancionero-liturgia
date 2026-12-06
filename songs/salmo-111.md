@@ -1,6 +1,15 @@
 ---
 title: Salmo 111
 song_tags:
+  propio_de_los_santos:
+    - enero
+    - febrero
+    - marzo
+    - abril
+    - junio
+    - julio
+  solemnidades_y_fiestas_del_senor:
+    - bautismo_del_senor
   comunes:
     - pastores
     - doctores
@@ -13,6 +22,13 @@ song_tags:
   hora:
     - segundas_visperas
 horas:
+  - propio_de_los_santos/enero/6_epifania_del_senor/visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/bautismo_del_senor/visperas/salmo_2
+  - propio_de_los_santos/febrero/14_santos_cirilo_y_metodio_patronos_de_europa/visperas/salmo_2
+  - propio_de_los_santos/marzo/19_san_jose_esposo_de_la_virgen_maria/visperas/salmo_2
+  - propio_de_los_santos/abril/26_san_isidoro_obispo_y_doctor_de_la_iglesia/visperas/salmo_2
+  - propio_de_los_santos/junio/24_la_natividad_de_san_juan_bautista/visperas/salmo_2
+  - propio_de_los_santos/julio/11_san_benito_abad_patrono_de_europa/visperas/salmo_2
   - comunes/pastores/visperas/salmo_2
   - comunes/doctores/visperas/salmo_2
   - comunes/santos_varones/visperas/salmo_2

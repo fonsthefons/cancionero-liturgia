@@ -1,6 +1,11 @@
 ---
 title: Salmo 145
 song_tags:
+  propio_de_los_santos:
+    - marzo
+    - junio
+  solemnidades_y_fiestas_del_senor:
+    - sagrado_corazon_de_jesus
   comunes:
     - pastores
     - doctores
@@ -13,6 +18,9 @@ song_tags:
   hora:
     - laudes
 horas:
+  - propio_de_los_santos/marzo/19_san_jose_esposo_de_la_virgen_maria/primeras_visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/sagrado_corazon_de_jesus/primeras_visperas/salmo_2
+  - propio_de_los_santos/junio/24_la_natividad_de_san_juan_bautista/primeras_visperas/salmo_2
   - comunes/pastores/primeras_visperas/salmo_2
   - comunes/doctores/primeras_visperas/salmo_2
   - comunes/santos_varones/primeras_visperas/salmo_2

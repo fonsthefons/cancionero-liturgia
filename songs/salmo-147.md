@@ -1,6 +1,19 @@
 ---
 title: Salmo 147
 song_tags:
+  propio_de_los_santos:
+    - enero
+    - marzo
+    - junio
+    - julio
+    - agosto
+    - noviembre
+    - diciembre
+  solemnidades_y_fiestas_del_senor:
+    - viernes_santo
+    - domingo_de_la_santisima_trinidad
+    - el_santisimo_cuerpo_y_sangre_de_cristo
+    - sagrada_familia
   comunes:
     - dedicacion_de_una_iglesia
     - santa_maria_virgen
@@ -16,6 +29,18 @@ song_tags:
   hora:
     - laudes
 horas:
+  - propio_de_los_santos/enero/1_santa_maria_madre_de_dios/primeras_visperas/salmo_2
+  - propio_de_los_santos/marzo/25_la_anunciacion_del_senor/primeras_visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/viernes_santo/laudes/salmo_2
+  - solemnidades_y_fiestas_del_senor/domingo_de_la_santisima_trinidad/primeras_visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/el_santisimo_cuerpo_y_sangre_de_cristo/primeras_visperas/salmo_2
+  - propio_de_los_santos/junio/29_san_pedro_y_san_pablo_apostoles/primeras_visperas/salmo_2
+  - propio_de_los_santos/julio/25_santiago_apostol_patrono_de_espana/primeras_visperas/salmo_2
+  - propio_de_los_santos/agosto/15_la_asuncion_de_la_virgen_maria/primeras_visperas/salmo_2
+  - propio_de_los_santos/noviembre/1_todos_los_santos/primeras_visperas/salmo_2
+  - propio_de_los_santos/diciembre/8_la_inmaculada_concepcion_de_la_virgen_maria/primeras_visperas/salmo_2
+  - propio_de_los_santos/diciembre/25_natividad_del_senor/primeras_visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/sagrada_familia/primeras_visperas/salmo_2
   - comunes/dedicacion_de_una_iglesia/primeras_visperas/salmo_2
   - comunes/santa_maria_virgen/primeras_visperas/salmo_2
   - comunes/apostoles/primeras_visperas/salmo_2

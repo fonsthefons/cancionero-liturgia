@@ -1,11 +1,14 @@
 ---
 title: Nueva Jerusalén y ciudad santa
 song_tags:
+  propio_de_los_santos:
+    - noviembre
   himnos:
     - visperas
   comunes:
     - dedicacion_de_una_iglesia
 horas:
+  - propio_de_los_santos/noviembre/9_la_dedicacion_de_la_basilica_de_letran/visperas/himno
   - comunes/dedicacion_de_una_iglesia/primeras_visperas/himno
   - comunes/dedicacion_de_una_iglesia/visperas/himno
 ---

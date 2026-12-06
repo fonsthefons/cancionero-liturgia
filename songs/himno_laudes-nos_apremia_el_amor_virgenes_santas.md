@@ -1,11 +1,14 @@
 ---
 title: Nos apremia el amor, vírgenes santas
 song_tags:
+  propio_de_los_santos:
+    - abril
   himnos:
     - laudes
   comunes:
     - virgenes
 horas:
+  - propio_de_los_santos/abril/29_santa_catalina_de_siena_virgen_y_doctora_de_la_iglesia_patrona_de_europa/laudes/himno
   - comunes/virgenes/laudes/himno
 ---
 

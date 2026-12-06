@@ -1,6 +1,8 @@
 ---
 title: Cántico Dn 3, 52-57
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
   canticos: []
   semana:
     - ii
@@ -10,6 +12,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/laudes/cantico
   - semana_ii/domingo/laudes/cantico
   - semana_iv/domingo/laudes/cantico
 ---

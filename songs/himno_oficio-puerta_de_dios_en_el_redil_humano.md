@@ -1,10 +1,13 @@
 ---
 title: Puerta de Dios en el redil humano
 song_tags:
+  propio_de_los_santos:
+    - febrero
   oficio_de_lectura: []
   comunes:
     - pastores
 horas:
+  - propio_de_los_santos/febrero/14_santos_cirilo_y_metodio_patronos_de_europa/oficio_de_lectura/himno
   - comunes/pastores/oficio_de_lectura/himno
 ---
 

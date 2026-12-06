@@ -48,6 +48,39 @@ comunes:
     virgenes: Vírgenes
     santos_varones: Santos varones
     santas_mujeres: Santas mujeres
+propio_de_los_santos:
+  label: Propio de los Santos
+  subtags:
+    enero: Enero
+    febrero: Febrero
+    marzo: Marzo
+    abril: Abril
+    mayo: Mayo
+    junio: Junio
+    julio: Julio
+    agosto: Agosto
+    septiembre: Septiembre
+    octubre: Octubre
+    noviembre: Noviembre
+    diciembre: Diciembre
+solemnidades_y_fiestas_del_senor:
+  label: Solemnidades y fiestas del Señor
+  subtags:
+    bautismo_del_senor: "Bautismo del Señor"
+    domingo_de_ramos: "Domingo de Ramos"
+    jueves_santo: "Jueves Santo"
+    viernes_santo: "Viernes Santo"
+    sabado_santo: "Sábado Santo"
+    domingo_de_pascua_de_resurreccion: "Domingo de Pascua de Resurrección"
+    ascension_del_senor: "Ascensión del Señor"
+    domingo_de_pentecostes: "Domingo de Pentecostés"
+    santa_maria_madre_de_la_iglesia: "Santa María, Madre de la Iglesia"
+    jesucristo_sumo_y_eterno_sacerdote: "Jesucristo, sumo y eterno sacerdote"
+    domingo_de_la_santisima_trinidad: "Domingo de la Santísima Trinidad"
+    el_santisimo_cuerpo_y_sangre_de_cristo: "El Santísimo Cuerpo y Sangre de Cristo"
+    sagrado_corazon_de_jesus: "Sagrado Corazón de Jesús"
+    jesucristo_rey_del_universo: "Jesucristo, Rey del Universo"
+    sagrada_familia: "Sagrada Familia"
 # Not in the menu (menu: false): songs keep these tags; the Liturgia de las Horas tree shows them.
 himnos:
   label: Himnos

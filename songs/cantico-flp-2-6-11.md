@@ -1,6 +1,14 @@
 ---
 title: Cántico Flp 2, 6-11
 song_tags:
+  propio_de_los_santos:
+    - marzo
+    - diciembre
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
+    - viernes_santo
+    - sabado_santo
+    - sagrado_corazon_de_jesus
   canticos: []
   semana:
     - i
@@ -12,6 +20,12 @@ song_tags:
   hora:
     - primeras_visperas
 horas:
+  - propio_de_los_santos/marzo/25_la_anunciacion_del_senor/primeras_visperas/cantico
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/primeras_visperas/cantico
+  - solemnidades_y_fiestas_del_senor/viernes_santo/visperas/cantico
+  - solemnidades_y_fiestas_del_senor/sabado_santo/visperas/cantico
+  - solemnidades_y_fiestas_del_senor/sagrado_corazon_de_jesus/visperas/cantico
+  - propio_de_los_santos/diciembre/25_natividad_del_senor/primeras_visperas/cantico
   - semana_i/domingo/primeras_visperas/cantico
   - semana_ii/domingo/primeras_visperas/cantico
   - semana_iii/domingo/primeras_visperas/cantico

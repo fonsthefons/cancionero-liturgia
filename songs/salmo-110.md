@@ -1,6 +1,10 @@
 ---
 title: Salmo 110
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - jesucristo_sumo_y_eterno_sacerdote
+    - el_santisimo_cuerpo_y_sangre_de_cristo
+    - sagrado_corazon_de_jesus
   salmos: []
   semana:
     - iii
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - segundas_visperas
 horas:
+  - solemnidades_y_fiestas_del_senor/jesucristo_sumo_y_eterno_sacerdote/visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/el_santisimo_cuerpo_y_sangre_de_cristo/primeras_visperas/salmo_1
+  - solemnidades_y_fiestas_del_senor/sagrado_corazon_de_jesus/visperas/salmo_2
   - semana_iii/domingo/segundas_visperas/salmo_2
 ---
 

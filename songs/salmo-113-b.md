@@ -1,6 +1,8 @@
 ---
 title: Salmo 113 B
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
   salmos: []
   semana:
     - ii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - segundas_visperas
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/visperas/salmo_2
   - semana_ii/domingo/segundas_visperas/salmo_2
 ---
 

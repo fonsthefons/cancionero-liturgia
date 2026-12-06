@@ -1,6 +1,8 @@
 ---
 title: Salmo 114
 song_tags:
+  propio_de_los_santos:
+    - agosto
   comunes:
     - martires
     - un_martir
@@ -12,6 +14,8 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/agosto/9_santa_teresa_benedicta_de_la_cruz_edith_stein_virgen_y_martir_patrona_de_europa/visperas/salmo_1
+  - propio_de_los_santos/agosto/10_san_lorenzo_diacono_y_martir/visperas/salmo_1
   - comunes/martires/visperas/salmo_1
   - comunes/un_martir/visperas/salmo_1
   - semana_ii/viernes/visperas/salmo_1

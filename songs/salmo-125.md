@@ -1,6 +1,17 @@
 ---
 title: Salmo 125
 song_tags:
+  propio_de_los_santos:
+    - enero
+    - febrero
+    - abril
+    - mayo
+    - junio
+    - julio
+    - agosto
+    - septiembre
+    - octubre
+    - noviembre
   comunes:
     - apostoles
   salmos: []
@@ -11,6 +22,19 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/enero/25_la_conversion_del_apostol_san_pablo/visperas/salmo_2
+  - propio_de_los_santos/febrero/22_la_catedra_de_san_pedro_apostol/visperas/salmo_2
+  - propio_de_los_santos/abril/25_san_marcos_evangelista/visperas/salmo_2
+  - propio_de_los_santos/mayo/3_santos_felipe_y_santiago_apostoles/visperas/salmo_2
+  - propio_de_los_santos/mayo/14_san_matias_apostol/visperas/salmo_2
+  - propio_de_los_santos/junio/29_san_pedro_y_san_pablo_apostoles/visperas/salmo_2
+  - propio_de_los_santos/julio/3_santo_tomas_apostol/visperas/salmo_2
+  - propio_de_los_santos/julio/25_santiago_apostol_patrono_de_espana/visperas/salmo_2
+  - propio_de_los_santos/agosto/24_san_bartolome_apostol/visperas/salmo_2
+  - propio_de_los_santos/septiembre/21_san_mateo_apostol_y_evangelista/visperas/salmo_2
+  - propio_de_los_santos/octubre/18_san_lucas_evangelista/visperas/salmo_2
+  - propio_de_los_santos/octubre/28_san_simon_y_san_judas_apostoles/visperas/salmo_2
+  - propio_de_los_santos/noviembre/30_san_andres_apostol/visperas/salmo_2
   - comunes/apostoles/visperas/salmo_2
   - semana_iii/miercoles/visperas/salmo_1
 ---

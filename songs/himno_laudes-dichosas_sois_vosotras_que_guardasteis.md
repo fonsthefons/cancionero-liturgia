@@ -1,11 +1,14 @@
 ---
 title: Dichosas sois vosotras que guardasteis
 song_tags:
+  propio_de_los_santos:
+    - julio
   himnos:
     - laudes
   comunes:
     - santas_mujeres
 horas:
+  - propio_de_los_santos/julio/23_santa_brigida_religiosa_patrona_de_europa/laudes/himno
   - comunes/santas_mujeres/laudes/himno
 ---
 

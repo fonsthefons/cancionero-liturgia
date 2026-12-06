@@ -1,6 +1,8 @@
 ---
 title: Salmo 79
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - jueves_santo
   salmos: []
   semana:
     - ii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/jueves_santo/laudes/salmo_1
   - semana_ii/jueves/laudes/salmo_1
 ---
 

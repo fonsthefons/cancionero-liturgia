@@ -1,6 +1,8 @@
 ---
 title: Salmo 120
 song_tags:
+  propio_de_los_santos:
+    - agosto
   salmos: []
   semana:
     - ii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/agosto/6_la_transfiguracion_del_senor/visperas/salmo_2
   - semana_ii/viernes/visperas/salmo_2
 ---
 

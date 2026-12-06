@@ -1,6 +1,13 @@
 ---
 title: Cántico Col 1, 12-20
 song_tags:
+  propio_de_los_santos:
+    - febrero
+    - marzo
+    - septiembre
+    - diciembre
+  solemnidades_y_fiestas_del_senor:
+    - jesucristo_sumo_y_eterno_sacerdote
   comunes:
     - dedicacion_de_una_iglesia
   canticos: []
@@ -14,6 +21,14 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/febrero/2_la_presentacion_del_senor/visperas/cantico
+  - propio_de_los_santos/marzo/25_la_anunciacion_del_senor/visperas/cantico
+  - solemnidades_y_fiestas_del_senor/jesucristo_sumo_y_eterno_sacerdote/visperas/cantico
+  - propio_de_los_santos/septiembre/29_santos_arcangeles_miguel_gabriel_y_rafael/visperas/cantico
+  - propio_de_los_santos/diciembre/25_natividad_del_senor/visperas/cantico
+  - propio_de_los_santos/diciembre/26_san_esteban_protomartir/visperas/cantico
+  - propio_de_los_santos/diciembre/27_san_juan_apostol_y_evangelista/visperas/cantico
+  - propio_de_los_santos/diciembre/28_los_santos_inocentes/visperas/cantico
   - comunes/dedicacion_de_una_iglesia/primeras_visperas/cantico
   - semana_i/miercoles/visperas/cantico
   - semana_ii/miercoles/visperas/cantico

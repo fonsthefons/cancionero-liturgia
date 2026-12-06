@@ -54,3 +54,87 @@ tree:
     Vírgenes: *comun
     Santos varones: *comun
     Santas mujeres: *comun
+  "Propio de los Santos":
+    "Enero":
+      "1 · Santa María, Madre de Dios": *comun
+      "3 · Santísimo Nombre de Jesús": *comun
+      "6 · Epifanía del Señor": *comun
+      "25 · La conversión del Apóstol San Pablo": *comun
+    "Febrero":
+      "2 · La Presentación del Señor": *comun
+      "11 · Nuestra Señora de Lourdes": *comun
+      "14 · Santos Cirilo y Metodio. Patronos de Europa": *comun
+      "22 · La Cátedra de San Pedro Apóstol": *comun
+    "Marzo":
+      "19 · San José, esposo de la Virgen María": *comun
+      "25 · La Anunciación del Señor": *comun
+    "Abril":
+      "25 · San Marcos, evangelista": *comun
+      "26 · San Isidoro, obispo y doctor de la Iglesia": *comun
+      "29 · Santa Catalina de Siena, virgen y doctora de la Iglesia, patrona de Europa": *comun
+    "Mayo":
+      "1 · San José Obrero": *comun
+      "3 · Santos Felipe y Santiago, apóstoles": *comun
+      "14 · San Matías, apóstol": *comun
+      "31 · La Visitación de la Virgen María": *comun
+    "Junio":
+      "24 · La natividad de San Juan Bautista": *comun
+      "29 · San Pedro y San Pablo, apóstoles": *comun
+    "Julio":
+      "3 · Santo Tomás, apóstol": *comun
+      "11 · San Benito, abad, patrono de Europa": *comun
+      "16 · Nuestra Señora del Carmen": *comun
+      "22 · Santa María Magdalena": *comun
+      "23 · Santa Brígida, religiosa, patrona de Europa": *comun
+      "25 · Santiago Apóstol, Patrono de España": *comun
+      "29 · Santos Marta, María y Lázaro": *comun
+    "Agosto":
+      "6 · La Transfiguración del Señor": *comun
+      "9 · Santa Teresa Benedicta de la Cruz (Edith Stein), virgen y mártir, patrona de Europa": *comun
+      "10 · San Lorenzo, diácono y mártir": *comun
+      "15 · La Asunción de la Virgen María": *comun
+      "24 · San Bartolomé, Apóstol": *comun
+      "29 · El Martirio de San Juan Bautista": *comun
+    "Septiembre":
+      "8 · La natividad de la Santísima Virgen María": *comun
+      "14 · La exaltación de la Santa Cruz": *comun
+      "15 · Nuestra Señora, la Virgen de los Dolores": *comun
+      "21 · San Mateo, apóstol y evangelista": *comun
+      "29 · Santos Arcángeles Miguel, Gabriel y Rafael": *comun
+    "Octubre":
+      "2 · Santos Ángeles Custodios": *comun
+      "4 · San Francisco de Asís": *comun
+      "5 · Témporas de acción de gracias y de petición": *comun
+      "7 · Nuestra Señora, la Virgen del Rosario": *comun
+      "12 · Nuestra Señora del Pilar": *comun
+      "15 · Santa Teresa de Jesús, virgen y doctora de la Iglesia": *comun
+      "18 · San Lucas, evangelista": *comun
+      "28 · San Simón y San Judas, apóstoles": *comun
+    "Noviembre":
+      "1 · Todos los santos": *comun
+      "9 · La dedicación de la Basílica de Letrán": *comun
+      "21 · Presentación de la Santísima Virgen": *comun
+      "30 · San Andrés, apóstol": *comun
+    "Diciembre":
+      "8 · La Inmaculada Concepción de la Virgen María": *comun
+      "14 · San Juan de la Cruz, presbítero y doctor de la Iglesia": *comun
+      "25 · Natividad del Señor": *comun
+      "26 · San Esteban, protomártir": *comun
+      "27 · San Juan Apóstol y Evangelista": *comun
+      "28 · Los Santos Inocentes": *comun
+  "Solemnidades y fiestas del Señor":
+    "Bautismo del Señor": *comun
+    "Domingo de Ramos": *comun
+    "Jueves Santo": *comun
+    "Viernes Santo": *comun
+    "Sábado Santo": *comun
+    "Domingo de Pascua de Resurrección": *comun
+    "Ascensión del Señor": *comun
+    "Domingo de Pentecostés": *comun
+    "Santa María, Madre de la Iglesia": *comun
+    "Jesucristo, sumo y eterno sacerdote": *comun
+    "Domingo de la Santísima Trinidad": *comun
+    "El Santísimo Cuerpo y Sangre de Cristo": *comun
+    "Sagrado Corazón de Jesús": *comun
+    "Jesucristo, Rey del Universo": *comun
+    "Sagrada Familia": *comun

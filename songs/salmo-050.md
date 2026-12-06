@@ -1,6 +1,10 @@
 ---
 title: Salmo 50
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - viernes_santo
+  propio_de_los_santos:
+    - octubre
   salmos: []
   semana:
     - i
@@ -12,6 +16,8 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/viernes_santo/laudes/salmo_1
+  - propio_de_los_santos/octubre/5_temporas_de_accion_de_gracias_y_de_peticion/laudes/salmo_1
   - semana_i/viernes/laudes/salmo_1
   - semana_ii/viernes/laudes/salmo_1
   - semana_iii/viernes/laudes/salmo_1

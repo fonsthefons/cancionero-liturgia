@@ -1,11 +1,15 @@
 ---
 title: Palabra del Señor ya rubricada
 song_tags:
+  propio_de_los_santos:
+    - agosto
   himnos:
     - visperas
   comunes:
     - un_martir
 horas:
+  - propio_de_los_santos/agosto/9_santa_teresa_benedicta_de_la_cruz_edith_stein_virgen_y_martir_patrona_de_europa/visperas/himno
+  - propio_de_los_santos/agosto/10_san_lorenzo_diacono_y_martir/visperas/himno
   - comunes/un_martir/primeras_visperas/himno
   - comunes/un_martir/visperas/himno
 ---

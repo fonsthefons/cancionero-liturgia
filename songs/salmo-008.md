@@ -1,6 +1,8 @@
 ---
 title: Salmo 8
 song_tags:
+  propio_de_los_santos:
+    - septiembre
   salmos: []
   semana:
     - ii
@@ -10,6 +12,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - propio_de_los_santos/septiembre/29_santos_arcangeles_miguel_gabriel_y_rafael/visperas/salmo_1
   - semana_ii/sabado/laudes/salmo_2
   - semana_iv/sabado/laudes/salmo_2
 ---

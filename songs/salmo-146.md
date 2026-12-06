@@ -1,6 +1,8 @@
 ---
 title: Salmo 146
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_pentecostes
   comunes:
     - dedicacion_de_una_iglesia
   salmos: []
@@ -11,6 +13,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_pentecostes/primeras_visperas/salmo_2
   - comunes/dedicacion_de_una_iglesia/primeras_visperas/salmo_1
   - semana_iv/jueves/laudes/salmo_2
 ---

@@ -1,6 +1,10 @@
 ---
 title: Salmo 113 A
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_pascua_de_resurreccion
+    - domingo_de_pentecostes
+    - domingo_de_la_santisima_trinidad
   salmos: []
   semana:
     - i
@@ -9,6 +13,9 @@ song_tags:
   hora:
     - segundas_visperas
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_pascua_de_resurreccion/visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/domingo_de_pentecostes/visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/domingo_de_la_santisima_trinidad/visperas/salmo_2
   - semana_i/domingo/segundas_visperas/salmo_2
 ---
 

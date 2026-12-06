@@ -1,11 +1,14 @@
 ---
 title: Finísimo fue el lino con que ella
 song_tags:
+  propio_de_los_santos:
+    - julio
   himnos:
     - visperas
   comunes:
     - santas_mujeres
 horas:
+  - propio_de_los_santos/julio/23_santa_brigida_religiosa_patrona_de_europa/visperas/himno
   - comunes/santas_mujeres/primeras_visperas/himno
   - comunes/santas_mujeres/visperas/himno
 ---

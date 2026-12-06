@@ -1,6 +1,8 @@
 ---
 title: Salmo 137
 song_tags:
+  propio_de_los_santos:
+    - septiembre
   salmos: []
   semana:
     - iv
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/septiembre/29_santos_arcangeles_miguel_gabriel_y_rafael/visperas/salmo_2
   - semana_iv/martes/visperas/salmo_2
 ---
 

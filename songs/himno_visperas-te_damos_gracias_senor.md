@@ -2,8 +2,11 @@
 title: Te damos gracias, Señor
 key: D
 horas:
+  - propio_de_los_santos/octubre/5_temporas_de_accion_de_gracias_y_de_peticion/visperas/himno
   - semana_iv/viernes/visperas/himno
 song_tags:
+  propio_de_los_santos:
+    - octubre
   himnos:
     - visperas
   tiempos:

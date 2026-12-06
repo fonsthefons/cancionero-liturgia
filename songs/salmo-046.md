@@ -1,6 +1,8 @@
 ---
 title: Salmo 46
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - ascension_del_senor
   salmos: []
   semana:
     - i
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/ascension_del_senor/visperas/salmo_2
   - semana_i/miercoles/laudes/salmo_2
 ---
 

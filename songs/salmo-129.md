@@ -1,6 +1,10 @@
 ---
 title: Salmo 129
 song_tags:
+  propio_de_los_santos:
+    - febrero
+    - marzo
+    - diciembre
   salmos: []
   semana:
     - iv
@@ -11,6 +15,12 @@ song_tags:
     - primeras_visperas
     - completas
 horas:
+  - propio_de_los_santos/febrero/2_la_presentacion_del_senor/visperas/salmo_2
+  - propio_de_los_santos/marzo/25_la_anunciacion_del_senor/visperas/salmo_2
+  - propio_de_los_santos/diciembre/25_natividad_del_senor/visperas/salmo_2
+  - propio_de_los_santos/diciembre/26_san_esteban_protomartir/visperas/salmo_2
+  - propio_de_los_santos/diciembre/27_san_juan_apostol_y_evangelista/visperas/salmo_2
+  - propio_de_los_santos/diciembre/28_los_santos_inocentes/visperas/salmo_2
   - completas/miercoles/salmo_2
   - semana_iv/domingo/primeras_visperas/salmo_2
 ---

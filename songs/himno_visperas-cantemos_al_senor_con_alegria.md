@@ -1,11 +1,14 @@
 ---
 title: Cantemos al Señor con alegría
 song_tags:
+  propio_de_los_santos:
+    - febrero
   himnos:
     - visperas
   comunes:
     - pastores
 horas:
+  - propio_de_los_santos/febrero/14_santos_cirilo_y_metodio_patronos_de_europa/visperas/himno
   - comunes/pastores/primeras_visperas/himno
   - comunes/pastores/visperas/himno
 ---

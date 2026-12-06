@@ -1,11 +1,14 @@
 ---
 title: Cantemos nuestra fe y, al confesarla
 song_tags:
+  propio_de_los_santos:
+    - julio
   himnos:
     - laudes
   comunes:
     - santos_varones
 horas:
+  - propio_de_los_santos/julio/11_san_benito_abad_patrono_de_europa/laudes/himno
   - comunes/santos_varones/laudes/himno
 ---
 

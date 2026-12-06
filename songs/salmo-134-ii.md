@@ -1,6 +1,10 @@
 ---
 title: Salmo 134 II
 song_tags:
+  propio_de_los_santos:
+    - enero
+  solemnidades_y_fiestas_del_senor:
+    - bautismo_del_senor
   salmos: []
   semana:
     - iii
@@ -9,6 +13,8 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/enero/6_epifania_del_senor/primeras_visperas/salmo_2
+  - solemnidades_y_fiestas_del_senor/bautismo_del_senor/primeras_visperas/salmo_2
   - semana_iii/viernes/visperas/salmo_2
 ---
 

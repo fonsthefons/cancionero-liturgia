@@ -1,11 +1,17 @@
 ---
 title: Pléyade santa y noble de mártires insignes
 song_tags:
+  propio_de_los_santos:
+    - agosto
+    - diciembre
   oficio_de_lectura: []
   comunes:
     - martires
     - un_martir
 horas:
+  - propio_de_los_santos/agosto/9_santa_teresa_benedicta_de_la_cruz_edith_stein_virgen_y_martir_patrona_de_europa/oficio_de_lectura/himno
+  - propio_de_los_santos/agosto/10_san_lorenzo_diacono_y_martir/oficio_de_lectura/himno
+  - propio_de_los_santos/diciembre/26_san_esteban_protomartir/oficio_de_lectura/himno
   - comunes/martires/oficio_de_lectura/himno
   - comunes/un_martir/oficio_de_lectura/himno
 ---

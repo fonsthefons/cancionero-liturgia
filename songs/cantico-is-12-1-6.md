@@ -1,6 +1,8 @@
 ---
 title: Cántico Is 12, 1-6
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - jueves_santo
   canticos: []
   semana:
     - ii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/jueves_santo/laudes/cantico
   - semana_ii/jueves/laudes/cantico
 ---
 

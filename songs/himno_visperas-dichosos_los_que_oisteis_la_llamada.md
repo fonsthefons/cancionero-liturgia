@@ -1,11 +1,14 @@
 ---
 title: Dichosos los que oísteis la llamada
 song_tags:
+  propio_de_los_santos:
+    - julio
   himnos:
     - visperas
   comunes:
     - santos_varones
 horas:
+  - propio_de_los_santos/julio/11_san_benito_abad_patrono_de_europa/visperas/himno
   - comunes/santos_varones/primeras_visperas/himno
   - comunes/santos_varones/visperas/himno
 ---

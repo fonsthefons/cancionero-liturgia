@@ -1,6 +1,8 @@
 ---
 title: Salmo 15
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
   salmos: []
   semana:
     - ii
@@ -11,6 +13,7 @@ song_tags:
     - primeras_visperas
     - completas
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/primeras_visperas/salmo_2
   - completas/jueves/salmo
   - semana_ii/domingo/primeras_visperas/salmo_2
 ---

@@ -1,11 +1,14 @@
 ---
 title: Dichosa tú, que, entre todas
 song_tags:
+  propio_de_los_santos:
+    - abril
   himnos:
     - visperas
   comunes:
     - virgenes
 horas:
+  - propio_de_los_santos/abril/29_santa_catalina_de_siena_virgen_y_doctora_de_la_iglesia_patrona_de_europa/visperas/himno
   - comunes/virgenes/primeras_visperas/himno
   - comunes/virgenes/visperas/himno
 ---

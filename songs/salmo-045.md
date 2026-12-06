@@ -1,6 +1,8 @@
 ---
 title: Salmo 45
 song_tags:
+  propio_de_los_santos:
+    - noviembre
   comunes:
     - dedicacion_de_una_iglesia
   salmos: []
@@ -11,6 +13,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - propio_de_los_santos/noviembre/9_la_dedicacion_de_la_basilica_de_letran/visperas/salmo_1
   - comunes/dedicacion_de_una_iglesia/visperas/salmo_1
   - semana_i/viernes/visperas/salmo_2
 ---

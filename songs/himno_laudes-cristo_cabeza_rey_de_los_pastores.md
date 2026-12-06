@@ -1,11 +1,14 @@
 ---
 title: Cristo, cabeza, rey de los pastores
 song_tags:
+  propio_de_los_santos:
+    - febrero
   himnos:
     - laudes
   comunes:
     - pastores
 horas:
+  - propio_de_los_santos/febrero/14_santos_cirilo_y_metodio_patronos_de_europa/laudes/himno
   - comunes/pastores/laudes/himno
 ---
 

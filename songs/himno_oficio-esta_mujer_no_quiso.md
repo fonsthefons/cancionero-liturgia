@@ -1,10 +1,15 @@
 ---
 title: Esta mujer no quiso
 song_tags:
+  propio_de_los_santos:
+    - abril
+    - octubre
   oficio_de_lectura: []
   comunes:
     - virgenes
 horas:
+  - propio_de_los_santos/abril/29_santa_catalina_de_siena_virgen_y_doctora_de_la_iglesia_patrona_de_europa/oficio_de_lectura/himno
+  - propio_de_los_santos/octubre/15_santa_teresa_de_jesus_virgen_y_doctora_de_la_iglesia/oficio_de_lectura/himno
   - comunes/virgenes/oficio_de_lectura/himno
 ---
 

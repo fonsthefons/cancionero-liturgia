@@ -1,10 +1,13 @@
 ---
 title: Desde que mi voluntad
 song_tags:
+  propio_de_los_santos:
+    - julio
   oficio_de_lectura: []
   comunes:
     - santos_varones
 horas:
+  - propio_de_los_santos/julio/11_san_benito_abad_patrono_de_europa/oficio_de_lectura/himno
   - comunes/santos_varones/oficio_de_lectura/himno
 ---
 

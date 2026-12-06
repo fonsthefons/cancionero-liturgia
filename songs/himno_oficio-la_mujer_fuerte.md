@@ -1,10 +1,14 @@
 ---
 title: La mujer fuerte
 song_tags:
+  propio_de_los_santos:
+    - julio
   oficio_de_lectura: []
   comunes:
     - santas_mujeres
 horas:
+  - propio_de_los_santos/julio/22_santa_maria_magdalena/oficio_de_lectura/himno
+  - propio_de_los_santos/julio/23_santa_brigida_religiosa_patrona_de_europa/oficio_de_lectura/himno
   - comunes/santas_mujeres/oficio_de_lectura/himno
 ---
 

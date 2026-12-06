@@ -1,6 +1,8 @@
 ---
 title: Salmo 71 I
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - jueves_santo
   salmos: []
   semana:
     - ii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - solemnidades_y_fiestas_del_senor/jueves_santo/visperas/salmo_1
   - semana_ii/jueves/visperas/salmo_1
 ---
 

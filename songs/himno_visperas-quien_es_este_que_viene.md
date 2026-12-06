@@ -2,12 +2,16 @@
 title: ¿Quién es éste que viene?
 key: Em
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/primeras_visperas/himno
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/visperas/himno
   - semana_iii/viernes/visperas/himno
 melody: |
   K:G
   "Em"B B E F G "D"F F
 tab: 7/1 7/1 0/1 2/1 3/1 2/1 2/1
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
   himnos:
     - visperas
   semana:

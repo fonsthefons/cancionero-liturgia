@@ -1,6 +1,8 @@
 ---
 title: Salmo 117
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
   comunes:
     - martires
     - un_martir
@@ -13,6 +15,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/laudes/salmo_1
   - comunes/martires/primeras_visperas/salmo_1
   - comunes/un_martir/primeras_visperas/salmo_1
   - semana_ii/domingo/laudes/salmo_1

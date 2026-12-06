@@ -1,6 +1,9 @@
 ---
 title: Salmo 150
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - domingo_de_ramos
+    - sabado_santo
   salmos: []
   semana:
     - ii
@@ -10,6 +13,8 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/domingo_de_ramos/laudes/salmo_2
+  - solemnidades_y_fiestas_del_senor/sabado_santo/laudes/salmo_2
   - semana_ii/domingo/laudes/salmo_2
   - semana_iv/domingo/laudes/salmo_2
 ---

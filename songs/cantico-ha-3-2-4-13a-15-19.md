@@ -1,6 +1,8 @@
 ---
 title: Cántico Ha 3, 2-4. 13a. 15-19
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - viernes_santo
   canticos: []
   semana:
     - ii
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - solemnidades_y_fiestas_del_senor/viernes_santo/laudes/cantico
   - semana_ii/viernes/laudes/cantico
 ---
 

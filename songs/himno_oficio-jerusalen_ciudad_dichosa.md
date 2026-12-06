@@ -1,10 +1,13 @@
 ---
 title: Jerusalén, ciudad dichosa
 song_tags:
+  propio_de_los_santos:
+    - noviembre
   oficio_de_lectura: []
   comunes:
     - dedicacion_de_una_iglesia
 horas:
+  - propio_de_los_santos/noviembre/9_la_dedicacion_de_la_basilica_de_letran/oficio_de_lectura/himno
   - comunes/dedicacion_de_una_iglesia/oficio_de_lectura/himno
 ---
 

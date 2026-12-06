@@ -1,6 +1,8 @@
 ---
 title: Salmo 144 I
 song_tags:
+  solemnidades_y_fiestas_del_senor:
+    - jesucristo_rey_del_universo
   salmos: []
   semana:
     - iv
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - visperas
 horas:
+  - solemnidades_y_fiestas_del_senor/jesucristo_rey_del_universo/visperas/salmo_2
   - semana_iv/viernes/visperas/salmo_1
 ---
 

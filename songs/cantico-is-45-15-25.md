@@ -1,6 +1,8 @@
 ---
 title: Cántico Is 45, 15-25
 song_tags:
+  propio_de_los_santos:
+    - octubre
   canticos: []
   semana:
     - i
@@ -9,6 +11,7 @@ song_tags:
   hora:
     - laudes
 horas:
+  - propio_de_los_santos/octubre/5_temporas_de_accion_de_gracias_y_de_peticion/laudes/cantico
   - semana_i/viernes/laudes/cantico
 ---
 
