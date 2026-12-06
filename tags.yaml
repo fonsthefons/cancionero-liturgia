@@ -35,9 +35,11 @@ tiempos:
     pascua: Pascua
     pentecostes: Pentecostés
     tiempo_ordinario: Tiempo Ordinario
-# comunes, propio_de_los_santos, solemnidades_y_fiestas_del_senor: only the tag's pill on songs (pill: "" hides the subtags')
+# comunes, propio_de_los_santos, solemnidades_y_fiestas_del_senor: only the tag's pill on songs (pill: "" hides the subtags');
+# not in the menu (menu: false): the Liturgia de las Horas tree has them
 comunes:
   label: Comunes
+  menu: false
   subtags:
     dedicacion_de_una_iglesia: {label: Dedicación de una iglesia, pill: ""}
     santa_maria_virgen: {label: Santa María Virgen, pill: ""}
@@ -51,6 +53,7 @@ comunes:
     santas_mujeres: {label: Santas mujeres, pill: ""}
 propio_de_los_santos:
   label: Propio de los Santos
+  menu: false
   subtags:
     enero: {label: Enero, pill: ""}
     febrero: {label: Febrero, pill: ""}
@@ -66,6 +69,7 @@ propio_de_los_santos:
     diciembre: {label: Diciembre, pill: ""}
 solemnidades_y_fiestas_del_senor:
   label: Solemnidades y fiestas del Señor
+  menu: false
   subtags:
     bautismo_del_senor: {label: Bautismo del Señor, pill: ""}
     domingo_de_ramos: {label: Domingo de Ramos, pill: ""}
