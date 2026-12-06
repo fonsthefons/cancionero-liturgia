@@ -35,52 +35,53 @@ tiempos:
     pascua: Pascua
     pentecostes: Pentecostés
     tiempo_ordinario: Tiempo Ordinario
+# comunes, propio_de_los_santos, solemnidades_y_fiestas_del_senor: only the tag's pill on songs (pill: "" hides the subtags')
 comunes:
   label: Comunes
   subtags:
-    dedicacion_de_una_iglesia: Dedicación de una iglesia
-    santa_maria_virgen: Santa María Virgen
-    apostoles: Apóstoles
-    martires: Mártires
-    un_martir: Un mártir
-    pastores: Pastores
-    doctores: Doctores
-    virgenes: Vírgenes
-    santos_varones: Santos varones
-    santas_mujeres: Santas mujeres
+    dedicacion_de_una_iglesia: {label: Dedicación de una iglesia, pill: ""}
+    santa_maria_virgen: {label: Santa María Virgen, pill: ""}
+    apostoles: {label: Apóstoles, pill: ""}
+    martires: {label: Mártires, pill: ""}
+    un_martir: {label: Un mártir, pill: ""}
+    pastores: {label: Pastores, pill: ""}
+    doctores: {label: Doctores, pill: ""}
+    virgenes: {label: Vírgenes, pill: ""}
+    santos_varones: {label: Santos varones, pill: ""}
+    santas_mujeres: {label: Santas mujeres, pill: ""}
 propio_de_los_santos:
   label: Propio de los Santos
   subtags:
-    enero: Enero
-    febrero: Febrero
-    marzo: Marzo
-    abril: Abril
-    mayo: Mayo
-    junio: Junio
-    julio: Julio
-    agosto: Agosto
-    septiembre: Septiembre
-    octubre: Octubre
-    noviembre: Noviembre
-    diciembre: Diciembre
+    enero: {label: Enero, pill: ""}
+    febrero: {label: Febrero, pill: ""}
+    marzo: {label: Marzo, pill: ""}
+    abril: {label: Abril, pill: ""}
+    mayo: {label: Mayo, pill: ""}
+    junio: {label: Junio, pill: ""}
+    julio: {label: Julio, pill: ""}
+    agosto: {label: Agosto, pill: ""}
+    septiembre: {label: Septiembre, pill: ""}
+    octubre: {label: Octubre, pill: ""}
+    noviembre: {label: Noviembre, pill: ""}
+    diciembre: {label: Diciembre, pill: ""}
 solemnidades_y_fiestas_del_senor:
   label: Solemnidades y fiestas del Señor
   subtags:
-    bautismo_del_senor: "Bautismo del Señor"
-    domingo_de_ramos: "Domingo de Ramos"
-    jueves_santo: "Jueves Santo"
-    viernes_santo: "Viernes Santo"
-    sabado_santo: "Sábado Santo"
-    domingo_de_pascua_de_resurreccion: "Domingo de Pascua de Resurrección"
-    ascension_del_senor: "Ascensión del Señor"
-    domingo_de_pentecostes: "Domingo de Pentecostés"
-    santa_maria_madre_de_la_iglesia: "Santa María, Madre de la Iglesia"
-    jesucristo_sumo_y_eterno_sacerdote: "Jesucristo, sumo y eterno sacerdote"
-    domingo_de_la_santisima_trinidad: "Domingo de la Santísima Trinidad"
-    el_santisimo_cuerpo_y_sangre_de_cristo: "El Santísimo Cuerpo y Sangre de Cristo"
-    sagrado_corazon_de_jesus: "Sagrado Corazón de Jesús"
-    jesucristo_rey_del_universo: "Jesucristo, Rey del Universo"
-    sagrada_familia: "Sagrada Familia"
+    bautismo_del_senor: {label: Bautismo del Señor, pill: ""}
+    domingo_de_ramos: {label: Domingo de Ramos, pill: ""}
+    jueves_santo: {label: Jueves Santo, pill: ""}
+    viernes_santo: {label: Viernes Santo, pill: ""}
+    sabado_santo: {label: Sábado Santo, pill: ""}
+    domingo_de_pascua_de_resurreccion: {label: Domingo de Pascua de Resurrección, pill: ""}
+    ascension_del_senor: {label: Ascensión del Señor, pill: ""}
+    domingo_de_pentecostes: {label: Domingo de Pentecostés, pill: ""}
+    santa_maria_madre_de_la_iglesia: {label: "Santa María, Madre de la Iglesia", pill: ""}
+    jesucristo_sumo_y_eterno_sacerdote: {label: "Jesucristo, sumo y eterno sacerdote", pill: ""}
+    domingo_de_la_santisima_trinidad: {label: Domingo de la Santísima Trinidad, pill: ""}
+    el_santisimo_cuerpo_y_sangre_de_cristo: {label: El Santísimo Cuerpo y Sangre de Cristo, pill: ""}
+    sagrado_corazon_de_jesus: {label: Sagrado Corazón de Jesús, pill: ""}
+    jesucristo_rey_del_universo: {label: "Jesucristo, Rey del Universo", pill: ""}
+    sagrada_familia: {label: Sagrada Familia, pill: ""}
 # Not in the menu (menu: false): songs keep these tags; the Liturgia de las Horas tree shows them.
 himnos:
   label: Himnos
