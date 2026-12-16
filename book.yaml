@@ -9,3 +9,4 @@ psalm_tags: [salmos]
 formula_tag: formulas
 formula_parts: [Himno, Cántico]
 fold_all_songs: true
+one_song_view: true
